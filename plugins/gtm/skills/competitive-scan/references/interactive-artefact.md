@@ -1,8 +1,8 @@
 # Optional interactive artefact (Phase 6)
 
-The default deliverable is markdown — it feeds engagement folders, diffs cleanly
+The default deliverable is markdown — it feeds project folders, diffs cleanly
 for refresh mode, and stays legible. **Only build this when the user asks for a
-self-contained interactive version**, e.g. a competitor matrix a client can sort
+self-contained interactive version**, e.g. a competitor matrix a reader can sort
 and filter — otherwise just return the markdown.
 
 ## What it is
@@ -31,7 +31,7 @@ the scan's structured data interactively:
   distinction into the UI — e.g. a marker on self-reported figures, a confidence
   dot, tooltips with the source. The artefact must not launder a self-claim into a
   hard fact just because it looks tidy in a cell.
-- **Brand it lightly if a brand is known** (Inference-native: pick up the client's
+- **Brand it lightly if a brand is known** (pick up the subject company's
   colours/wordmark if available); otherwise a clean neutral theme. Don't block on
   branding.
 - **Accessibility basics** — real table semantics for the grids, keyboard-operable
@@ -47,9 +47,9 @@ the scan's structured data interactively:
 
 ## Where it goes
 
-Save alongside the markdown deliverable (Inference-native: the engagement's
-`ready-to-share` location; standalone: wherever the user asked). Respect any
-approval gate on client-visible folders. Then surface it to the user as a file they
+Save alongside the markdown deliverable (in a project folder, its
+`ready-to-share` location; standalone, wherever the user asked). Respect any
+approval gate on shared folders. Then surface it to the user as a file they
 can open.
 
 ## Don't

@@ -1,6 +1,6 @@
 # Account-level measurement
 
-This is also a standalone mode: a client often needs the measurement spec on its
+This is also a standalone mode: a team often needs the measurement spec on its
 own. The output is a **tool-agnostic spec** — what to track, why, and the target
 — with an optional "how to instrument it in [their stack]" layer when evidence-rich.
 
@@ -24,7 +24,7 @@ frame):
 Everything below serves one of these three.
 
 ## Core account-level metrics
-Pick the subset the client can support; name the rest as targets to instrument.
+Pick the subset the team can support; name the rest as targets to instrument.
 
 - **ICP coverage / TAL size** — how much of the qualified universe is in the
   programme, by tier.
@@ -56,7 +56,7 @@ penetration or progression.
   routing) to RevOps.
 - **Evidence-thin / no stack access:** deliver the spec — the metric set, the
   definitions, the targets, and the "what you'd need to see this" list — so the
-  client (or a future engagement) can instrument it. A good spec is a real
+  team (or a later project) can instrument it. A good spec is a real
   deliverable even with zero access to their data.
 
 ## North star and driver tree
@@ -97,7 +97,7 @@ The driver tree shows marketing's contribution underneath it:
 2. Tracked touchpoints and UTMs through to deals.
 3. Multi-touch models or incrementality tests.
 
-Most clients start at level 1. Write down what's needed to reach level 2 (usually
+Most companies start at level 1. Write down what's needed to reach level 2 (usually
 a tracking build).
 
 ## Two scorecards, never blended

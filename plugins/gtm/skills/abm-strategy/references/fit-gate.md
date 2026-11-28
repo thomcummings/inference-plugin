@@ -1,4 +1,4 @@
-# Fit gate — should this client run ABM?
+# Fit gate — should this company run ABM?
 
 A **lightweight qualification**, not a motion assessment. The whole-business
 "how should this company grow" question belongs to `growth-model`. This gate only
@@ -17,7 +17,7 @@ cost? Account-based effort is expensive per account; it earns its keep when
 deals are large and finite in number. As a rough industry prior, account-based
 motions dominate above ~$25k ACV; below ~$5k / sub-$1M ARR, self-serve / PLG
 usually wins on economics. Treat these as priors to pressure-test against the
-client's real numbers, not hard rules.
+company's real numbers, not hard rules.
 
 **Finite, nameable market.** Can you actually name the accounts? ABM needs a
 bounded target set (tens to low thousands), not an unbounded long tail. If the

@@ -134,8 +134,8 @@ location), five bands from "not ICP" to "champion", then **overrides applied aft
 the score** — hard disqualifiers (the anti-ICP) and force-qualify rules (active
 product usage, a booked demo, a strategic partner). Add a **pre-enrichment screen**
 for the one property that most often kills fit, and check it before spending
-enrichment credits. Derive the point tables from the client's own won deals; never
-reuse another client's. Keep the numeric rubric in one canonical place and the
+enrichment credits. Derive the point tables from the company's own won deals; never
+reuse another company's. Keep the numeric rubric in one canonical place and the
 qualitative detail in the ICP document.
 
 ## Layer 3 — Monitor (a standing routine)

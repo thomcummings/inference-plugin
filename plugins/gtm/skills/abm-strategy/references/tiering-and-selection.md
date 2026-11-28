@@ -22,7 +22,7 @@ personalisation depth, and cost per account.
 | **1:many** | One programme across many | hundreds–thousands of ICP accounts | Dynamic ads, web/email personalisation, intent-triggered outreach | Lowest per account |
 
 Numeric bands vary by source (1:few is variously 5–50 or 5–100) — size to the
-client's capacity, not to a rule.
+company's capacity, not to a rule.
 
 The 1:few tier is where most programmes get their leverage: tight enough to feel
 relevant, broad enough to reuse. A useful default bias for smaller teams is to
@@ -51,7 +51,7 @@ accounts move as reality changes:
 - **Demote** on: sustained non-engagement, disqualifying fit change, deal death,
   capacity pressure elsewhere.
 
-Name the triggers and roughly who/what watches them, even when the client can't
+Name the triggers and roughly who/what watches them, even when the team can't
 yet automate it. A static TAL that never re-tiers is a common decay mode.
 
 ## Evidence-thin vs evidence-rich
@@ -89,7 +89,7 @@ Sales capacity still caps the counts.
   expects to close this quarter.
 - One starting shape for a first list: around 100 accounts, roughly 15 / 35 / 50
   across the tiers. Expand Tier 3 from the ICP score once the motion works. Size
-  to the client, not to this example.
+  to the team, not to this example.
 - Existing customers can be on the list as expansion targets.
 - **Write down the Tier 1 vs Tier 2 criteria** the same day they're decided.
   Whiteboard tiering that nobody writes up can't be maintained.

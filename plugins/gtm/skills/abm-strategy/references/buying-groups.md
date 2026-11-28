@@ -44,7 +44,7 @@ design (close the gaps) and the `abm-ops` health check (is coverage growing?).
 - **Evidence-thin:** map the *required* buying group by role from the ICP
   personas as a template, and define the coverage score you'd track; population
   with real names happens once there's access. Still valuable — it tells the
-  client what "covered" even means for their deals.
+  team what "covered" even means for their deals.
 
 ## Coverage targets by stage
 Tie coverage to the account stage model (`funnel-stages.md`):

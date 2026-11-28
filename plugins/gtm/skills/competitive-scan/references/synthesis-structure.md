@@ -55,13 +55,13 @@ evidence behind it.
 
 ## 6. Open questions the scan can't answer
 
-The things desk research can't settle — for the human, or to put to the client/
-founder. Distinguish "needs a data pull" from "needs a judgment call".
+The things desk research can't settle — for the human, or to put to the
+founder or the team. Distinguish "needs a data pull" from "needs a judgment call".
 
 ## 7. What changed since [date] (refresh mode only)
 
 New entrants, positioning shifts, new proof, pricing moves, narrative changes since
-the prior scan. Often the most valuable section for a returning client.
+the prior scan. Often the most valuable section of a repeat scan.
 
 ---
 

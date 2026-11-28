@@ -29,7 +29,7 @@ Not a bug, and usually not a broken pixel. Every source is a **claimant with an 
 - **The CRM** records what the form captured, which is whatever the last click populated.
 - **Billing** knows what happened but nothing about why.
 
-The single most useful rule to give a client: **never sum conversions across platforms.** One
+The single most useful rule to give a team: **never sum conversions across platforms.** One
 conversion, several claimants. Summing platform-reported numbers overstates routinely and
 badly, and it is the most common cause of "our attributed conversions are double our actual
 customers".
@@ -53,9 +53,9 @@ never a peer.** Most attribution arguments end there, before any model is chosen
   two above.
 - **Time-decay.** Weights recent touches. Reasonable for short cycles; actively wrong for
   long B2B ones, where the first conversation may be the whole reason the deal exists.
-- **Position-based (40/20/40).** The least-bad single model for long cycles when a client
+- **Position-based (40/20/40).** The least-bad single model for long cycles when a team
   insists on picking one number.
-- **Data-driven / algorithmic.** Needs conversion volume most clients don't have. Below a few
+- **Data-driven / algorithmic.** Needs conversion volume most companies don't have. Below a few
   hundred conversions a month it is a black box fitting noise, and it cannot be explained to
   a board, which makes it useless for the third decision above.
 
@@ -66,13 +66,13 @@ never a peer.** Most attribution arguments end there, before any model is chosen
   Breaks on long B2B cycles, buying groups, offline steps and privacy loss.
 - **Media mix modelling (MMM).** Regressing aggregate spend against outcomes over time. Needs
   real spend, a long history, and *variation* in that spend — with flat budgets there is
-  nothing to regress. Wrong for most clients below serious media spend, however fashionable
+  nothing to regress. Wrong for most companies below serious media spend, however fashionable
   it has become.
 - **Incrementality testing.** Geo holdouts, on/off tests, PSA tests. The only approach that
-  answers "would this have happened anyway", and it is usually cheaper than clients expect.
+  answers "would this have happened anyway", and it is usually cheaper than teams expect.
   The cost is real, though: deliberately withholding spend from somewhere.
 
-**The routing rule for most clients: too small for MMM, too B2B for MTA.** So the honest
+**The routing rule for most companies: too small for MMM, too B2B for MTA.** So the honest
 default is CRM as source of truth, first/last shown side by side, self-reported source
 collected everywhere, and one incrementality test on the largest line item. Recommend that
 before recommending a tool.
@@ -141,7 +141,7 @@ stated plainly) → recommendation with a confidence band → the cheapest next 
 
 Attribution answers *which channel*; the driver tree answers *which metric* — a channel's
 contribution should land on a named driver rather than float as its own number. Answer-engine
-visibility goes to the AEO mode of `website-audit`; account-level measurement to `abm-ops`; channel health banding
+visibility goes to an AEO or website audit; account-level measurement to `abm-ops`; channel health banding
 feeds `channel-map`; an incrementality test is a bet, so it belongs in `growth-bets`.
 
 Implementation — GA4, GTM, pixels, server-side tagging, identity stitching — is execution and

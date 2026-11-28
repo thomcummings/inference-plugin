@@ -20,7 +20,7 @@ them.
 
 ## What's software-native (swap)
 
-Mark these as instantiated menus, not laws. When the client isn't self-serve SaaS, swap
+Mark these as instantiated menus, not laws. When the team isn't self-serve SaaS, swap
 the surface and keep the intent:
 
 1. **Cadence assumes software ship-speed.** "Launch multiple times a month" only works
@@ -29,7 +29,7 @@ the surface and keep the intent:
    milestones (a season, a report, an event), not weekly ships. Same rolling-thunder
    logic, slower clock.
 2. **Channels.** Changelog, in-app message, ProductHunt, HackerNews are software-native.
-   Swap for the client's real surfaces: trade press, events, a field/partner motion, a
+   Swap for the company's real surfaces: trade press, events, a field/partner motion, a
    retail moment, a regulatory announcement, a customer roadshow. The *breadth* per tier
    holds; the *items* change.
 3. **Activation metrics (WAU / DAU)** assume PLG / self-serve. For sales-led, physical,

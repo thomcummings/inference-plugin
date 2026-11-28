@@ -89,7 +89,7 @@ and fix it before launch — route to the analyst skill if available.]
   fast, it's probably a category description wearing a proposition's clothes.
 - Budget honesty: state what the team is *not* doing while this runs — campaign capacity
   comes from somewhere.
-- Label judgement as judgement, per the practice's claims discipline. British English.
+- Label judgement as judgement. British English.
 
 ## Mode: REVIEW
 

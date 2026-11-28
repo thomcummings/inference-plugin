@@ -41,7 +41,7 @@ deal was a feature gap.
 **BANT** — Budget, Authority, Need, Timing. Widely used, structurally weak: it
 qualifies for the seller's convenience, not the buyer's problem, and rewards
 box-ticking over diagnosis. Name it only to explain why you're not using it as the
-spine. If a client insists on BANT, at least replace "Need" with a real
+spine. If a team insists on BANT, at least replace "Need" with a real
 problem-diagnosis step.
 
 ## Pick-one-spine decision guide

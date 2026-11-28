@@ -47,7 +47,7 @@ rest. Never paper over a gap with a plausible-sounding guess.
 
 ## 5. The amplification test (for the verify pass)
 
-Before any claim makes it into a client deliverable or a marketing asset,
+Before any claim makes it into a shared deliverable or a marketing asset,
 double-check it against its source. The claims most likely to be quoted (an
 external #1 ranking, a competitor's verbatim self-description, a damning review
 theme) are exactly the ones that must be solid. One verified external ranking is

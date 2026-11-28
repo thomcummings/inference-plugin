@@ -1,7 +1,7 @@
 # Tier menus — instantiate, don't dump
 
 Menus to **choose from** for each tier, not checklists to reproduce whole. The tier sets
-the *breadth* and *investment*; the client's own traction (`evergreen/channels/` / the
+the *breadth* and *investment*; the company's own traction (`evergreen/channels/` / the
 channel-map picture) sets *which* channels actually get used. A T1 with no working paid
 channel does not suddenly buy paid; spend where there's proven pull.
 
@@ -18,7 +18,7 @@ breadth, change the surface.
 
 The channel mix is **derived from `channel-map` / `evergreen/channels/` first** — the
 release doesn't invent a channel strategy, it spends the tier's breadth against the routes
-already proven to work for *this* client. The menus below are candidates, not a checklist.
+already proven to work for *this* company. The menus below are candidates, not a checklist.
 
 To avoid tunnelling onto the obvious owned/paid routes, run a quick **completeness check
 across channel categories** — for each, ask "is this relevant to *this* release and

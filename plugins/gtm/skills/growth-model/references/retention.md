@@ -62,7 +62,7 @@ almost always assume the third and it is usually one of the first two.
    nobody inherited the relationship. Symptom: churn uncorrelated with usage, often at renewal.
 5. **Price, budget or a competitor.** The one customers and teams volunteer first and the one that is
    least often the actual cause. Treat a "we went with X" exit as a claim to be verified, not
-   a finding — see `win-loss-analysis`.
+   a finding — run a win-loss review.
 
 ## What bites when you measure it
 
@@ -109,7 +109,7 @@ which means whatever changed in acquisition changed the customer.
 ## Handoffs
 
 Wrong-customer churn goes to `icp` and `positioning`; verifying stated exit reasons to
-`win-loss-analysis`; expansion mechanics and value metrics to `pricing-packaging`; the
+a win-loss review; expansion mechanics and value metrics to `pricing-packaging`; the
 measurement frame (cohorting, honesty tiers, time-to-signal) to `analyst`; and any retention
 fix worth sequencing against other moves to `growth-bets`. Building the cancel flow, the
 dunning emails and the lifecycle campaigns is execution and out of scope here — this decides

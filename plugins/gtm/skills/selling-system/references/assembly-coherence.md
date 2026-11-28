@@ -48,7 +48,7 @@ Objection (as the buyer says it) | What's really behind it | Reframe | Proof | S
 The "what's really behind it" column is where the judgement lives — most objections
 are proxies (price often means unclear ROI; "no time" often means unclear priority).
 Source objections from win-loss, not imagination. If you're inventing them, say so and
-route to `win-loss-analysis`.
+route to a win-loss review.
 
 ## Competitive battlecards
 One per meaningful rival. Built from win-loss and competitive-scan, never the rival's
@@ -69,7 +69,7 @@ This is the move a blank model won't make. Walk the assembled kit and flag:
    scrappy startups; two talk tracks with different primary value props). Name both
    sides; resolve to the positioning.
 3. **Website battlecards** — competitive/objection content not grounded in win-loss.
-   Mark unvalidated; route to `win-loss-analysis`.
+   Mark unvalidated; route to a win-loss review.
 4. **Unrepeatable differentiation** — if a seller can't say it in one sentence they'd
    actually use, it isn't done. Rewrite until it's sayable.
 5. **Positioning drift** — live language that has wandered from the current
@@ -79,10 +79,10 @@ Output the flags as a **coherence-gap list** with a recommended fix and the chea
 next proof for each. Don't smooth them over — the flags are the value.
 
 ## Grading evidence
-Carry the Inference evidence discipline throughout: validated vs hypothesis, labelled;
+Carry the evidence discipline throughout: validated vs hypothesis, labelled;
 confidence lives in the evidence, not adjectives; thin evidence caps confidence but
 doesn't stop the work. The cheapest way to thicken almost everything here is the same:
 read five won-deal and five lost-deal calls.
 
-Lineage: Dunford (sales pitch, positioning root), win-loss practice, Inference
-doctrine (evidence grading, lead with the call).
+Lineage: Dunford (sales pitch, positioning root), win-loss practice, and the
+principles (evidence grading, lead with the call).

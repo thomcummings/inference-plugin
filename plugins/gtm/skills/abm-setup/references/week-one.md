@@ -1,8 +1,8 @@
-# Week one: grounding the engagement
+# Week one: grounding the programme
 
-Settle these before the workshop. Where the client has no view, use the default and record it as a draft decision.
+Settle these before the workshop. Where the team has no view, use the default and record it as a draft decision.
 
-## Questions to answer with the client in week one
+## Questions to answer with the team in week one
 | Question | Default if no view |
 | --- | --- |
 | What does the headline metric actually count? | Split it by origin before deciding anything |
@@ -22,6 +22,6 @@ Settle these before the workshop. Where the client has no view, use the default 
 - Ad platforms with list-based or matched audiences
 - A team chat with channels and, ideally, shared channels with key accounts
 - A hosted page or app with a small document store for the command center (or CRM custom views)
-- A scheduler or agent runtime for routines, plus a place to register them with owners, trial status and review dates (the client's agent hub, if they have one)
+- A scheduler or agent runtime for routines, plus a place to register them with owners, trial status and review dates (the company's agent hub, if they have one)
 
 Vendor names in any example are illustrations, not requirements. Record what each system covers and what the access scopes hide.

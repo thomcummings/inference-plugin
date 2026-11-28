@@ -7,7 +7,7 @@ description: >
   judging metric each, plus an explicit refusals register. Trigger eagerly whenever the user
   wants a marketing plan, growth plan, marketing roadmap, quarterly/90-day plan, marketing
   budget allocation, or asks "turn the audit into a plan", "lock this down into a plan",
-  "what should [client] actually commit to next quarter". Downstream of marketing-audit,
+  "what should [company] actually commit to next quarter". Downstream of a marketing audit,
   growth-model (which sets the motion), channel-map (whose Call it inherits) and growth-bets
   (whose surviving bets it funds as sprint experiments); upstream of campaign-brief and
   execution. NOT for generating/ranking ideas (growth-bets), diagnosing the engine
@@ -85,7 +85,7 @@ Then the verdict, one of three, stated plainly:
 - **Not buyable** — the envelope cannot purchase the goal on any honest reading. The plan
   refuses to pretend: present the trade-off (smaller goal, bigger envelope, longer
   timeline, or a different motion — which is a growth-model conversation, not a plan) and
-  plan to the option the client chooses. Writing a confident plan to an unbuyable goal is
+  plan to the option the team chooses. Writing a confident plan to an unbuyable goal is
   the most expensive form of politeness.
 
 ### Step 2 — Choose the workstreams
@@ -103,7 +103,7 @@ instrumentation gaps rather than inventing baselines).
 Now, and only now, split the envelope. The allocation table shows cash *and* time per
 workstream, and classifies every line:
 
-- **Proven** — spend on things with evidence behind them (this client's evidence, not the
+- **Proven** — spend on things with evidence behind them (this company's evidence, not the
   industry's). Should dominate: roughly 70–80% of the envelope in a typical plan.
 - **Experimental** — committed bets (from growth-bets or the sprint), each with a
   stop-loss: the amount, the checkpoint date, and the number at which it stops. Experiments
@@ -134,7 +134,7 @@ A visible section: everything this plan does *not* include — deferred initiati
 promotion conditions), inherited stops from the channel map, growth-bets that didn't make
 the cut this quarter, and wishlist items that didn't survive the affordability check — each
 with a reasoned line. This is the section that makes the plan defensible in the room, and
-the one the client cannot easily write for themselves.
+the one the team cannot easily write for themselves.
 
 ### Step 6 — Risks and the re-plan
 
@@ -145,6 +145,6 @@ horizon is written *then*, on evidence.
 
 ### Step 7 — Ship
 
-Use `references/template.md` for structure. Label claims — evidence / client-provided /
+Use `references/template.md` for structure. Label claims — evidence / team-provided /
 inference / judgement; the affordability arithmetic is inference and says so. Run the
-client voice and quality pass, if you have one, before delivery. British English.
+voice and quality pass, if you have one, before delivery. British English.

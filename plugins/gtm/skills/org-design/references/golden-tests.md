@@ -2,7 +2,7 @@
 
 Regression set. Run each with the skill and without it; the skill should be
 demonstrably sharper (leads with the capability read, ranks shapes, names what not to
-hire, and refuses person-specific requests). Keep any real client cases as additions.
+hire, and refuses person-specific requests). Keep any real cases as additions.
 
 ## 1. Founder wants a first marketer
 

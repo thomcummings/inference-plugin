@@ -12,7 +12,7 @@ description: >-
   of marketing metrics and asks how to frame them for leadership. Trigger even when
   they don't use the word "board" — a founder asking how to make marketing look
   strategic to their investors is the same job. NOT for the underlying analysis
-  (run marketing-audit / growth-model / channel-map first) and NOT for slide decks.
+  (run an audit, growth-model or channel-map first) and NOT for slide decks.
 ---
 
 # Marketing board update
@@ -32,7 +32,7 @@ Preparing the marketing story inside: board decks, investor updates, monthly/
 quarterly marketing reviews, fundraising support, CEO/CFO-ready summaries.
 
 This skill owns the **narrative and framing layer**. It sits downstream of the
-analysis skills (marketing-audit, growth-model, channel-map, positioning). If the
+analysis skills (an audit, growth-model, channel-map, positioning). If the
 analysis isn't done, do it first — this skill packages conclusions, it doesn't
 manufacture them.
 

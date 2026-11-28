@@ -61,7 +61,7 @@ more frequent releases, more surface area per release, and a deliberate post-lau
 squeeze — because the marginal cost of assets and channel-variants has collapsed. So
 every asset in the plan is flagged **agent-draftable** or **human**, making the plan
 partly executable rather than just a list. This is a stance, so argue it where it's
-load-bearing; don't assume the client's team can suddenly ship 3× the assets.
+load-bearing; don't assume the company's team can suddenly ship 3× the assets.
 
 **Voice.** Dry mode on the score, the tier call, and any spend or numbers
 (your house voice guide, if you have one): precise, no flourish, hypotheses labelled. Warm on the plan
@@ -209,7 +209,7 @@ every asset **[A] agent-draftable** or **[H] human**. Build these parts:
   to `copywriting` or your own voice pass.
 - **Channel mix, derived from channel-map.** Start from `evergreen/channels/` / the
   `channel-map` picture — the release spends the tier's breadth against routes already
-  proven for *this* client, it doesn't invent a channel strategy. The tier sets breadth;
+  proven for *this* company, it doesn't invent a channel strategy. The tier sets breadth;
   the traction sets which channels. Then run the **completeness check across channel
   categories** in `tier-menus.md` (owned / paid / earned / amplification / concentrated
   third-party moments) so you don't tunnel onto the obvious owned routes and miss a
@@ -438,7 +438,7 @@ Use as lineage, not as copy:
   and investment.
 - **"Rolling thunder" cadence (Pitch)** — releases as chapters that compound under a
   theme.
-- **Inference doctrine** — strategy before tactics, visible and graded assumptions,
+- **Principles** — strategy before tactics, visible and graded assumptions,
   lead-with-the-recommendation, and the reframe-don't-reject exit shared with
   `growth-bets`. Voice: dry on the score and spend.
 

@@ -12,7 +12,7 @@ asks only for what's missing, and leaves you a working document you can act on.
 
 | Plugin | For | Skills |
 |---|---|---|
-| [`gtm`](./plugins/gtm) | Marketing and go-to-market strategy | 31 |
+| [`gtm`](./plugins/gtm) | Marketing and go-to-market strategy | 30 |
 | [`thinking-tools`](./plugins/thinking-tools) | Thinking a hard call through before you commit | 3 |
 | [`agentops`](./plugins/agentops) | Designing the skills, agents, routines and workflows in your own setup | 4 |
 | [`relay-loop`](./plugins/relay-loop) | Shipping software through a human-gated agent loop | 11 |
@@ -58,7 +58,7 @@ tradeoffs, and leaves the strategic judgement to you.
 | Area | Skills |
 |---|---|
 | Foundations | `positioning`, `point-of-view`, `content-model`, `messaging-framework`, `language-market-fit`, `icp`, `competitive-scan`, `context-layer` |
-| Brand | `brand-architecture`, `brand-archetype`, `brand-overview`, `essence-craft`, `naming`, `marketing-psychologist` |
+| Brand | `brand-architecture`, `brand-archetype`, `essence-craft`, `naming`, `marketing-psychologist` |
 | Growth | `growth-model`, `growth-bets`, `channel-map`, `campaign-brief`, `release-gtm`, `dev-mktg`, `pricing-packaging` |
 | Plans and decisions | `marketing-plan`, `marketing-board-update`, `analyst`, `org-design`, `agentic-opportunity` |
 | Sales and ABM | `selling-system`, `abm-strategy`, `abm-setup`, `abm-ops` |

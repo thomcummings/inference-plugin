@@ -144,7 +144,7 @@ Use internally; show when it sharpens the call.
 
 ### 4. Run the Marketing System Map fit
 
-Map the question to IMSM / Marketing System Map components. At least internally.
+Map the question to the Marketing System Map components below.
 
 | Component | How the skill uses it |
 |---|---|
@@ -244,12 +244,12 @@ Use as lineage, not copy:
 - **Marketing Rebuilt (Annotations by Inference)** — hybrid human-agent teams,
   adoption curve, the Identity / Capability / Governance lens, and the AI-era marketer
   profile (systems thinking, context engineering, taste, orchestration).
-- **Marketing System Map / IMSM** — component architecture and the Resource
+- **Marketing System Map** — component architecture and the Resource
   Sufficiency framing.
 - **First-marketer / early-team practice** (First Round, Reforge, Lenny, Kathleen
   Booth-style first-marketing-hire thinking) — broad-before-specialist, stage-aware
   team shape.
-- Inference doctrine: diagnose before prescribing, rank don't flatten, constructive
+- Principles: diagnose before prescribing, rank don't flatten, constructive
   challenge, thin runtime.
 
 ## Handoffs

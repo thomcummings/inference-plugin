@@ -1,6 +1,6 @@
 # Stage and motion priors
 
-These are the opinions the Stage lens applies. They are priors, not rules: when a client's
+These are the opinions the Stage lens applies. They are priors, not rules: when a company's
 evidence disagrees with a prior, the evidence wins — but flag the divergence in the map,
 because it's either a real edge worth amplifying or a measurement artefact worth chasing.
 

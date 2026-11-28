@@ -140,5 +140,5 @@ Use as lineage, not as copy:
 - Woden's messaging hierarchy: the verbal identity section.
 - Donald Miller's StoryBrand (the customer as hero, the company as guide). StoryBrand
   is Miller's trademark.
-- Inference doctrine: architecture follows audience and trust transfer, foundations
+- Principles: architecture follows audience and trust transfer, foundations
   follow positioning.

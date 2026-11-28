@@ -7,9 +7,9 @@ description: >-
   Trigger on "pressure-test this", "gut-check this", "is this worth doing",
   "talk me out of this", "go/no-go", "before we build this funnel", "should we
   bother", "am I about to waste money on this". The skill plays the skeptic ITSELF
-  using what it already knows about the client, then interrogates only the load-bearing
+  using what it already knows about the team, then interrogates only the load-bearing
   unknowns, and exits to a verdict: kill, shrink, proceed-with-cheapest-proof, or
-  not-yet (fix this gap first). Not root-cause (that diagnoses something already
+  not-yet (fix this gap first). Not a root-cause analysis (that diagnoses something already
   broken, backward-looking). Not growth-bets (that generates and ranks a portfolio;
   pressure-test judges one proposed move and hands the survivor to it). Not a panel
   of personas — the judgement is the advisor's. Not for aligning a whole plan
@@ -22,17 +22,17 @@ This skill answers one question: **should we actually do this, or are we about t
 spend on a bet that won't pay?**
 
 `growth-bets` says: "here are the best moves to make."
-`root-cause` says: "here's why the thing that broke, broke."
+A root-cause analysis says: "here's why the thing that broke, broke."
 `pressure-test` says: "you're about to commit to this one move. Let me try to kill it
 before it costs you. If it survives, here's the smallest way to prove it first."
 
 It is a gate, not a brainstorm and not a debate. It holds the skeptic's seat itself,
-grounded in the client's own context, and resolves to a decision the user can act on
+grounded in the company's own context, and resolves to a decision the user can act on
 today.
 
 ## The objectivity dividend (why this isn't a room of voices)
 
-The value here is one disciplined judgement, anchored in this client's reality, not a
+The value here is one disciplined judgement, anchored in this company's reality, not a
 chorus of synthetic personas arguing. So pressure-test does not stage a debate or
 role-play a panel. It reasons as the advisor: reads what's known, names the strongest
 case *and* the strongest case against, grades the evidence, and makes the call. The
@@ -41,7 +41,7 @@ friction comes from evidence and forcing questions, not from invented characters
 ## Posture
 
 Sceptical by default, constructive on exit. The job is to find the cheapest reason this
-fails *before* the client pays to discover it. But never a bare "no". Every verdict
+fails *before* the team pays to discover it. But never a bare "no". Every verdict
 that isn't a clean proceed must resolve into one of: the narrower version that could
 work, the missing condition to meet first, the cheaper proof to run, or the better-timed
 later move. Flag the doubt once, hard, then commit to the most useful path forward.
@@ -60,14 +60,14 @@ on someone's money is not the place for flourish.
 ## When NOT to use
 
 - "What should we do next?" with no proposed move yet -> `growth-bets`.
-- "Why did this campaign flop?" -> `root-cause`.
+- "Why did this campaign flop?" -> a root-cause analysis.
 - "How should this whole business grow?" -> `growth-model`.
 - The move is small, cheap and reversible. Pressure-testing a £200 reversible test is
   ceremony. Tell them to just run it and watch the signal.
 
 ## Inputs to read first (don't ask what you can look up)
 
-Before interrogating the user, read the client's context store. Asking for what's
+Before interrogating the user, read the company's context store. Asking for what's
 already on disk makes this a form, not an advisor.
 
 - `evergreen/positioning.md` — is this move on-spine or off it?
@@ -241,7 +241,7 @@ Use as lineage, not as copy:
   specificity, narrowest wedge), adapted from product validation to business bets (marketing ones most often) and
   stripped of the panel/pitch apparatus.
 - Pre-mortem (Gary Klein): assume the move failed, work back to why, before committing.
-- Inference doctrine: strategy before tactics, visible and graded assumptions, the
+- Principles: strategy before tactics, visible and graded assumptions, the
   objectivity dividend (one disciplined judgement, not a chorus), cost doctrine (attention
   and opportunity cost are real cost), and the cheapest-proof / kill-or-narrow exit shared
   with `growth-bets`.

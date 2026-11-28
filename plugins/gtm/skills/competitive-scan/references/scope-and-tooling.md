@@ -21,8 +21,9 @@ Ask these before spending research effort. Each materially changes the work.
 4. **First run vs refresh.** If a prior scan exists, decide whether this is a
    refresh (Phases 1–5 fresh + a "what changed" delta) or a clean first run.
 
-5. **Audience for the deliverable.** Internal-only, or heading to a client?
-   Determines whether Phase 6 (client-ready register) is needed.
+5. **Audience for the deliverable.** Internal working notes only, or heading to
+   leadership, the wider team or a client? Determines whether Phase 6 (shareable
+   register) is needed.
 
 If the deliverable format or competitor scope is genuinely ambiguous, ask. If a
 prior scan or pinned list answers it, don't re-ask — just confirm your read.

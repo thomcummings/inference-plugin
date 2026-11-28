@@ -11,7 +11,7 @@ description: >-
   domains live via the Vercel MCP; treats social handles, search collisions and trademark
   as signals, never verdicts — and says so. NOT the naming-structure decision of whether a
   thing needs its own name (that's brand-architecture), NOT taglines or signature lines
-  (that's essence-craft), NOT the wordmark render (that's brand-asset-renderer), and NEVER
+  (that's essence-craft), NOT the wordmark or logo render (a design job), and NEVER
   legal trademark clearance (that's a lawyer).
 ---
 
@@ -24,7 +24,7 @@ shortlist with live checks.
 `brand-architecture` decides *whether* a thing needs its own name and where it sits in the
 house. `positioning` and `brand-archetype` supply the category and the character. `icp` says
 who has to say and spell it. This skill turns all of that into actual names. Then
-`essence-craft` writes the tagline around the chosen one and `brand-asset-renderer` draws the
+`essence-craft` writes the tagline around the chosen one and a designer draws the
 wordmark. Naming sits dead-centre.
 
 It beats a vanilla LLM naming session in three specific ways, which are the whole point:
@@ -32,15 +32,15 @@ It beats a vanilla LLM naming session in three specific ways, which are the whol
 1. **It runs live availability checks.** Real domain lookups on the shortlist, not confident
    guesses about what's free. Most generic naming suggests names whose .com went years ago.
 2. **It has a house view.** It generates across naming *territories* and scores against a
-   rubric, so the client sees the space, not one aesthetic repeated forty times.
-3. **It reads the client's actual brand context.** Names lean into (or deliberately break
+   rubric, so the team sees the space, not one aesthetic repeated forty times.
+3. **It reads the company's actual brand context.** Names lean into (or deliberately break
    from) the real positioning, not a generic idea of the category.
 
 ## When to use
 
 - Naming a new product, service, feature, sub-brand, or the company itself.
 - Renaming something that isn't landing.
-- Screening a list the client already has against availability and the rubric.
+- Screening a list the team already has against availability and the rubric.
 - Any "what should we call this?" where real options and real checks beat a quick riff.
 
 ## When NOT to use
@@ -50,13 +50,13 @@ It beats a vanilla LLM naming session in three specific ways, which are the whol
   descriptor).
 - Tagline, signature phrase, or manifesto line for a name that already exists →
   `essence-craft`.
-- Rendering the wordmark / asset set once a name is chosen → `brand-asset-renderer`.
+- Rendering the wordmark / asset set once a name is chosen → a designer or a design tool.
 - A legal trademark *verdict*. This skill surfaces collision signals; it never clears a name.
   That's a lawyer, every time.
 
 ## Inputs to read first (don't ask what you can look up)
 
-Before asking the client anything, read the engagement's context store. Asking for what's
+Before asking the user anything, read the project's context store. Asking for what's
 already on disk makes this a form, not an advisor.
 
 - `evergreen/positioning.md` — category and competitive alternatives. Names should lean into
@@ -77,7 +77,7 @@ thin, run a tight intake (below) rather than guessing.
 
 ### Intake — only the gaps context didn't fill
 
-Ask in one short batch, questions near the top, your lean flagged so the client reacts rather
+Ask in one short batch, questions near the top, your lean flagged so the team reacts rather
 than writes essays:
 
 1. **What is it**, in one line — the thing being named.
@@ -115,7 +115,7 @@ category theory — filtered through a house view.
 
 ### Naming territories — generate across all, don't collapse to one
 
-A good round shows names from **at least 4–5** of these, so the client sees the *space*, not a
+A good round shows names from **at least 4–5** of these, so the team sees the *space*, not a
 single aesthetic. Tag every name with its territory.
 
 | Territory | What it is | Example shape |
@@ -149,9 +149,9 @@ always routes (alt TLD, a modifier, or buying it later).
 ### The house view — the opinions
 
 - **Distinctive beats descriptive.** Descriptive names are easy to approve and hard to own.
-  Push toward evocative/coined unless the client has a real SEO/discovery reason to be literal.
+  Push toward evocative/coined unless the team has a real SEO/discovery reason to be literal.
 - **Empty vessels are legitimate, but earn them.** An abstract coinage (*Kodak*) works only if
-  the brand can afford to fill it with meaning. A small client with no marketing budget should
+  the brand can afford to fill it with meaning. A small company with no marketing budget should
   lean suggestive, not abstract.
 - **The "so-bad-it's-taken" test.** If the perfect .com is genuinely free, be suspicious — it
   usually means the name is weak or the space is dead.
@@ -168,7 +168,7 @@ anything that needs "it's spelled like X but with a Y". Flag on sight, say why, 
 
 ## Workflow
 
-The skill moves **divergent → convergent**, but the client can bounce back to brainstorm at
+The skill moves **divergent → convergent**, but the team can bounce back to brainstorm at
 any point. Don't force a straight line.
 
 ### 1. Intake
@@ -178,17 +178,17 @@ light mode and the boldness dial before generating.
 ### 2. Territory pass
 Generate a first spread of ~15–25 names, **grouped by territory**, each with its tag and a
 one-line rationale. Show the range deliberately — a couple of safe descriptors, several
-evocatives, some coinages, a metaphor or two. The client is choosing a *direction* as much as
+evocatives, some coinages, a metaphor or two. The team is choosing a *direction* as much as
 a name.
 
 ### 3. Interactive divergence
-The client reacts. Learn the vector — "more coined, less literal", "warmer", "shorter", "more
+The team reacts. Learn the vector — "more coined, less literal", "warmer", "shorter", "more
 like *that* one" — and regenerate against it. Repeat freely; this is the brainstorm-infinitely
 part. Keep tagging territories so the space stays visible even as it narrows.
 
 ### 4. Explorer artefact (opt-in — offer when the round gets big)
 Stay in chat for small rounds. Once there are enough candidates that sorting them in prose gets
-unwieldy (roughly 20+, or when the client starts losing track of favourites), offer to spin up
+unwieldy (roughly 20+, or when the team starts losing track of favourites), offer to spin up
 the interactive name-space explorer — a board where they rate, cluster, sort, and run live
 domain checks visually. See `references/explorer-artefact.md` for the build. Don't spin it up
 by default; offer it.
@@ -198,7 +198,7 @@ Narrow to a shortlist of ~5–8. Run the full check pipeline (below) on the fina
 
 ### 6. Deliverable
 A rated, checked, ranked shortlist with a single recommendation and runners-up,
-given a client voice pass before it ships, if you have one. Structure in §Deliverable.
+given a voice pass before it ships, if you have one. Structure in §Deliverable.
 
 ### 7. Handoff
 On the chosen name, offer `essence-craft` (tagline / signature line) and `brand-asset-renderer`
@@ -208,7 +208,7 @@ On the chosen name, offer `essence-craft` (tagline / signature line) and `brand-
 
 Be honest about which checks are real. Run checks **on the shortlist, on demand** — never on
 every name during divergence (rate-limit and noise). For handle-light names, skip the
-handle/domain rows unless the client asks.
+handle/domain rows unless the team asks.
 
 | Check | Tool | Reliability | Notes |
 |---|---|---|---|
@@ -228,7 +228,7 @@ is not the end of a name. For each shortlisted handle-hungry name, build the can
 list in this order and batch it all into one `check_domain_availability_and_price` call:
 
 1. **Exact match, `.com` first.** The default the world still assumes. Always check it.
-2. **TLD sweep** — the same base across the TLDs that read as legitimate for the client's
+2. **TLD sweep** — the same base across the TLDs that read as legitimate for the company's
    category: `.io`, `.ai`, `.so`, `.co`, `.app`, `.dev`, `.xyz`. Match the TLD to the audience
    (`.ai` for AI tools, `.io`/`.dev` for developer products, `.com` still safest for broad B2B
    and consumer). A clean `.com` beats a clever TLD for anything mainstream — flag when a name
@@ -243,7 +243,7 @@ list in this order and batch it all into one `check_domain_availability_and_pric
 4. **Modifier + niche TLD** as the last rung (`get[name].io`, `[name]hq.ai`).
 
 Report the *best available option per name* — ideally exact `.com`, else the strongest
-fallback — and say which rung it came from, so the client sees whether a name is a clean win or
+fallback — and say which rung it came from, so the team sees whether a name is a clean win or
 a compromise. When a name only survives three rungs down, that's a mark against it in the
 Availability score, not a disqualification on its own.
 
@@ -258,28 +258,28 @@ later) usually exists. Name that route rather than killing the name outright.
 
 ## Deliverable (convergent output)
 
-Client-ready shortlist, voice-passed. Dry register — this is
-analysis and it's about a decision the client will spend real money committing to, so no
+Shareable shortlist, voice-passed. Dry register — this is
+analysis and it's about a decision the team will spend real money committing to, so no
 flourish. Keep the order:
 
-- **Recommendation** — one name, and why, in *this client's* brand-context terms (not generic
+- **Recommendation** — one name, and why, in *this company's* brand-context terms (not generic
   praise). Territory, what it does for the positioning, how it reads.
 - **Runners-up** — 4–7, each with its territory, one-line rationale, rubric read, and
   availability status.
 - **Rejected-territories note** — what you explored and consciously ruled out, and why. This
-  shows rigour and stops the client wondering if you missed an obvious lane.
+  shows rigour and stops the team wondering if you missed an obvious lane.
 - **Availability appendix** — domains checked with prices and `purchaseUrl`s, handle signals,
   and the trademark caveat **in bold**: *signals only, not legal clearance*.
 - **Next steps** — legal clearance first, then tagline (`essence-craft`) and wordmark
   (`brand-asset-renderer`).
 
-Write the shortlist and the decision to the engagement folder as a draft (a dated note in
+Write the shortlist and the decision to the project folder as a draft (a dated note in
 `notes/`, or the folder's convention). Propose, don't overwrite — a chosen name that hardens
-into a foundation graduates to `strategy/` only once the client ratifies it.
+into a foundation graduates to `strategy/` only once the team ratifies it.
 
 ## Quality rules
 
-1. Read the context store before asking the client anything.
+1. Read the context store before asking the user anything.
 2. Lock the handle-hungry vs handle-light mode at intake — it decides whether availability is a
    gate or a footnote.
 3. Every round spans at least 4–5 territories. No forty-coinages monoculture.
@@ -293,7 +293,7 @@ into a foundation graduates to `strategy/` only once the client ratifies it.
 10. Say every finalist aloud before recommending it. If it stumbles, it's out.
 11. Availability is a gate only for handle-hungry names near decision, and never a silent
     killer — name the route around a taken domain.
-12. Recommend in the client's own brand terms, not generic superlatives.
+12. Recommend in the company's own brand terms, not generic superlatives.
 
 ## Common failure modes to avoid
 
@@ -317,7 +317,7 @@ Use as lineage, not as copy:
   meaning-fit and say-ability.
 - Igor / Catchword category theory — the territories and the distinctive-beats-descriptive
   house line.
-- Inference doctrine — read context before asking, visible and graded assumptions (solid check
+- Principles — read context before asking, visible and graded assumptions (solid check
   vs signal), propose-don't-overwrite the spine.
 - Voice: dry mode on the deliverable and anything about money;
   concision; flag the trademark caveat once, hard, then commit.

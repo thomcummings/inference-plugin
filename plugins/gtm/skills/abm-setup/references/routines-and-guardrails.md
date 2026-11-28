@@ -40,4 +40,4 @@ Signals replace volume as the evidence of progress. Routines gather them so peop
 - Backtest and show the calibration. Present it as likelihood with ranges, never as a commitment.
 
 ## Where the instructions live
-Register each routine with an owner, trial status and review date: in the client's agent hub if they have one, or with `agentops:routine-design`. Keep code (scripts) in a repo and instructions in one canonical place. Edit the canonical copy first, then the repo copy.
+Register each routine with an owner, trial status and review date: in the company's agent hub if they have one, or with `agentops:routine-design`. Keep code (scripts) in a repo and instructions in one canonical place. Edit the canonical copy first, then the repo copy.

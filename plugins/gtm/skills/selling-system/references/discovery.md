@@ -79,4 +79,4 @@ recent wins. This is the living component; build it in, don't just snapshot.
 
 Lineage: Moesta/JTBD (diagnosis), Rackham/SPIN (implication questions), MEDDICC
 (economic buyer / criteria), Winning by Design (critical event), `icp` (fit +
-triggers), Inference doctrine (observable over stated, evidence grading).
+triggers), principles (observable over stated, evidence grading).

@@ -52,7 +52,7 @@ the others:
   than it did. Back it where the buyer searches; don't build the architecture around it.
 - **AEO / GEO (AI answer engines).** Visibility inside ChatGPT/Claude/Perplexity answers.
   Increasingly where informational discovery goes. Needs structured, quotable,
-  well-attributed content and technical fundamentals (hand to `website-audit` in AEO scope). A growing
+  well-attributed content and technical fundamentals (hand to an AEO or website audit). A growing
   play, not yet a standalone engine for most.
 - **Native social / in-feed.** Where authority is built now (Phase 2's voices live here).
   Reach is driven by the platform and the person, not your domain. Primary for awareness
