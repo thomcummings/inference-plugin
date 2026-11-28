@@ -10,8 +10,9 @@ description: >-
   "how is X positioned against us", "refresh the competitive analysis", or when
   someone drops competitor URLs and wants more than a single profile. Gathers and
   structures evidence so the human makes the strategic calls; produces a
-  two-register deliverable (internal evidence layer + client-ready version). Works
-  for any company; becomes Inference-native when run inside an engagement folder.
+  two-register deliverable (internal evidence layer + shareable version). Works
+  for any company, and follows the folder's conventions when run inside a project
+  folder that already holds context.
   Distinct from single-competitor profiling and from building vs/alternative pages
   — this is the full fan-out, synthesis, and deliverable workflow.
 ---
@@ -25,12 +26,12 @@ deeply across four dimensions, then synthesised into a cross-competitor picture
 with clear strengths, weaknesses, inconsistencies, and opportunities/threats for
 the **subject company** (the company the scan is *for*).
 
-The governing principle, borrowed from the Inference operating model: **the agent
-is the back office, the human is the analyst.** Your job is to gather, structure,
+The governing principle: **the agent is the back office, the human is the
+analyst.** Your job is to gather, structure,
 and surface evidence so the human can pattern-match against it. Surface findings,
 options, and open questions. Do **not** quietly flatten messy evidence into tidy
 conclusions, and do not invent strategic recommendations in the research layer —
-that judgment belongs to the human. (The client-ready layer *does* carry
+that judgment belongs to the human. (The shareable layer *does* carry
 recommendations, but only ones the human has confirmed. See Phase 6.)
 
 Why this matters: a competitive scan that hands down conclusions the human hasn't
@@ -44,23 +45,24 @@ Almost every run produces two layers, and conflating them is the most common fai
 - **Internal / evidence register** — per-competitor research files + a synthesis
   that *surfaces* findings (strengths, weaknesses, inconsistencies, opportunity
   and threat *candidates*, open questions). No settled strategic calls.
-- **Client-ready register** — a cleaned, voice-checked version where the analyst's
+- **Shareable register** — a cleaned, voice-checked version where the analyst's
   *confirmed* judgments and recommendations are folded in, internal threads and
-  low-confidence scaffolding stripped, ready to share with the client.
+  low-confidence scaffolding stripped, ready to share with leadership, the wider
+  team, or a client if you're running the scan for one.
 
 Build the internal register first, get the human's reactions, *then* produce the
-client-ready version. Never skip straight to client-ready.
+shareable version. Never skip straight to the shareable version.
 
 ## Operating modes
 
 Detect which mode you're in before starting:
 
-- **Inference-native** — you're inside an engagement folder (signals: an
-  `AGENTS.md` / `CONTEXT.md` describing a client, a `ready-to-share/` tree, a
-  pinned competitor list, a context hub). Read those first; follow the folder
-  conventions; place outputs where the engagement expects them; respect any
-  "don't write to shared/client-visible folders without approval" rule.
-- **Standalone** — no engagement scaffolding. Ask the user for the subject
+- **Project folder** — you're inside a folder that already holds context (signals:
+  an `AGENTS.md` / `CONTEXT.md` describing the company, a `ready-to-share/` tree, a
+  pinned competitor list, a context store). Read those first; follow the folder
+  conventions; place outputs where the folder expects them; respect any "don't
+  write to shared folders without approval" rule.
+- **Standalone** — no existing context. Ask the user for the subject
   company, the competitor set, the ICP/primary buyer, and where to save outputs.
   Produce a self-contained scan folder + synthesis.
 
@@ -75,7 +77,7 @@ Work through these in order. Track them as a task list so the human can see prog
 Understand the subject company and the field *before* researching competitors, so
 the scan deepens existing knowledge rather than repeating it.
 
-- Inference-native: read the engagement context (`AGENTS.md`, `CONTEXT.md`), the
+- Project folder: read the existing context (`AGENTS.md`, `CONTEXT.md`), the
   pinned competitor list, the ICP, and **any prior competitive work** (earlier
   walks, audit synthesis, context-hub competitive files). Note what's already
   known so subagents go beyond it.
@@ -162,7 +164,7 @@ Read the competitor files and build the synthesis using
 - **Opportunities and threats for the subject company** — as *candidates*, each
   paired with the open question that would decide it. Not recommendations yet.
 - **Cross-cutting patterns** — the market-level signals worth the human's read.
-- **Open questions** the scan can't answer (for the human / the client).
+- **Open questions** the scan can't answer (for the human, or to put to the people who know).
 
 Label the synthesis as agent-authored, draft for the human's review. Hedge
 appropriately on soft data ("appear to", "on this level of analysis") — desk
@@ -172,35 +174,35 @@ solid.
 ### Phase 5 — Verify
 
 Spot-check the most load-bearing and most *amplifiable* claims (the ones likely to
-end up in the client deliverable or a marketing asset) against their sources.
+end up in the shared deliverable or a marketing asset) against their sources.
 Confirm the matrix matches the files. Flag anything low-confidence. A single
 verified external ranking or quote is worth more than ten unverified self-claims —
 make sure the ones you lean on are real.
 
-### Phase 6 — Client-ready register (and refresh mode)
+### Phase 6 — Shareable register (and refresh mode)
 
 Only after the human has reacted to the internal synthesis:
 
-- Produce the client-ready version — strip internal threads and scaffolding,
+- Produce the shareable version — strip internal threads and scaffolding,
   re-attribute research notes neutrally, fold in the **human's confirmed**
-  recommendations, and run a voice/tone pass appropriate to the audience (in
-  Inference work, route external copy through the user's voice skill if available).
-- Place it where the engagement expects (Inference-native) or where the user asked
-  (standalone). Respect approval gates on client-visible folders.
+  recommendations, and run a voice/tone pass appropriate to the audience (route external copy through the user's voice or
+  brand-voice skill if one is installed).
+- Place it where the project folder expects it, or where the user asked
+  (standalone). Respect approval gates on shared folders.
 
 **Output format:** markdown is the default and the source of truth. Return the
-client-ready markdown to the user rather than formatting it into a deck here.
+shareable markdown to the user rather than formatting it into a deck here.
 
 **Optional interactive artefact:** if the user wants a self-contained interactive
-version — typically a sortable, filterable feature grid a client can poke at —
+version — typically a sortable, filterable feature grid a reader can poke at —
 build it per `references/interactive-artefact.md` (a single offline `.html` file).
 This complements the markdown; it never replaces it. Don't build it by default;
 only when asked.
 
 **Refresh mode:** when a prior scan exists, run Phases 1–5 fresh but add a "what
 changed since [date]" delta — new entrants, positioning shifts, new proof, pricing
-moves, narrative changes. The delta is often the most valuable part for a returning
-client.
+moves, narrative changes. The delta is often the most valuable part of a repeat
+scan.
 
 ## Anti-patterns
 

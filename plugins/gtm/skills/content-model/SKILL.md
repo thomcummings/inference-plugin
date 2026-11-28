@@ -111,7 +111,7 @@ Confirm three things up front, because they change everything downstream.
   generate a v1 from existing positioning, POV, brand and content materials for them to
   react to — usually right when working from a client's assets. Either way the output
   is a "v1 to run", not scripture.
-- **Client or own brand?** For a client, the deliverable is client-ready and hands off
+- **Client or own brand?** For a client, the deliverable is shareable and hands off
   to their team/tools. For the user's own brand, it wires into the existing content
   operating system rather than standing alone.
 - **What upstream work exists?** Positioning, point of view, storylines, brand

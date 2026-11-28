@@ -198,5 +198,5 @@ update the index. Keep the folder and its reports.
 
 ## Method lineage
 
-Part of the Inference agentops set with `skill-design` and `agent-design`:
+Part of the agentops set with `skill-design` and `agent-design`:
 each one decides first whether the need belongs to it at all.

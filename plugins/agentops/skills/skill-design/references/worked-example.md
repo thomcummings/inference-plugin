@@ -55,7 +55,7 @@ Also covers: the "where we win" line the client can use in a deal
 Does not cover (exclusions): market landscapes; the client's own positioning;
   win/loss data; anything about more than one competitor
 Hands off to: gtm:competitive-scan (landscape), gtm:positioning (own position),
-  gtm:win-loss-analysis (deal outcomes)
+  a win-loss skill (deal outcomes)
 ```
 
 **2. Trigger**
@@ -158,7 +158,7 @@ Two things are tangled in one request, and they have different homes:
 | The part | The home |
 | :------- | :------- |
 | Fonts, colours, logo placement — fixed facts about the brand | A **brand pack** the existing deck skill reads. Not a skill; material. |
-| Section order for a client deck | An **edit to `ops:branded-slide-creator`** — a template, not a new skill |
+| Section order for a client deck | An **edit to the existing deck skill** — a template, not a new skill |
 
 The right move is one brand pack file plus a template added to the deck skill
 that already exists. No new skill.

@@ -309,7 +309,7 @@ Brand Foundations: [Company Name]
    [What it does NOT cover — messaging, visual identity, etc.]
 ```
 
-### How to Present This to a Client
+### How to Present This to Stakeholders
 
 This document should be:
 - **Concise** — no more than 2-3 pages for the core content

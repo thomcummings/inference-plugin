@@ -41,9 +41,9 @@ This skill reads `abm-strategy`'s references for the method (stages, tiers,
 buying groups, plays, measurement) and keeps only the install detail here.
 
 ## Non-negotiables
-1. **Client separation.** Start with an empty list. Never carry account names,
+1. **Data separation.** Start with an empty list. Never carry account names,
    contacts, deal notes, scores, tiers, product names, people or internal tool
-   names between clients. Re-derive the ICP rubric from this client's won deals.
+   names between companies. Re-derive the ICP rubric from this company's won deals.
 2. **The target list is the critical path.** Plans, goals, dashboards, content,
    audiences and agents all depend on it. Get it agreed, tiered and owned before
    building anything on top.
@@ -81,13 +81,13 @@ criteria are in `references/rollout-plan.md`.
 
 ## How to run it
 
-### 0. Ground the engagement
+### 0. Ground the programme
 Confirm the sponsor, one ABM owner, the sales lead and who owns the list.
 Inventory the systems and record coverage and permissions. Pull the last two
 quarters of closed deals and ask: how many came from accounts we could have
 named in advance, who was in the buying group, and where did they stall? Settle
 the week-one questions in `references/week-one.md`, using the defaults where the
-client has no view.
+team has no view.
 
 ### 1. Run the workshop
 Two hours, four steps: define the funnel, map accounts, prioritise, plan. Use a
@@ -117,7 +117,7 @@ Build or adopt a command center (`references/command-center-spec.md`) in the
 sequence v0 → v4, iterating from what's asked for in the weekly meeting. Add
 routines in order of value (`references/routines-and-guardrails.md`), each
 specified with the routine template and designed with `agentops:routine-design`
-where the client runs agents. Where it would help to automate more,
+where the team runs agents. Where it would help to automate more,
 `agentic-opportunity` maps which steps to automate and which to keep human.
 
 ### 6. Align channels
@@ -133,7 +133,7 @@ Put the `abm-strategy` measurement spec on the GTM dashboard: an ABM section
 PQL → sales crossover. Agree the glossary definitions before building charts.
 State the attribution level.
 
-## Working with the client's people
+## Working with the company's people
 - **Make the first win visible:** one stalled account moved through a coordinated
   play.
 - **Keep marketing in the room** where account decisions are made.
@@ -178,7 +178,7 @@ Unticked items are listed as open with an owner, never quietly dropped.
 
 ## Self-check before handing back
 - No account names, contacts, deal values, tier lists or tool names from any other
-  client.
+  company.
 - Stage definitions have entry and exit criteria, and Aware has named signals.
 - Tier 1 is capped and the criteria are written down.
 - Each routine lists its reads, writes, no-contact rule and failure behaviour.
@@ -189,7 +189,7 @@ Unticked items are listed as open with an owner, never quietly dropped.
 
 | File | Read when |
 | --- | --- |
-| `references/week-one.md` | Grounding the engagement: questions with defaults, systems needed |
+| `references/week-one.md` | Grounding the programme: questions with defaults, systems needed |
 | `references/workshop-facilitation.md` | Preparing and running the kickoff workshop |
 | `references/stage-lock-and-crm-mapping.md` | Locking stages and mapping them to the CRM and sales views |
 | `references/list-source-and-sync.md` | Making the list one source of truth and syncing it outward |
@@ -203,4 +203,4 @@ Unticked items are listed as open with an owner, never quietly dropped.
 
 ## Voice
 Clear, concise, plain language. Lead with what's decided, what's next and who
-owns it. Client-facing copy gets a client voice pass.
+owns it. Outward-facing copy gets a voice pass.

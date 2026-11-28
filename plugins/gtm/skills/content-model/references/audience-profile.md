@@ -1,7 +1,7 @@
 # The content audience profile — and why it isn't the ICP
 
 The single most common reason a piece of content is competent and ignored: it was
-aimed at the person the client wants to *sell* to, using a profile built to decide who
+aimed at the person the team wants to *sell* to, using a profile built to decide who
 to sell to. That profile answers a different question, and it answers it well. It just
 can't tell you what will make someone stop scrolling.
 
@@ -28,14 +28,14 @@ without inventing it.
 | A "trigger" means | A buying trigger: funding round, new VP, contract expiry | A content trigger: an argument that reliably gets a reaction |
 | Owned by | `icp` | this skill |
 
-Both are real and neither replaces the other. A client selling compliance software to
+Both are real and neither replaces the other. A company selling compliance software to
 Heads of Risk has an ICP of maybe four thousand companies and a content audience that
 includes every risk practitioner, consultant and regulator-watcher who will never buy
-but will absolutely decide whether the client is worth listening to. Content aimed only
+but will absolutely decide whether the team is worth listening to. Content aimed only
 at the four thousand reaches almost nobody; content aimed only at the crowd sells
 nothing. The profile has to say which it is.
 
-**The wider-than-the-ICP point is the one to hold.** When a client says "our audience is
+**The wider-than-the-ICP point is the one to hold.** When a team says "our audience is
 our ICP", that is usually a statement about who they wish were reading, not who is. Ask
 who shares their stuff today. The answer is nearly always broader, and the gap is where
 the reach has been hiding.
@@ -86,7 +86,7 @@ you saw it, so a later reader can weigh it.]
 ### What makes them switch off
 [The anti-triggers: claims they distrust, words that read as marketing, formats they have
 seen too often, the register that makes them assume nobody serious wrote it. Usually
-sharper and more useful than the triggers, and usually easier for a client to answer.]
+sharper and more useful than the triggers, and usually easier for a team to answer.]
 
 ### When and where they read
 [The actual moment — commuting, between meetings, deliberately researching a purchase,
@@ -96,20 +96,20 @@ rule does.]
 ### Who they already trust
 [Named people, publications, podcasts, communities. Two jobs: it says which register they
 already accept as credible, and it says what they are already saturated with — a shape
-they see five times a week from voices they trust is a shape the client cannot win on.]
+they see five times a week from voices they trust is a shape the team cannot win on.]
 
 ### Their words for it
-[Verbatim language this audience uses for the problem — theirs, not the client's. If the
-client calls it "revenue orchestration" and the audience calls it "the handover mess",
+[Verbatim language this audience uses for the problem — theirs, not the company's. If the
+company calls it "revenue orchestration" and the audience calls it "the handover mess",
 the profile records both and content uses the second.]
 ```
 
 ## 4. Capturing it
 
-Three ways in, and one rule: the client is the source, you are the scribe.
+Three ways in, and one rule: the team is the source, you are the scribe.
 
 - **From what's written down first.** The personas, the ICP, any point-of-view
-  storylines, and whatever the client has already said about who reads them. A good
+  storylines, and whatever the team has already said about who reads them. A good
   deal of this is often already lying around in unstructured form.
 - **From evidence they have.** Whatever they can actually see: who engages, who replies,
   who forwards, which posts got shared into other people's networks, what the sales team
@@ -121,11 +121,11 @@ Three ways in, and one rule: the client is the source, you are the scribe.
   field?* *Whose writing in your space do they take seriously?*
 
 The last two populate **What makes them switch off** and **Who they already trust**, which
-are the two sections clients answer fastest and the two most often skipped.
+are the two sections teams answer fastest and the two most often skipped.
 
 **Refresh it, don't file it.** An audience profile written once and never revisited is
 worse than none, because it gets trusted. Revisit when the content stops landing, when
-the client moves upmarket or into a new segment, or when the answer to "who shares this?"
+the team moves upmarket or into a new segment, or when the answer to "who shares this?"
 changes — and replace the old version with a dated new one rather than editing in
 place, so the drift is visible.
 
@@ -135,13 +135,13 @@ place, so the drift is visible.
   invented trigger becomes a drafting instruction three weeks later and nobody remembers
   it was a guess.
 - **Distinguish what they said from what you observed from what you reckon.** A trigger
-  the client watched land is different from one you inferred from the category, and the
+  the team watched land is different from one you inferred from the category, and the
   profile should show which is which.
-- **Don't flatter the client's idea of their audience.** If they describe a sophisticated
+- **Don't flatter the company's idea of their audience.** If they describe a sophisticated
   practitioner audience and the evidence shows their reach is mostly peers and job
   seekers, that gap is the most valuable line in the profile. Say it plainly.
 - **No invented statistics.** Engagement figures, audience sizes and demographics come
-  from something the client can see, or they don't go in.
+  from something the team can see, or they don't go in.
 
 ## 6. How it gets used downstream
 

@@ -30,7 +30,7 @@ customer received the core value AND the business banked durable progress.
   new activations × activation rate + retained base − churn). Prefer these where they
   exist; they can't be argued with, only measured badly.
 - *Causal*: believed influence (review volume → conversion rate). Every causal edge
-  carries an evidence state: **evidenced here** (this client's data), **industry prior**
+  carries an evidence state: **evidenced here** (this company's data), **industry prior**
   (believed from pattern, not yet shown here), or **hypothesis** (asserted, needs a test).
   An unlabelled causal edge is how superstition gets institutionalised.
 
@@ -159,10 +159,10 @@ reputation work judged on a paid-search clock.
 ## Using the archetypes
 
 - In FRAMEWORK mode: start from the nearest archetype, adapt, and *write down the
-  deviations* — "unlike the standard sales-led tree, this client's D3 referral edge is
-  evidenced and dominant, so it gets the biggest driver share" is exactly the sentence a
-  client pays for.
-- In ADVISOR mode with no client tree: scaffold the answer on the nearest archetype,
+  deviations* — "unlike the standard sales-led tree, this company's D3 referral edge is
+  evidenced and dominant, so it gets the biggest driver share" is exactly the sentence that
+  earns the work.
+- In ADVISOR mode with no tree yet: scaffold the answer on the nearest archetype,
   label it provisional, and offer FRAMEWORK mode.
 - Hybrid motions (PLG with sales assist): take the dominant motion's tree and graft the
   1–2 drivers the secondary motion demands; don't run two full trees against one north

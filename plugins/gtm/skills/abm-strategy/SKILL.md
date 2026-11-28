@@ -9,7 +9,7 @@ description: >-
   accounts", "map the buying group", "1:1 / 1:few / 1:many", "what plays should we
   run for these accounts", "how should we measure ABM", or any account-centric (not
   lead-centric) B2B design question, even if the user doesn't say "ABM". Works with
-  thin evidence. Not for installing ABM once a client has committed (abm-setup), or
+  thin evidence. Not for installing ABM once a team has committed (abm-setup), or
   running the weekly meeting, re-tiering or health checks on a live programme
   (abm-ops).
 ---
@@ -79,13 +79,13 @@ If the user asks "is our ABM working?" on a live programme, that's `abm-ops`
 **Evidence-thin vs evidence-rich.** Degrade gracefully. Evidence-rich (CRM, usage
 data, closed-won history, maybe intent tooling) lets you build real scoring and
 measurement. Evidence-thin (early, or an advisor with no access to the
-client's stack) means priors-led lists, a measurement *spec* they'll instrument
+company's stack) means priors-led lists, a measurement *spec* they'll instrument
 later, and honestly graded assumptions. Always name which one you're in and what
-would upgrade it. Never invent the client's data.
+would upgrade it. Never invent the company's data.
 
 **The joint motion.** ABM that is marketing-only fails. Every mode carries the
 sales side: who owns each account, how marketing and sales share the account
-plan, and where the handoffs are. If the client can't or won't run marketing and
+plan, and where the handoffs are. If the team can't or won't run marketing and
 sales jointly against these accounts, that's a fit-gate red flag, not a detail.
 
 ## Reference library (`references/`)
@@ -139,7 +139,7 @@ evidence tier.
 
 ### 4. Set the account stage model
 Propose the six-stage account funnel (`references/funnel-stages.md`) with entry,
-exit and the job at each stage, adapted to the client. Name the signals that
+exit and the job at each stage, adapted to the team. Name the signals that
 count as "Aware". Mapping to the CRM and locking the definitions with the team is
 `abm-setup`.
 
@@ -167,7 +167,7 @@ tree, definitions to agree, attribution level, and separate pipeline and
 mindshare scorecards. Name the health thresholds that `abm-ops` will watch.
 
 ### 9. Hand off
-If the client commits, hand the design to `abm-setup` with: the stage model, the
+If the team commits, hand the design to `abm-setup` with: the stage model, the
 tier rules and cap, the cluster list, the buying-group roles, the play library,
 and the measurement spec. Mark every item as draft until the team has agreed it.
 
@@ -175,7 +175,7 @@ and the measurement spec. Mark every item as draft until the team has agreed it.
 - The real question is whether the business should be account-based *at all* →
   `growth-model`.
 - The buyer or account definition is the actual gap → `icp`.
-- The client has committed and needs the workshop, list sync, command center or
+- The team has committed and needs the workshop, list sync, command center or
   routines → `abm-setup`.
 - A programme is live and needs its weekly meeting, re-tiering, signals review or
   health check → `abm-ops`.
@@ -186,8 +186,7 @@ and the measurement spec. Mark every item as draft until the team has agreed it.
 ## Voice
 Clear, concise, plain language. Lead with the answer. Confidence lives in the
 evidence, not adjectives. Ask when a call hinges on missing evidence (ACV, sales
-capacity, CRM access) rather than guessing. Client-facing copy gets a client
-voice pass.
+capacity, CRM access) rather than guessing. Outward-facing copy gets a voice pass.
 
 ## Non-negotiables (quality guarantees, not refusals)
 1. **Open with the call** (max ~4 lines) before detail. Always.
@@ -202,11 +201,11 @@ voice pass.
 6. The buying group, not a single lead, is the unit of engagement for 1:1 and
    1:few.
 7. Measurement is **account-level**, never MQL-based; volume metrics are labelled
-   as context; a spec is produced even when the client can't yet instrument it.
+   as context; a spec is produced even when the team can't yet instrument it.
 8. The sales and marketing joint motion is addressed in every programme (owners,
    shared account plan, handoffs).
 9. Evidence tier named; thin evidence caps confidence, not usefulness; the
-   client's data is never invented, and no other client's accounts, contacts,
+   company's data is never invented, and no other company's accounts, contacts,
    scores or tiers are ever carried over.
 10. Handoffs named explicitly (`icp`, `channel-map`, `growth-bets`,
     `growth-model`, `agentic-opportunity`, `messaging-framework`, `abm-setup`,
@@ -221,5 +220,5 @@ lead-centric); the death-of-MQL and "GTM metrics 2.0" account-centric measuremen
 discourse; OpenView (product-led sales, PQA vs PQL); and the signal-based /
 warm-outbound and AI-orchestration threads in current B2B GTM writing. The
 business case, stage model, Tier 1 cap and measurement driver tree are refined
-from Inference client engagements. Inference doctrine: strategy before
+from running ABM programmes in practice. Principles: strategy before
 tactics, evidence before diagnosis, fewer things done better.

@@ -6,9 +6,9 @@ the re-plan section intact.
 
 ---
 
-# [Client] marketing plan — [period]
+# [Company] marketing plan — [period]
 
-> Prepared by [author] ([practice]) · [Month Year] · for [client contact].
+> Prepared by [author] · [Month Year] · for [reader].
 >
 > **The goal this plan serves:** [business goal + number + date].
 > **Envelope:** [£X/mo + one-off pots + committed spend under review] · **Capacity:**
@@ -30,7 +30,7 @@ stated with its reason.]
 
 | Step | Figure | Basis |
 |---|---|---|
-| Goal | +£X ARR by [date] | [client goal] |
+| Goal | +£X ARR by [date] | [stated goal] |
 | ≈ new customers needed | N (net of churn: [known / bracketed — unmeasured]) | ACV £[y] [source] |
 | ≈ pilots/opportunities | M | win rate [z]% [source] |
 | ≈ demo requests / SQLs | P over [period] | funnel conv. [w]% [source] |
@@ -39,7 +39,7 @@ stated with its reason.]
 
 **Verdict: [Buyable / Buyable with a thesis / Not buyable].**
 [If thesis: name it, its owning workstream, its early signal. If not buyable: the trade-off
-options presented, and which one the client chose — this plan is written to that choice.]
+options presented, and which one the team chose — this plan is written to that choice.]
 
 ## The 12-month arc
 
@@ -60,7 +60,7 @@ One paragraph per horizon. Detail lives in the sprint; H2+ are re-planned at the
 | [freed spend] | → [destination] | £ | — | Reallocated | [from which stop] |
 | Buffer | unassigned | £ (5–10%) | — | — | deployed at re-plan |
 
-[Classification honesty: "proven" means this client's evidence. Committed/inherited spend
+[Classification honesty: "proven" means this company's evidence. Committed/inherited spend
 (retainers, tools) appears here and is defended or cut, not ignored.]
 
 ## The 90-day sprint

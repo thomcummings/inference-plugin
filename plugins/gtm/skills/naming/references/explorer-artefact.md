@@ -2,7 +2,7 @@
 
 Reference for step 4 of the `naming` workflow. This is **opt-in**: stay in chat for small
 rounds, offer the explorer once a round gets big enough to need visual sorting (~20+
-candidates, or when the client is losing track of favourites).
+candidates, or when the team is losing track of favourites).
 
 Built with `create_artifact` so it persists, re-opens, and pulls live data on each open. It's
 the visual home for exploration — what makes naming feel like a tool, not a chat transcript.

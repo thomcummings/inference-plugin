@@ -48,7 +48,7 @@ Most attempts at brand essence work fail in one of two ways:
 
 **Failure mode 1: strategy-tier output.** Options are generated against a strategic rubric (differentiation, scaling, rally) and look fine on a scorecard but feel engineered when read aloud. They sound generated, not discovered. The reader's response is "that's reasonable" rather than "that's it." The work has not done its job until the response is "that's it."
 
-**Failure mode 2: generated-list disease.** Ten or fifteen options presented in a grid with annotations. This is what an LLM does by default. It is not what a creative director does. A creative director brings two candidates and defends them. A list of fifteen is a sign that the work of culling has been outsourced to the client.
+**Failure mode 2: generated-list disease.** Ten or fifteen options presented in a grid with annotations. This is what an LLM does by default. It is not what a creative director does. A creative director brings two candidates and defends them. A list of fifteen is a sign that the work of culling has been outsourced to the team.
 
 This skill exists to do the work between "we have a strategy" and "we have a line." That work is craft, not strategy, and it has its own discipline.
 

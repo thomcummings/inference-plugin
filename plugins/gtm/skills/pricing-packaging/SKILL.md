@@ -198,9 +198,9 @@ Pick the mode that fits; scaffolds in `references/` where noted, otherwise inlin
   to de-risk; assumption tested; lowest-risk test design; audience/segment; signal and
   threshold; failure modes / ethics guardrails; the decision made after the test.
 
-Save as a draft/working artefact; hand a polished client-facing version to `doc-system`.
+Save as a draft/working artefact; polish it for its audience only once the calls are confirmed.
 
-## IMSM component mapping
+## Marketing System Map fit
 
 Mostly Expert Judgment + Commercial Constraints, using Memory and Evaluation to avoid
 repeating old mistakes.
@@ -230,7 +230,7 @@ Use as lineage, verify current specifics rather than encoding blindly:
 - Lenny Rachitsky on pricing, activation, retention, payback benchmarks.
 - Elena Verna on monetisation and motions × levers.
 - Reforge pricing/monetisation frameworks.
-- Inference doctrine: package before price, evidence labels confidence, protect margin,
+- Principles: package before price, evidence labels confidence, protect margin,
   no fake precision.
 
 ## Handoffs
@@ -242,4 +242,3 @@ Use as lineage, verify current specifics rather than encoding blindly:
 - `agentic-opportunity` / `org-design` — when tiering depends on human-vs-agent
   delivery, BYOK, managed inference, specialist network or agent-team responsibility
   transfer.
-- `doc-system` — for a polished client-facing package-architecture or teardown artefact.

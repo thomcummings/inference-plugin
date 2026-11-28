@@ -272,4 +272,4 @@ Use as lineage, not as copy:
 - MKT1 (Emily Kramer) on point of view and the storylines a company wants repeated, which shaped
   the belief-to-storylines idea here.
 - Andy Raskin's strategic narrative, as the adjacent company-story layer (see brand-architecture).
-- Inference doctrine: derive from evidence, take a side, stop at the handoff.
+- Principles: derive from evidence, take a side, stop at the handoff.

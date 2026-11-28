@@ -12,7 +12,7 @@ description: >-
   when nobody says "context layer": "Claude doesn't know our company", "our
   agents keep quoting old positioning", "where should our AI context live",
   "what agents do we have and who owns them". Not for writing the strategy
-  itself (positioning, messaging-framework, icp), a research wiki (llm-wiki), a
+  itself (positioning, messaging-framework, icp), a research wiki (an LLM wiki), a
   single solo context file (product-marketing), or designing an agent, skill or
   routine (agent-design, skill-design, routine-design).
 ---
@@ -64,8 +64,8 @@ later.
 
 If two modes could apply, ask once. Recognise an existing store by its
 `04-manual/conventions` page (`infra/conventions` slug). A folder with
-`index.md` and `log.md` but no conventions page is an llm-wiki: leave it to
-that skill.
+`index.md` and `log.md` but no conventions page is an LLM wiki (Karpathy's
+pattern): leave it alone.
 
 ## How to interview
 
@@ -165,7 +165,7 @@ This skill never builds, schedules or switches on an agent itself.
 | --- | --- |
 | Positioning, messaging, ICP, competitive analysis written or rethought | `positioning`, `messaging-framework`, `icp`, `competitive-scan` |
 | A new agent, skill or routine designed | `agent-design`, `skill-design`, `routine-design` |
-| A research wiki built from reading | `llm-wiki` |
+| A research wiki built from reading | an LLM-wiki skill, if one is installed |
 | One context file for one person | `product-marketing` |
 
 Outputs from those skills come back into the store at `working`.

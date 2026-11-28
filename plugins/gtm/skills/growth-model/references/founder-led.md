@@ -34,5 +34,5 @@ as permanent single point of failure; learning no longer compounding (same
 conversations, no new insight) — the cue to graduate to PLG/sales-led/etc.
 
 **Lineage.** YC canon (do things that don't scale; founder-led sales); Sean Ellis /
-Vohra (use the phase to find must-have signal before scaling); Inference doctrine
-(this maps to the advisor's "founder-led learning before scaling channels").
+Vohra (use the phase to find must-have signal before scaling); and the principle of
+founder-led learning before scaling channels.

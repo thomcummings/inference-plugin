@@ -304,7 +304,7 @@ Use these as lineage, not as copy:
 - Andrew Chen: adjacent users and channel decay.
 - Lenny / OpenView / Growth Unhinged: B2B growth channels, PLG realities, product-led
   marketing, product-led sales, growth hiring, and stage-aware scaling.
-- Inference doctrine: strategy before tactics, visible assumptions, and clear
+- Principles: strategy before tactics, visible assumptions, and clear
   recommendations a team can actually run.
 - Cold-start specifically: Paul Graham / YC ("Do Things That Don't Scale", launch
   repeatedly), and field practice on early-traction distribution, scrubbed to the

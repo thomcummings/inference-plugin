@@ -3,7 +3,7 @@
 Signals tell you *which* accounts to prioritise now and *when* to act. They feed
 tier promotion (`references/tiering-and-selection.md`), play triggers
 (`references/plays-and-systems.md`), and measurement. Presented neutrally: here's
-what each type is and where it helps; the client's stack and economics decide the
+what each type is and where it helps; the company's stack and economics decide the
 mix.
 
 ## Types of signal
@@ -31,7 +31,7 @@ every competitor can buy the same funding/hiring/topic feed, acting on it is
 table stakes, not advantage. The durable edge tends to sit in **proprietary**
 signals a competitor can't simply purchase: de-anonymised website visitors,
 followers/engagers of the company's and founders' content, and alumni from
-champion / closed-won accounts. This is a live view worth surfacing to a client,
+champion / closed-won accounts. This is a live view worth surfacing to a team,
 framed as a trade-off (breadth and ease of bought data vs the differentiation of
 owned signals), not as a mandate. Many programmes use both: bought data for
 breadth, owned signals for edge.
@@ -39,7 +39,7 @@ breadth, owned signals for edge.
 ## Signal clusters
 A single signal is weak; a **cluster** — several independent signals stacking on
 one account within a short window — is a strong, actionable prompt and the basis
-for the systems/agentic layer. Define which combinations matter for the client
+for the systems/agentic layer. Define which combinations matter for the team
 rather than reacting to every isolated ping.
 
 ## Practical guidance
@@ -47,7 +47,7 @@ rather than reacting to every isolated ping.
   1:many can run on lighter bought intent.
 - Name the false-positive cost: intent tools surface plenty of noise; a cluster
   and a fit filter (from `icp`) cut it.
-- Evidence-thin clients may have *no* signal tooling — then define the signals
+- Evidence-thin companies may have *no* signal tooling — then define the signals
   you'd want and the cheapest first source (often first-party web + CRM), rather
   than assuming a platform.
 

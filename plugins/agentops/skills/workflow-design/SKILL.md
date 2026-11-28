@@ -172,7 +172,7 @@ Three common shapes:
 
 ## Method lineage
 
-Part of the Inference agentops design set with `skill-design`,
+Part of the agentops design set with `skill-design`,
 `agent-design` and `routine-design`: each decides first whether the need
-belongs to it at all. The patterns come from Inference's own content,
+belongs to it at all. The patterns come from running content pipelines and from the
 debate-room and relay-loop workflows.

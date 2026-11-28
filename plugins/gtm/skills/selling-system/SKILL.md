@@ -10,7 +10,7 @@ description: >-
   room (business case + mutual action plan). Use for "get our sales team something to run
   with", "build a sales playbook", "what should we ask in discovery", "how do we qualify
   these leads", "help us win this deal", "the champion needs to sell this internally".
-  Downstream of positioning, messaging-framework, icp, win-loss-analysis; NOT for
+  Downstream of positioning, messaging-framework, icp and any win-loss evidence; NOT for
   personal negotiation or closing tactics on one live deal; consumes, never rewrites, positioning and messaging.
 ---
 
@@ -43,13 +43,13 @@ unlocks the rest, then do the work. If a prior stage is missing (no positioning,
 ICP, no win-loss), say so and either pull it in or proceed on a labelled assumption —
 don't silently build on sand.
 
-### Deliver the diagnosis without making the client feel stupid
+### Deliver the diagnosis without making the team feel stupid
 This skill diagnoses before it prescribes, and diagnosis is where the register can
 sting. The insight is the value; the delivery decides whether it lands or wounds. The
 line between root-cause and "you've been doing this wrong" is thin, and crossing it
 loses the room. Hold to these — they're the house voice rules that bite
 hardest here:
-- **Build on the client's framing; don't negate it.** They asked for a selling
+- **Build on the company's framing; don't negate it.** They asked for a selling
   system — a shared spine *is* the selling system, the deck is just its visible tip.
   Never open with "the real problem isn't what you asked for."
 - **Ban the "not X, but Y" reframe.** "The problem isn't a deck, it's discovery"
@@ -59,7 +59,7 @@ hardest here:
   improvising" → "there's no shared spine yet, so each AE has built their own." Same
   fact, no blame. Diagnose the *work*, not the person; avoid "you lose because you…".
 - **Flag the upstream gap once, then build.** Don't dwell on the diagnosis to prove
-  you caught it, and don't recite the client's own numbers back at them to show you
+  you caught it, and don't recite the company's own numbers back at them to show you
   read them. Name the lever, then get on with the work.
 
 Worked calibration — same diagnosis, two registers:
@@ -103,7 +103,7 @@ narrative for a specific live deal.
 
 Don't use for: the positioning or messaging itself (that's `positioning` /
 `messaging-framework` — this consumes them); the ICP definition (that's `icp`); the
-win-loss program (that's `win-loss-analysis` — a source here); personal
+win-loss programme (a source here, not this skill's job); personal
 negotiation and closing tactics on a single deal; or pure asset production with no system
 behind it (a one-off cold email is `cold-email`). If the buyer, the problem, or the
 differentiation isn't yet decided upstream, stop and name that — don't paper over a
@@ -139,7 +139,7 @@ flag, don't smooth over:
 - **Contradictions** — a battlecard, talk track, or objection reframe that fights the
   positioning or another asset. Name both sides; resolve to the positioning.
 - **Website battlecards** — competitive/objection content not grounded in win-loss
-  reality. Flag as unvalidated; route to `win-loss-analysis`.
+  reality. Flag as unvalidated; route to a win-loss review.
 - **Unrepeatable differentiation** — if it can't be said in one sentence a seller
   would actually use, it isn't done.
 - **Positioning drift** — live language that has wandered from the current
@@ -217,7 +217,7 @@ an agreed spine.
 7. Rank and sequence; never hand over a flat menu that outsources the cull.
 8. Keep the boundary: consume positioning/messaging/ICP, don't rewrite them.
 9. Deliver the diagnosis in the calibrated register (see "Lead with the call"):
-   build on the client's framing, no "not X but Y", blame the system not the people,
+   build on the company's framing, no "not X but Y", blame the system not the people,
    flag once then build.
 
 ## Voice
@@ -236,7 +236,7 @@ the call"; the full authority is the spec.
 - **Rubric drift watch** — when win rates diverge from fit scores, the qualification
   criteria have gone stale; re-baseline against recent wins.
 - **Deal post-mortem** — feed closed deals (won and lost) back into
-  `win-loss-analysis` so the objection map and battlecards stay honest.
+  a win-loss review so the objection map and battlecards stay honest.
 
 ## Method lineage
 Use as lineage, not copy. Pick a spine; credit it.
@@ -249,13 +249,13 @@ Use as lineage, not copy. Pick a spine; credit it.
   optimising for the buyer's internal consensus (the 5.4-buyer problem).
 - **JOLT (Dixon)** — handling indecision, not just objections.
 - **Bob Moesta / JTBD** — diagnosing the buyer's real job in their language.
-- **Inference doctrine** — strategy before tactics, evidence before diagnosis, lead
+- **Principles** — strategy before tactics, evidence before diagnosis, lead
   with the call, one primary over a flat menu.
 
 ## Handoffs
-- **← positioning / messaging-framework / icp / win-loss-analysis** — the inputs this
+- **← positioning / messaging-framework / icp / win-loss evidence** — the inputs this
   system is assembled from; if one is missing or stale, route back before building.
-- **→ win-loss-analysis** — when the objection map or battlecards need real evidence,
+- **→ a win-loss review** — when the objection map or battlecards need real evidence,
   or to close the deal post-mortem loop.
 - **within-skill** — Job 1 → Job 2 (discovery) → Job 3 (a qualified deal's narrative)
   is the natural chain.

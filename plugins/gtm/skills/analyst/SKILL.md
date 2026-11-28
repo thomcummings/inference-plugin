@@ -61,11 +61,11 @@ one flatters, choosing between multi-touch / mix-modelling / incrementality, the
 
 ## Mode: FRAMEWORK — build the measurement framework
 
-The deliverable: the client's driver tree plus its operating manual.
+The deliverable: the company's driver tree plus its operating manual.
 
 1. **Establish the value exchange.** What does the customer get, and what does the business
    get, at the moment of success? Propose 2–3 north star candidates with trade-offs and
-   recommend one — choosing it is a judgement call the client should see being made, not
+   recommend one — choosing it is a judgement call the team should see being made, not
    receive as a fait accompli. Start from the nearest archetype tree and adapt; note where
    this business deviates from its archetype, because the deviations are where its model
    is most itself.
@@ -84,7 +84,7 @@ The deliverable: the client's driver tree plus its operating manual.
    candidate, 3–4 inputs and a weekly habit, not a dashboard programme. State what this
    company should NOT measure yet, and when that changes.
 
-Ship in the practice's register: claims labelled (evidence / inference / judgement),
+Ship with claims labelled (evidence / inference / judgement),
 source key, challenge invited. British English.
 
 ## Mode: ADVISOR — "what should we measure for X?"
@@ -95,8 +95,8 @@ Invoked conversationally, often mid-plan or mid-brief. The response shape:
    number change? What does X exist to cause? If X's implied goal is muddled, surface that
    before any metrics ("you're asking how to measure the podcast; the open question is
    whether it's for pipeline or for access to guests — opposite metrics").
-2. **Locate the question in the tree.** If the client has a driver tree (from FRAMEWORK
-   mode or elsewhere in the engagement), the answer must connect to it: which driver does
+2. **Locate the question in the tree.** If the team has a driver tree (from FRAMEWORK
+   mode or elsewhere in the project), the answer must connect to it: which driver does
    X feed? Its judging metric is X's contribution to that driver — not a new free-floating
    number. If X feeds no driver, say so plainly: either the tree is missing a branch
    (propose it) or X is unjustified by the business's own model of itself (the more common

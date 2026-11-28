@@ -68,5 +68,5 @@ useful than a confident fiction.
 
 Lineage: Challenger / Gartner buyer-enablement (the 5.4-buyer consensus problem,
 teach-tailor-take-control), Dixon JOLT (indecision), MEDDICC (economic buyer,
-champion, paper process), Dunford (Sales Pitch, which shaped the narrative spine), Inference doctrine (honest
+champion, paper process), Dunford (Sales Pitch, which shaped the narrative spine), principles (honest
 degradation, evidence grading).

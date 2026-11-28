@@ -6,9 +6,9 @@ description: >
   channels (HN/Reddit/Discord/YouTube), messaging to technical audiences,
   documentation strategy, GEO/AI discoverability, dual-audience GTM
   (developers + executives), AI product positioning, DevRel, or developer
-  experience as marketing. Works in two modes: practical ("my client's PLG
+  experience as marketing. Works in two modes: practical ("my company's PLG
   isn't converting — what should I look at?") and educational ("explain how
-  GEO works for AI products"). Use proactively whenever a client situation
+  GEO works for AI products"). Use proactively whenever a real company situation
   involves developer tools, APIs, SDKs, or AI products marketed to builders.
 ---
 
@@ -21,7 +21,7 @@ developer marketing diverges from conventional B2B marketing.
 ## Detecting mode and context
 
 **Mode** — determine from the question:
-- **Practical**: specific client situation, "what should I do / look at / fix"
+- **Practical**: specific company situation, "what should I do / look at / fix"
 - **Educational**: wants to understand a concept, framework, or playbook
 
 **Context** — read the conversation carefully before deciding anything is
@@ -52,7 +52,7 @@ diagnoses that could apply to any SaaS.
   unblocks everything else
 ```
 
-Keep it sharp. This is for an advisor's internal use, not client-facing copy.
+Keep it sharp. This is working analysis, not customer-facing copy.
 
 **Educational mode**:
 ```
@@ -66,7 +66,7 @@ How it diverges from conventional marketing logic.
 Core mechanics.
 
 **Use this when...**
-Practical trigger — when to apply this with a client.
+Practical trigger — when to apply this to a real company.
 
 **Watch out for...**
 Common misapplication or failure mode.
@@ -160,7 +160,7 @@ API design is wrong." Poor docs are often a product problem, not a writing probl
 
 **GEO vs SEO:**
 The sources AI assistants cite often aren't the pages that rank top in Google
-for the same query, so the two need different strategies. Check the client's own
+for the same query, so the two need different strategies. Check the company's own
 analytics for how much traffic AI referrals bring and how it converts.
 
 **GEO tactics:**

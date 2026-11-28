@@ -4,7 +4,7 @@ description: >-
   Spot where AI, automation and agents change the economics of marketing work — and
   show the opportunity space. The lens that holds the thinking and tradeoffs of
   automation and agentic orchestration, callable by any other skill when an
-  automate-it / orchestrate-it / build-an-agent question surfaces. Use when a client
+  automate-it / orchestrate-it / build-an-agent question surfaces. Use when a team
   asks where AI or agents could help their marketing, wants an agent-readiness or
   agent-opportunity map, asks "could we do this with an agent", "what should we
   automate", "where's the leverage", or is weighing build-vs-augment for a workflow.
@@ -35,7 +35,7 @@ back rather than trying to own the whole decision.
 
 ## Two modes
 
-**Full map (default when invoked directly).** The client wants to know where the
+**Full map (default when invoked directly).** The team wants to know where the
 agentic leverage is across their marketing. Run the whole workflow and produce the
 opportunity map artefact. It works as the core of an agent-opportunity workshop or
 the org-design and immersion phase of an agent-teams build.
@@ -196,7 +196,7 @@ risk), then give a verdict.
 **If a plan or roadmap already exists**, mark each opportunity as **net-new** (the lens
 surfaced it) or **confirmed** (already on their plan — say so plainly). Spend the
 analysis on what's net-new, the re-sequencing, and the honest tradeoffs they've missed;
-don't relabel the client's own roadmap back to them as insight.
+don't relabel the company's own roadmap back to them as insight.
 
 | Verdict | Meaning |
 |---|---|
@@ -304,7 +304,7 @@ map → build plan.
 7. Test the substrate first; aim opportunities at working systems and clean data, and
    make the substrate fix a prerequisite opportunity when it's too weak to amplify.
 8. When a plan already exists, mark opportunities net-new vs confirmed and spend the
-   value on what's net-new — don't relabel the client's roadmap back as insight.
+   value on what's net-new — don't relabel the company's roadmap back as insight.
 9. Always say what the freed humans move toward — never leave it as an implied cut.
 10. Keep the boundaries: this lens shows and shapes the opportunity; specifying a
     persistent worker is agent-design, the role/human-split is org-design, the
@@ -322,7 +322,7 @@ map → build plan.
 - Judging capability from memory instead of a dated search.
 - Recommending data-dependent agents on dirty data or a workflow in flux — skipping the
   substrate test.
-- Relabelling the client's existing roadmap back to them as insight instead of marking
+- Relabelling the company's existing roadmap back to them as insight instead of marking
   what's net-new.
 - Producing the full map when another skill only asked a single question.
 
@@ -337,6 +337,6 @@ Use as lineage, not as copy:
   demand for human framing and judgement.
 - Asana × Anthropic (2024): productivity gains correlate with treating AI as a
   teammate, not a tool.
-- Inference doctrine: lead with the call, grade the evidence, hold sharp defensible
+- Principles: lead with the call, grade the evidence, hold sharp defensible
   opinions, produce an owned artefact with named handoffs.
 ```

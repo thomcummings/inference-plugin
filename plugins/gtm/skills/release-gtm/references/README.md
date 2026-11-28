@@ -8,7 +8,7 @@ the anchoring/cadence swaps that keep the skill from being SaaS-only.
 
 **What deliberately does NOT live here:** current channel fashions or tool-of-the-month
 tactics (which ProductHunt slot converts, whatever the new launch channel is). Those
-rot within a quarter. The skill grounds the channel mix in the client's *own* traction
+rot within a quarter. The skill grounds the channel mix in the company's *own* traction
 data (`evergreen/channels/`) at runtime, not in a fixed menu here.
 
 Files:
@@ -27,5 +27,5 @@ Files:
   distribution list), the internal-launch hit list, and the post-launch squeeze.
 
 Expandable: if a durable frame is missing, reason from first principles, say it's
-missing, and add a file. Keep capability/fashion facts out — ground those in the client's
+missing, and add a file. Keep capability/fashion facts out — ground those in the company's
 traction at runtime.

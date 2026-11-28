@@ -191,4 +191,4 @@ This is rare. Default to making a recommendation. But the option exists.
 
 - Margaret Mark and Carol S. Pearson, *The Hero and the Outlaw* (2001): the twelve
   archetypes, which build on Carl Jung's work on archetypes.
-- Inference doctrine: derive the archetype from the strategy, not from taste.
+- Principles: derive the archetype from the strategy, not from taste.

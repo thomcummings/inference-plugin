@@ -5,9 +5,9 @@ business; keep the legends, the two-register split, the card format, and The Cal
 
 ---
 
-# [Client] channel map — [engagement phase]
+# [Company] channel map — [period]
 
-> Prepared by [author] ([practice]) · [Month Year] · prepared for review with [client contact].
+> Prepared by [author] · [Month Year] · prepared for review with [reader].
 >
 > Two registers. **Channels** — every route to market, activated or not, each with a status, a
 > provisional health read, and a recommendation with its reasoning. **Plays** — initiatives that

@@ -334,5 +334,5 @@ Use these as lineage, not as copy:
   current fit.
 - Lenny / OpenView / Growth Unhinged: B2B growth channels, PLG realities,
   product-led marketing, sales-assist, and stage-aware hiring.
-- Inference doctrine: strategy before tactics, evidence before diagnosis, and concise
+- Principles: strategy before tactics, evidence before diagnosis, and concise
   recommendations with visible assumptions.

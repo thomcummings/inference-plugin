@@ -54,7 +54,7 @@ gate, or run the spec interview in-room if the user is present and asks).
   │      └─ pass fails → failure ladder (§3); never blind-redispatch
   │
   ├─ 3. OVERLAY REVIEW (only when the repo's AGENTS.md mandates one,
-  │      e.g. siteops steward-review on the website) — fresh agent at the
+  │      e.g. a design or brand review on a website) — fresh agent at the
   │      settled head SHA
   │
   ├─ 4. REVIEW  — one fresh reviewer pass (relay-review)
@@ -229,5 +229,5 @@ what each gate said, what is left for the operator (usually: merge).
   tracker, the PR and the head SHA first.
 
 Sibling contracts: relay-spec (interview + filing), relay-build (builder
-pass), relay-review (reviewer pass). The website overlay contract lives in that repo's
-AGENTS.md and siteops:steward-review.
+pass), relay-review (reviewer pass). Any overlay review contract lives in that repo's
+AGENTS.md.

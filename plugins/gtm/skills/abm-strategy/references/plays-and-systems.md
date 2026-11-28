@@ -25,7 +25,7 @@ Build a grid: tiers (1:1 / 1:few / 1:many) down one axis, account stages
 (Unaware → Aware → Engaged → Evaluating → Buying → Customer, from
 `funnel-stages.md`) across the other. For each
 live cell, define the play. This is the durable, teachable core — it works for a
-client with a spreadsheet and an inbox.
+team with a spreadsheet and an inbox.
 
 Depth scales with tier: 1:1 plays are bespoke per account; 1:few reuse assets
 across the cluster; 1:many are programmatic (dynamic ads, web/email
@@ -48,7 +48,7 @@ recommending the systems layer, check:
 - **Capacity & governance:** can someone configure ICP/signal sources, set
   thresholds, and review output? Who owns a bad auto-send?
 
-If the client clears the floor, design the systems layer as an *advanced upgrade*
+If the team clears the floor, design the systems layer as an *advanced upgrade*
 to the classic plays, and hook `agentic-opportunity` to map exactly which steps
 should be automated vs kept human, honest about cost, drift and maintenance. If
 they don't clear it, keep them on the classic backbone and name the systems layer

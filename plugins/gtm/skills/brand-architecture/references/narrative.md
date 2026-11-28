@@ -167,7 +167,7 @@ Before building narrative, ensure you have:
 
 ### Step 2: Discover the Shift
 
-Workshop approach (recommended for client engagements):
+Workshop approach (recommended for team sessions):
 
 1. Ask the leadership team: "What's changing in your customers' world that creates both opportunity and risk?"
 2. Collect 5-10 candidate shifts
