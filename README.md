@@ -14,7 +14,7 @@ asks only for what's missing, and leaves you a working document you can act on.
 |---|---|---|
 | [`gtm`](./plugins/gtm) | Marketing and go-to-market strategy | 30 |
 | [`thinking-tools`](./plugins/thinking-tools) | Thinking a hard call through before you commit | 3 |
-| [`agentops`](./plugins/agentops) | Designing the skills, agents, routines and workflows in your own setup | 4 |
+| [`agentops`](./plugins/agentops) | Designing the skills, agents, routines and workflows in your own setup | 6 |
 | [`relay-loop`](./plugins/relay-loop) | Shipping software through a human-gated agent loop | 11 |
 
 ## Start here
@@ -26,8 +26,8 @@ Pick the path that matches the job in front of you.
   into words a team can use.
 - **You have a plan and want it tested.** Run `/thinking-tools:sharpen-strategy` on the
   whole plan, then `/thinking-tools:pressure-test` on the biggest bet inside it.
-- **You want agents doing real work, safely.** Run `/agentops:skill-design` before you
-  build anything new, and `/relay-loop:relay-spec` to turn an idea into a build-ready
+- **You want agents doing real work, safely.** Run `/agentops:wiring-check` to see what
+  your setup is missing, `/agentops:skill-design` before you build anything new, and `/relay-loop:relay-spec` to turn an idea into a build-ready
   issue.
 
 Give the skills a context folder first (`/gtm:context-layer`) and every one of them gets
@@ -76,6 +76,8 @@ tradeoffs, and leaves the strategic judgement to you.
 
 | Skill | What it does |
 |---|---|
+| `wiring-check` | Reads the trail you leave working with AI and finds what your setup is missing: a skill, a rule, context, a routine or a script |
+| `skill-research` | Researches a discipline before you write a skill for it, and hands skill-design an owner-approved brief |
 | `skill-design` | Decides whether a need is a skill at all, then designs, trials and places it |
 | `agent-design` | Decides whether a need is a persistent agent, then designs its card, deployment and trial |
 | `routine-design` | Decides whether a recurring job is a routine, then designs its contract, method skill and thin scheduler prompt |
