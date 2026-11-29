@@ -281,12 +281,13 @@ The three tests, run against real work:
 Pass condition covers all three. A skill that keeps failing the same test is
 retired or rewritten, not re-trialled indefinitely.
 
-Full with-and-without benchmarking — running the task twice, once with the
-skill and once without, and comparing — is the **advanced extension**, not the
-default. Escalate to it only when **both** apply: the output is objectively
-checkable, and the skill will run often enough to repay the setup. For
-subjective work (writing, design, strategy) it measures nothing the principal
-cannot see faster by reading two outputs.
+Full benchmarking — running the task with and without the skill, or with the
+old and new version, and having blind judges score both — is the **advanced
+extension**, not the default for a new skill. Reach for it when a restructure
+or rewrite changes an existing skill that people already rely on, or when the
+principal's own read of two outputs is likely to be anchored on which one they
+expect to win. It works for subjective work too, as long as the judge is blind
+and scores against a fixed rubric. Run it with evals in before-after mode.
 
 ## 6. The shape
 

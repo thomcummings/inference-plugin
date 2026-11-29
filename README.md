@@ -57,7 +57,7 @@ tradeoffs, and leaves the strategic judgement to you.
 
 | Area | Skills |
 |---|---|
-| Foundations | `positioning`, `point-of-view`, `content-model`, `messaging-framework`, `language-market-fit`, `icp`, `competitive-scan`, `context-layer` |
+| Foundations | `positioning`, `point-of-view`, `content-model`, `messaging-framework`, `language-market-fit`, `icp`, `competitive-scan`, `context-layer`, `learning-loop` |
 | Brand | `brand-architecture`, `brand-archetype`, `essence-craft`, `naming`, `marketing-psychologist` |
 | Growth | `growth-model`, `growth-bets`, `channel-map`, `campaign-brief`, `release-gtm`, `dev-mktg`, `pricing-packaging` |
 | Plans and decisions | `marketing-plan`, `marketing-board-update`, `analyst`, `org-design`, `agentic-opportunity` |
@@ -78,6 +78,8 @@ tradeoffs, and leaves the strategic judgement to you.
 |---|---|
 | `wiring-check` | Reads the trail you leave working with AI and finds what your setup is missing: a skill, a rule, context, a routine or a script |
 | `skill-research` | Researches a discipline before you write a skill for it, and hands skill-design an owner-approved brief |
+| `codify-taste` | Turns your corrections into rules (with the reason, the tell and the fences), a golden set and a rubric, and releases rule changes in tested batches |
+| `evals` | Blind, independently judged tests of an AI system: did a change help, does it beat a plain assistant, can it ship |
 | `skill-design` | Decides whether a need is a skill at all, then designs, trials and places it |
 | `agent-design` | Decides whether a need is a persistent agent, then designs its card, deployment and trial |
 | `routine-design` | Decides whether a recurring job is a routine, then designs its contract, method skill and thin scheduler prompt |
