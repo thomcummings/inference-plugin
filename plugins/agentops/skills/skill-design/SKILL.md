@@ -10,8 +10,8 @@ description: >-
   in favour of an edit to an existing skill, a context note, a mode, a routine,
   an agent or a script. Also use to restructure a skill that has outgrown its
   SKILL.md, review one that has drifted or stopped firing, or retire one. Do
-  not use for one-off prompts, for writing the domain material a skill encodes,
-  or for building or customising a plugin.
+  not use for one-off prompts, for researching or writing the domain material
+  a skill encodes (skill-research), or for building or customising a plugin.
 ---
 
 # Skill Design
@@ -44,8 +44,14 @@ is for routing once it has.
 
 **Do not use this** for writing or tuning a one-off prompt; for authoring the
 domain material a skill encodes (a positioning framework, a brand canon — the
-skill holds the method, the practitioner holds the material); or for
-scaffolding, packaging or customising a plugin.
+skill holds the method, the practitioner holds the material; researching it
+is **skill-research**); or for scaffolding, packaging or customising a plugin.
+
+If an approved research brief from **skill-research** exists for this skill,
+read it before the interview: it answers much of Job, Method and the
+exclusions, its recommended sequence and decision rules are the method's
+material, and its seed tests are the starting point for box 5. A brief still
+marked `draft` has open owner decisions; resolve those first.
 
 ## 0. Substrate
 
