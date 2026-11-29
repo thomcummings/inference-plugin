@@ -16,12 +16,13 @@ working document.
 
 | Area | Skills |
 |---|---|
+| Getting started | `route` |
 | Foundations | `positioning`, `point-of-view`, `content-model`, `messaging-framework`, `language-market-fit`, `icp`, `competitive-scan`, `context-layer`, `learning-loop` |
-| Brand | `brand-architecture`, `brand-archetype`, `essence-craft`, `naming`, `marketing-psychologist` |
+| Brand and voice | `brand-architecture`, `brand-archetype`, `essence-craft`, `naming`, `marketing-psychologist`, `voice` |
 | Growth | `growth-model`, `growth-bets`, `channel-map`, `campaign-brief`, `release-gtm`, `dev-mktg`, `pricing-packaging` |
 | Plans and decisions | `marketing-plan`, `marketing-board-update`, `analyst`, `org-design`, `agentic-opportunity` |
 | Sales and ABM | `selling-system`, `abm-strategy`, `abm-setup`, `abm-ops` |
-| Content production | `news-angles` |
+| Content production | `news-angles`, `proof-and-claims` |
 
 Some skills hand off to others by name. A handoff to a skill you haven't installed is a
 suggestion, not a requirement. For stress-testing a plan or a single bet, install

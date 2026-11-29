@@ -181,3 +181,57 @@ This review is about the role and process, not about evaluating named candidates
 ## What not to hire yet
 - ...
 ```
+
+## F. Hiring plan
+
+Only once the hire is agreed and the role scorecard (B) exists. Role-level only: no
+named candidates.
+
+```markdown
+# Hiring plan — [role]
+
+> Scorecard: [link]. Process: [n] stages over [n] weeks. Work sample: [one line].
+> Decision owner: [person].
+
+## Process
+| Stage | Tests (scorecard capabilities) | Run by | Length |
+|---|---|---|---|
+| 1. ... | ... | ... | ... |
+
+## Interview questions
+### [Capability]
+| Question (past work) | Strong answer contains | Weak answer contains |
+|---|---|---|
+| ... | ... | ... |
+
+## Work sample
+- Tests:
+- Brief:
+- Materials (made-up or public only):
+- Time limit (max 2–3 hours):
+- AI tools: allowed / how they're scored
+- Rubric:
+| Criterion (from scorecard) | 1 | 3 | 5 |
+|---|---|---|---|
+
+## Debrief format
+1. Each interviewer scores only their assigned capabilities, with evidence, before
+   any discussion.
+2. Panel compares scores capability by capability; disagreements resolved on
+   evidence, not impressions.
+3. Decision owner makes the call against the scorecard.
+
+## 30/60/90
+| Period | Owns | Learns | Ships | Agents / workflows from day one |
+|---|---|---|---|---|
+| 0–30 | ... | ... | ... | ... |
+| 31–60 | ... | ... | ... | ... |
+| 61–90 | ... | ... | ... | ... |
+
+Day-one context needed (and whether it exists): ...
+Scorecard check-ins: day 30, day 90.
+
+## Hands to a human
+Compensation, contract, references, right-to-work checks, and any judgement about a
+named candidate.
+```
