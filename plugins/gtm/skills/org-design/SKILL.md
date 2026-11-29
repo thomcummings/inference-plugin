@@ -8,8 +8,12 @@ description: >-
   own it?", "review this job description", "how should we structure marketing for the next
   stage?", or "should this be a hire, an agency, a freelancer, a workflow, a tool, or an
   agent?". Treats a hiring question as a symptom of a capability gap. Produces a
-  capability decision memo, role scorecard, JD review, human-agent operating model, or
-  team design map. Founder-led to teams of ~5-10, plus fractional. NOT for named
+  capability decision memo, role scorecard, JD review, human-agent operating model,
+  team design map, or, once a hire is agreed, a hiring plan (structured interview loop,
+  work-sample task, debrief rubric, 30/60/90 onboarding with the human-agent split).
+  Also use on "we're hiring a [role], plan the process", "what should the take-home
+  be", "write the interview questions for this role", "plan their first 90 days".
+  Founder-led to teams of ~5-10, plus fractional. NOT for named
   candidates, compensation, employment law, redundancy, performance or HR disputes — those
   go to a human. Hand growth-motion questions to growth-model, agent economics to
   agentic-opportunity, buyer clarity to icp/positioning.
@@ -192,7 +196,36 @@ Use the Identity / Capability / Governance frame from the hybrid-teams doctrine:
 Always name the human quality bar: what only the human can decide, review criteria,
 failure modes to watch. Use the **human-agent operating model** template.
 
-### 8. Close with the minimum next step
+### 8. If the hire is agreed, plan how to run it
+
+Only after the capability read says "hire" and a role scorecard (mode B) exists. If
+there's no scorecard, write it first: every later step tests against it.
+
+1. **Process.** Four to six stages, each testing named scorecard capabilities and
+   nothing else. Say which capability each stage tests and who runs it. Cut any stage
+   that tests nothing on the scorecard.
+2. **Interview questions.** Per capability, two or three questions about past work
+   ("walk me through the last launch you ran end to end") with what a strong, average
+   and weak answer contains. No hypotheticals where past work exists, no trick
+   questions, the same questions for every candidate.
+3. **Work sample.** One task that mirrors the real first-90-day work, at most two to
+   three hours, using made-up or public material (never the company's live problems
+   unpaid). State what it tests, the brief, the materials, and a scoring rubric tied to
+   the scorecard. For AI-era roles, say whether and how the candidate may use AI tools,
+   and score how they use them rather than banning them.
+4. **Debrief format.** A role-level template: each interviewer scores their assigned
+   capabilities against the rubric with evidence before discussion, then the panel
+   compares. This skill writes the format; it never scores or compares named
+   candidates (see the safety boundary).
+5. **30/60/90.** What the hire owns, learns and ships in each period, which work goes
+   to agents or workflows from day one, the context they need on day one (and whether
+   it exists yet), and the check-ins where the scorecard is revisited.
+6. **Stop at the offer.** Compensation, contracts, references and right-to-work checks
+   go to a human.
+
+Use the **hiring plan** template.
+
+### 9. Close with the minimum next step
 
 End with the smallest move that resolves the uncertainty: rewrite the role brief; run
 a 2-4 week workflow experiment; build a lightweight agent prototype; create a
@@ -211,6 +244,9 @@ Pick the mode that fits the request; templates in `references/output-templates.m
 - **D. Human-agent operating model** — when the answer is agent/workflow, or an
   explicit split question.
 - **E. Team design map** — "how should we structure marketing for the next stage?".
+- **F. Hiring plan** — the hire is agreed and the scorecard exists: "plan the
+  process", "what should the take-home be", "interview questions for this role",
+  "plan their first 90 days". See step 8.
 
 Save as a draft/working artefact; never silently overwrite an agreed spine.
 
@@ -229,6 +265,8 @@ Save as a draft/working artefact; never silently overwrite an agreed spine.
 9. If recommending an agent/workflow, define Identity / Capability / Governance and the
    human quality bar.
 10. Name what must be encoded into Memory so the system stops starting from scratch.
+11. In a hiring plan, every stage, question and task tests a scorecard capability, and
+   the same process applies to every candidate.
 
 ## Evals / regression set
 

@@ -9,10 +9,11 @@ description: >-
   reference answers and pass criteria, and derives a scoring rubric. Also runs
   the release step: batch rule changes, check them against the golden set, log
   and version them. Use on "write down how I judge this", "turn my feedback
-  into rules", "the AI keeps getting this wrong", "make it sound like me",
+  into rules", "the AI keeps getting this wrong",
   "build a golden set", "write a rubric for our output", "release the new rules", even when the word
   taste is not used. Not for running the eval itself (evals), logging what a
-  market experiment proved (learning-loop), a brand voice guide for people
+  market experiment proved (learning-loop), capturing a writing voice and
+  rewriting drafts in it (voice), a brand voice guide for people
   (messaging or brand skills), or building a whole new skill (skill-design).
 ---
 
