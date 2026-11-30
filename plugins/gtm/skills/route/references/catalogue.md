@@ -80,3 +80,9 @@ Do not edit by hand; rerun the script after any skill changes.
 | `thinking-tools:debate-room` | Convene a room of opinionated expert personas to debate a question and produce a multi-viewpoint answer that's sharper than any single perspective. | Not for grilling one plan to shared understanding (sharpen-strategy) or a go/no-go on one move (pressure-test). |
 | `thinking-tools:pressure-test` | The go/no-go gate before a bet is placed. | Not for thinking through a whole plan (sharpen-strategy). |
 | `thinking-tools:sharpen-strategy` | Sharpen a strategy or plan (marketing, GTM, events, product, org, a hire's first six months) by questioning it in short rounds until the user and Claude mean the same thing by it, writing a glossary of agreed terms and a log of the key bets as the session goes. | Not for a go/no-go on one proposed move (pressure-test), a panel of expert viewpoints (debate-room), building positioning from scratch (positioning), turning agreed strategy into a committed, budgeted plan (marketing-plan), or creative, naming and copy work, where constant questioning kills momentum. |
+
+## website
+
+| Skill | Job | Not for |
+| :---- | :-- | :------ |
+| `website:site-check` | Check one web page against four playbooks (search basics, AI search, metadata and sharing, accessibility), give it a level from 0 to 3 on each, and hand back a short, ranked fix list with the exact new text or tag for each fix. | Not for a whole-site crawl or audit, rewriting the page (messaging or copywriting skills), developing positioning (positioning), or ranking and traffic analysis, which needs Search Console data. |
