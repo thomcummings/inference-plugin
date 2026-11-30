@@ -36,7 +36,7 @@ that goes to market gets a campaign-brief, and metrics route through the measure
 framework. If none of that upstream work exists, the plan can still be built — gather the
 minimum facts honestly, mark it priors-led, and expect the 90-day re-plan to matter more.
 
-Three principles:
+Four principles:
 
 1. **A plan is a set of refusals.** Diagnosis always surfaces more than the team can do.
    The plan's value is the cut — deferred, stopped, declined, each with a reason. A plan
@@ -46,6 +46,14 @@ Three principles:
    and when the arithmetic says no, the plan says no, out loud, and forces the trade-off.
 3. **Foundations before amplification.** Attribution, conversion surfaces, positioning and
    proof get fixed before money is poured into traffic. The sequence must show this logic.
+4. **Dependency, not diary.** Order comes from dependency: what must be decided or proved
+   first, the evidence that answers it, and the condition that advances, stops or rethinks
+   the work. Dates go on top of that order, never in place of it. A date earns its place
+   when there's a real deadline, when the 90-day sprint needs it to be run, or when the
+   duration changes what an experiment can show. Otherwise it is false precision: progress
+   against the calendar starts to look like progress against the strategy. The inverse miss
+   counts too. Dropping the order to avoid inventing dates leaves a plan nobody can act on.
+   Lose the invented diary, keep the spine.
 
 ## Workflow
 
@@ -127,6 +135,13 @@ detail months 4–12; they get re-planned, and pretending otherwise is theatre. 
 sprint**: full detail — moves per workstream by fortnight, owners, dependencies, quick-wins
 woven through, and the stops executed in weeks 1–2 (stops release the capacity and cash the
 starts need; schedule them first).
+
+Build the sprint in dependency order first, then lay the fortnights over it (principle 4).
+For each move, name what it waits on and what it unlocks. A move that waits on nothing can
+start in week 1; a move that waits on a proof sits behind that proof's checkpoint, not on a
+date picked to fill the grid. Don't invent cadences, check-ins or founder task lists to make
+the sprint look concrete. If a fortnight has nothing in it because the work ahead is gated,
+leave it light and say what it is waiting for.
 
 ### Step 5 — The refusals register (mandatory)
 

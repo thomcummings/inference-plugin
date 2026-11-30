@@ -17,7 +17,7 @@ working document.
 | Area | Skills |
 |---|---|
 | Getting started | `route` |
-| Foundations | `positioning`, `point-of-view`, `content-model`, `messaging-framework`, `language-market-fit`, `icp`, `competitive-scan`, `context-layer`, `learning-loop` |
+| Foundations | `positioning`, `point-of-view`, `content-model`, `messaging-framework`, `language-market-fit`, `icp`, `customer-panel`, `competitive-scan`, `context-layer`, `learning-loop` |
 | Brand and voice | `brand-architecture`, `brand-archetype`, `essence-craft`, `naming`, `marketing-psychologist`, `voice` |
 | Growth | `growth-model`, `growth-bets`, `channel-map`, `campaign-brief`, `release-gtm`, `dev-mktg`, `pricing-packaging` |
 | Plans and decisions | `marketing-plan`, `marketing-board-update`, `analyst`, `org-design`, `agentic-opportunity` |

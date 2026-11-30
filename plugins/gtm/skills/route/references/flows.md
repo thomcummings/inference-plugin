@@ -40,6 +40,9 @@ believe, `gtm:language-market-fit` when buyers use different words.
 2. `thinking-tools:pressure-test`: go or no-go on the biggest bet.
 3. `thinking-tools:debate-room`: when experts would disagree.
 
+Around it: `gtm:customer-panel` for how your own customers would react, and
+`thinking-tools:pressure-test` also checks advice you were given before you act on it.
+
 ## Ship something
 
 - A launch: `gtm:release-gtm`, then `gtm:campaign-brief`.

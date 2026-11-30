@@ -1,19 +1,18 @@
 ---
 name: pressure-test
 description: >-
-  The go/no-go gate before a bet is placed. Use when the user wants a proposed move
-  stress-tested before committing money, time or attention: a campaign, a new channel,
-  a launch, a hire, a new product line, a rebrand, a big spend, a "should we do this?"
-  Trigger on "pressure-test this", "gut-check this", "is this worth doing",
-  "talk me out of this", "go/no-go", "before we build this funnel", "should we
-  bother", "am I about to waste money on this". The skill plays the skeptic ITSELF
-  using what it already knows about the team, then interrogates only the load-bearing
-  unknowns, and exits to a verdict: kill, shrink, proceed-with-cheapest-proof, or
-  not-yet (fix this gap first). Not a root-cause analysis (that diagnoses something already
-  broken, backward-looking). Not growth-bets (that generates and ranks a portfolio;
-  pressure-test judges one proposed move and hands the survivor to it). Not a panel
-  of personas — the judgement is the advisor's. Not for aligning a whole plan
-  (sharpen-strategy).
+  The go/no-go gate before a bet is placed. Use when a proposed move needs
+  stress-testing before money, time or attention is committed: a campaign, channel,
+  launch, hire, product line, rebrand or big spend. Trigger on "pressure-test this",
+  "gut-check this", "is this worth doing", "talk me out of this", "go/no-go", "should
+  we bother", "am I about to waste money on this". Plays the sceptic itself from what
+  it knows about the team, interrogates only the load-bearing unknowns, and exits to a
+  verdict: kill, shrink, proceed with the cheapest proof, or not yet. Also reviews
+  advice before acting on it: "is this advice any good", "the agency says we should
+  X", "sanity-check what ChatGPT told us". Not a root-cause analysis (diagnoses what
+  already broke). Not growth-bets (ranks a portfolio; this judges one move). Not a
+  panel of personas (customer-panel, debate-room). Not for thinking through a whole
+  plan (sharpen-strategy).
 ---
 
 # Pressure-test
@@ -64,6 +63,9 @@ on someone's money is not the place for flourish.
 - "How should this whole business grow?" -> `growth-model`.
 - The move is small, cheap and reversible. Pressure-testing a £200 reversible test is
   ceremony. Tell them to just run it and watch the signal.
+- A whole plan or strategy the person wrote and wants to think through with you ->
+  `sharpen-strategy`. Advice someone else gave them, which they're deciding whether to
+  act on, is this skill's advice-review mode.
 
 ## Inputs to read first (don't ask what you can look up)
 
@@ -164,6 +166,27 @@ known", then hand to the skill that produces X:
 
 Name the gap, the skill, and what to bring back. Don't fake a verdict on missing
 foundations.
+
+## Mode: review a piece of advice
+
+Sometimes the thing on the table isn't a move the team came up with, but advice they
+were given: an AI assistant's answer, an agency recommendation, a consultant's deck, a
+board member's suggestion. The question is the same (should we act on this?), but the
+advice has to be checked before the move it recommends can be tested.
+
+1. **Restate the advice as the move it implies.** "Post daily on LinkedIn" becomes "put
+   about five hours a week of founder time into LinkedIn for a quarter".
+2. **Check it against the failure patterns** in `references/advice-failure-patterns.md`.
+   Name only the patterns actually present, with the line that shows each one. Most bad
+   advice isn't false; it's true in general and wrong here.
+3. **Separate what holds from what doesn't.** Good advice often has one sound core
+   wrapped in generic padding. Keep the core.
+4. **Run the move that survives** through the normal workflow above: the load-bearing
+   tests, the two gates, the verdict.
+
+Output: lead with whether to act on it (act / act on the core only / don't, and why),
+then the patterns found, what holds, and the verdict on the surviving move. Don't
+rewrite the advice into your own version unless asked; the job is the judgement.
 
 ## Output template
 
