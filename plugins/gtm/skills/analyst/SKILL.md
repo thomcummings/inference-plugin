@@ -2,8 +2,8 @@
 name: analyst
 description: >-
   The measurement challenger. Two modes: FRAMEWORK builds a KPI driver tree — north
-  star, driver metrics, activity metrics, guardrails, with
-  owner/cadence/source/baseline per metric and an instrumentation gap list; ADVISOR
+  star, driver metrics, activity metrics, guardrails, an owner per driver and a list of
+  what can't be measured yet; ADVISOR
   answers "what's the right measurement for X?" mid-anything, challenging the premise
   first. Also decides what to believe when sources disagree or a channel's credit is
   disputed. Trigger on "measurement framework", "KPI tree", "north star metric",
@@ -61,7 +61,7 @@ one flatters, choosing between multi-touch / mix-modelling / incrementality, the
 
 ## Mode: FRAMEWORK — build the measurement framework
 
-The deliverable: the company's driver tree plus its operating manual.
+The deliverable: the company's driver tree, its guardrails, and what can't be measured yet.
 
 1. **Establish the value exchange.** What does the customer get, and what does the business
    get, at the moment of success? Propose 2–3 north star candidates with trade-offs and
@@ -75,11 +75,11 @@ The deliverable: the company's driver tree plus its operating manual.
 3. **Attach guardrails** — for each driver, the counter-metric that catches gaming or
    collateral damage. A tree without guardrails teaches a team to hit numbers by breaking
    things you weren't watching.
-4. **Make every metric operable.** Per metric: owner, source (system + report), cadence,
-   baseline (or "unknown — instrumentation gap"), target with date, leading/lagging
-   relative to its parent. Be ruthless about the gap list — what can't be measured today
-   and the cheapest fix for each is often the most valuable page. A framework that
-   pretends the data exists is worse than no framework.
+4. **Check the tree against reality.** Give each driver one owner, and for each metric
+   say where the number would come from today, or mark it "unknown — instrumentation
+   gap". Be ruthless about the gap list — what can't be measured today and the cheapest
+   fix for each is often the most valuable page. A framework that pretends the data
+   exists is worse than no framework.
 5. **Size it to the stage** (see frameworks.md): a pre-revenue company gets one north star
    candidate, 3–4 inputs and a weekly habit, not a dashboard programme. State what this
    company should NOT measure yet, and when that changes.
@@ -119,6 +119,14 @@ Invoked conversationally, often mid-plan or mid-brief. The response shape:
    and band the confidence using the attribution honesty tiers.
 
 Advisor answers are short — the challenge, the tree location, and the three numbers.
+
+## Scope
+
+This skill is a one-off judgement: it builds the tree and answers measurement questions
+as they come up. It does not keep a standing metrics register, run recurring tracking or
+data-quality checks, or write the weekly numbers report. Those are ongoing operations; if
+the user wants one of them, say plainly that it is outside this skill and give the tree or
+the answer it would start from.
 
 ## Handoffs
 
