@@ -6,17 +6,16 @@ and written to make AI agents sharper marketing partners, not faster content mac
 
 ## What's here
 
-Five Claude Code plugins in one marketplace. Each skill turns a piece of marketing or
+Four Claude Code plugins in one marketplace. Each skill turns a piece of marketing or
 operating practice into a workflow an agent can run with you: it reads your context,
 asks only for what's missing, and leaves you a working document you can act on.
 
 | Plugin | For | Skills |
 |---|---|---|
-| [`gtm`](./plugins/gtm) | Marketing and go-to-market strategy | 35 |
+| [`gtm`](./plugins/gtm) | Marketing and go-to-market strategy | 36 |
 | [`thinking-tools`](./plugins/thinking-tools) | Thinking a hard call through before you commit | 3 |
 | [`agentops`](./plugins/agentops) | Designing the skills, agents, routines and workflows in your own setup | 8 |
 | [`relay-loop`](./plugins/relay-loop) | Shipping software through a human-gated agent loop | 11 |
-| [`website`](./plugins/website) | Checking a page for search, AI search, sharing and accessibility | 1 |
 
 ## Start here
 
@@ -65,6 +64,7 @@ tradeoffs, and leaves the strategic judgement to you.
 | Plans and decisions | `marketing-plan`, `marketing-board-update`, `analyst`, `org-design`, `agentic-opportunity` |
 | Sales and ABM | `selling-system`, `abm-strategy`, `abm-setup`, `abm-ops` |
 | Content production | `news-angles` (finds the stories you could get covered for and grades news vs announcement), `proof-and-claims` (checks every claim is backed, allowed and current before it ships) |
+| Website | `site-check` (levels one page on search, AI search, sharing and accessibility, and drafts the fixes) |
 
 ### Thinking tools (`thinking-tools`)
 
