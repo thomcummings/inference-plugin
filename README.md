@@ -6,7 +6,7 @@ and written to make AI agents sharper marketing partners, not faster content mac
 
 ## What's here
 
-Four Claude Code plugins in one marketplace. Each skill turns a piece of marketing or
+Five Claude Code plugins in one marketplace. Each skill turns a piece of marketing or
 operating practice into a workflow an agent can run with you: it reads your context,
 asks only for what's missing, and leaves you a working document you can act on.
 
@@ -16,6 +16,7 @@ asks only for what's missing, and leaves you a working document you can act on.
 | [`thinking-tools`](./plugins/thinking-tools) | Thinking a hard call through before you commit | 3 |
 | [`agentops`](./plugins/agentops) | Designing the skills, agents, routines and workflows in your own setup | 8 |
 | [`relay-loop`](./plugins/relay-loop) | Shipping software through a human-gated agent loop | 11 |
+| [`website`](./plugins/website) | Checking a page for search, AI search, sharing and accessibility | 1 |
 
 ## Start here
 
