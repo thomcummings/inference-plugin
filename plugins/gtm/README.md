@@ -23,6 +23,7 @@ working document.
 | Plans and decisions | `marketing-plan`, `marketing-board-update`, `analyst`, `org-design`, `agentic-opportunity` |
 | Sales and ABM | `selling-system`, `abm-strategy`, `abm-setup`, `abm-ops` |
 | Content production | `news-angles`, `proof-and-claims` |
+| Website | `site-check` |
 
 Some skills hand off to others by name. A handoff to a skill you haven't installed is a
 suggestion, not a requirement. For stress-testing a plan or a single bet, install

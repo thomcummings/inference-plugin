@@ -88,4 +88,4 @@ Use `templates/report.md`. Save it as `site-check/<page-slug>/report.md` next to
 
 - The page's message is unclear and the fix is bigger than a sentence: `positioning`, then `messaging-framework`.
 - The claims need sources before they can be made specific: `context-layer`.
-- Many pages need the same checks on a schedule: `routine-design`, to turn this into a recurring check.
+- Many pages need the same checks on a schedule: `routine-design` (agentops plugin), to turn this into a recurring check.
