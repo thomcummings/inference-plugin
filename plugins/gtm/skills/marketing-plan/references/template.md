@@ -66,7 +66,9 @@ One paragraph per horizon. Detail lives in the sprint; H2+ are re-planned at the
 ## The 90-day sprint
 
 [Per-fortnight view: moves × workstream, owners, dependencies. Stops scheduled weeks 1–2
-with the cash/time each releases. Quick-wins woven through, bounded effort stated.]
+with the cash/time each releases. Quick-wins woven through, bounded effort stated.
+Each move names what it waits on and what it unlocks; gated moves sit behind their
+checkpoint, not on an invented date. No made-up cadences or check-ins.]
 
 ## Workstreams
 

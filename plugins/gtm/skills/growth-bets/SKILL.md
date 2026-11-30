@@ -9,7 +9,9 @@ description: >-
   to channel-map. Prefer running it after growth-model has set the engine and motion;
   if no model exists, infer a lightweight one first and label it. Produces a small,
   evidence-graded portfolio of bets with assumptions, proof steps, metrics,
-  owner/capacity notes, stop criteria, and handoffs. Not for the growth model itself
+  owner/capacity notes, stop criteria, and handoffs. Also runs the scale-readiness
+  check: "should we scale X", "is this channel ready for more budget", "can we
+  double down", "should we hire for this yet". Not for the growth model itself
   (growth-model), full channel maps (channel-map), single-channel execution, or broad
   marketing audits.
 ---
@@ -132,6 +134,9 @@ Pull the relevant one rather than re-deriving from memory:
 - **Lubricant bet** -> `references/lubricant-levers.md`. Activation, retention and
   monetization levers, each with a bottleneck test and benchmarks, in Sean Ellis order
   of leverage.
+- **Scale gate (step 4)** -> `references/scale-readiness.md`. The check for any bet
+  that amplifies, the common preconditions, channel maturity signals and the verdicts.
+  Also run it on its own when the question is simply "should we scale X?".
 - **Proof plan (step 6)** -> `references/experiment-patterns.md`. Fake door, concierge,
   Wizard of Oz, pre-sales and more, matched to the assumption, with signal benchmarks
   and the pre-committed decision rule.
@@ -142,8 +147,8 @@ dedicated agentic-opportunity skill rather than dressing it up as a growth bet.)
 
 ### 4. Gate, then score
 
-Two pass/fail **gates** first. A bet that fails either is out, no matter how well it
-scores on anything else — this is what stops a seductive but unrunnable or off-model
+Pass/fail **gates** first. A bet that fails one is out of the ranking as proposed, no
+matter how well it scores on anything else — this is what stops a seductive but unrunnable or off-model
 bet sneaking through on points:
 
 - **Model-fit gate.** Does this bet prove or improve the chosen engine/model? If not,
@@ -151,6 +156,13 @@ bet sneaking through on points:
   `growth-model` question, not a bet.)
 - **Capacity-fit gate.** Can the actual team run it now? If not, it isn't "run now" —
   it's "instrument-first" or "hire-first" (see the verdicts below).
+- **Scale gate.** Only for bets whose action is to amplify something: more spend, more
+  volume, more people, a bigger launch, a new segment, automation. Does the thing being
+  multiplied work yet, on this team's evidence? If it isn't proven, the bet doesn't
+  pass as a scale bet. Reshape it: either a proof bet on the precondition, or the scale
+  step held behind a named signal. Run the check in `references/scale-readiness.md`.
+  The usual miss is skipping the question because the request already assumed the
+  answer.
 
 Then score only the survivors on these lenses. Numbers are optional; the reasoning
 must be visible.
@@ -226,6 +238,7 @@ Adapt, but keep the order.
 ## Gates (pass/fail before ranking)
 - Model-fit: [which candidates passed / what was cut and why]
 - Capacity-fit: [which can be run now / which are instrument-first or hire-first]
+- Scale: [for amplify bets: what is multiplied, proven / promising / assumed, the signal that clears it]
 
 ## Ranked portfolio
 | Rank | Bet | Role | Verdict | Why |
@@ -274,8 +287,8 @@ Adapt, but keep the order.
 1. Lead with the recommended first bet.
 2. Keep the portfolio small. Default 3-5, not 12.
 3. Every bet ties back to the model baseline.
-4. Apply the two gates before ranking; a bet that fails model-fit or capacity-fit does
-   not get ranked on the other lenses.
+4. Apply the gates before ranking; a bet that fails model-fit, capacity-fit or (for an
+   amplify bet) the scale gate does not get ranked on the other lenses as proposed.
 5. Every live bet tests a named assumption and has a metric or proof signal.
 6. Do not confuse a task, channel, or campaign with a bet.
 7. Label boosts as boosts. They may still be worth doing.
@@ -291,6 +304,7 @@ Adapt, but keep the order.
 - Using traffic, impressions or signups as proof when the model needs activation,
   qualified pipeline, revenue, retention or expansion.
 - Ranking a high-scoring bet that quietly failed the model-fit or capacity-fit gate.
+- Ranking a scale bet without asking whether the thing it scales works yet.
 - Hiding uncertainty. Mark it, then design the proof step.
 
 ## Method lineage
