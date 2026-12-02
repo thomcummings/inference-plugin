@@ -29,8 +29,8 @@ system, good or bad. Size the opportunity against the system it sits on.
 
 Never omitted. This is what makes the bullishness trustworthy.
 
-- **Token spend and coordination tax.** A badly-architected team quietly burns more
-  than a junior salary's worth of tokens before anyone notices. Loose architecture is
+- **Token spend and coordination tax.** A badly-architected team quietly costs
+  more in tokens than anyone budgeted, before anyone notices. Loose architecture is
   expensive. Multi-agent coordination has its own overhead, as human teams do.
 - **Drift and quality inconsistency.** Without a human consciously holding the quality
   bar, agent teams drift toward plausible-but-wrong — on-brief, off-point. Default
@@ -41,8 +41,8 @@ Never omitted. This is what makes the bullishness trustworthy.
   evolve, business needs shift, behaviour drifts. Someone owns ongoing tuning and
   review, or the value decays. Always name the maintenance owner.
 - **Snap-decision risk.** Compressed timelines mean less time to see how a system
-  behaves in the wild — more snap calls, in a craft that already fights getting-shit-
-  done-fast against letting strategy breathe. Speed is a gain and a hazard.
+  behaves in the wild — more snap calls, in a craft that already balances getting stuff
+  done fast against letting strategy breathe. Speed is a gain and a hazard.
 
 ## Where the freed capacity goes
 
