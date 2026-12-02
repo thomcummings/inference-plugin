@@ -12,7 +12,7 @@ asks only for what's missing, and leaves you a working document you can act on.
 
 | Plugin | For | Skills |
 |---|---|---|
-| [`gtm`](./plugins/gtm) | Marketing and go-to-market strategy | 36 |
+| [`gtm`](./plugins/gtm) | Marketing and go-to-market strategy | 37 |
 | [`thinking-tools`](./plugins/thinking-tools) | Thinking a hard call through before you commit | 3 |
 | [`agentops`](./plugins/agentops) | Designing the skills, agents, routines and workflows in your own setup | 8 |
 | [`relay-loop`](./plugins/relay-loop) | Shipping software through a human-gated agent loop | 11 |
@@ -60,7 +60,7 @@ tradeoffs, and leaves the strategic judgement to you.
 | Getting started | `route` (points you to the right skill and the order to run things in) |
 | Foundations | `positioning`, `point-of-view`, `content-model`, `messaging-framework`, `language-market-fit`, `icp`, `customer-panel`, `competitive-scan`, `context-layer`, `learning-loop` |
 | Brand and voice | `brand-architecture`, `brand-archetype`, `essence-craft`, `naming`, `marketing-psychologist`, `voice` |
-| Growth | `growth-model`, `growth-bets`, `channel-map`, `campaign-brief`, `release-gtm`, `dev-mktg`, `pricing-packaging` |
+| Growth | `growth-model`, `growth-bets`, `channel-map`, `campaign-brief`, `release-gtm`, `dev-mktg`, `pricing-packaging`, `hypothesis-test` |
 | Plans and decisions | `marketing-plan`, `marketing-board-update`, `analyst`, `org-design`, `agentic-opportunity` |
 | Sales and ABM | `selling-system`, `abm-strategy`, `abm-setup`, `abm-ops` |
 | Content production | `news-angles` (finds the stories you could get covered for and grades news vs announcement), `proof-and-claims` (checks every claim is backed, allowed and current before it ships) |
