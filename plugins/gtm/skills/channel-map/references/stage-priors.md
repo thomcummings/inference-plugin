@@ -36,7 +36,7 @@ Use them hardest in evidence-thin mode, where they carry The Call almost alone.
 
 ## PLG / self-serve B2B SaaS
 
-Weight toward: SEO (editorial + programmatic where the data supports unique pages), AEO/LLM
+Weight toward: SEO (editorial that beats the AI answer + programmatic where the data supports unique pages), AEO/LLM
 citation (compounding and still under-priced), lifecycle email (trial activation and
 reactivation — usually the highest-leverage unmeasured surface), in-app messaging, free
 tools/PLG surfaces, review sites once volume exists.

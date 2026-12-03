@@ -8,7 +8,7 @@ channel mesh, distribution-first) and the **repackaging / atomisation graph**. I
 ## Contents
 1. Distribution-first
 2. The channel mesh vs hub-and-spoke
-3. The four discovery plays (and the softened SEO stance)
+3. The four discovery plays (and the place of search)
 4. The repackaging / atomisation graph
 5. Native adaptation, not copy-paste
 6. The funnel × format × channel × owner map
@@ -40,7 +40,7 @@ This does **not** mean abandon owned properties — the anchors and the media br
 live on surfaces you control. It means stop assuming every piece's job is to route to
 your domain.
 
-## 3. The four discovery plays (and the softened SEO stance)
+## 3. The four discovery plays (and the place of search)
 
 Treat these as **parallel plays, each with a role** — not either/or, and not one gutting
 the others:
@@ -50,6 +50,10 @@ the others:
   form. What changed: SEO is no longer the *sole organising logic* of the whole model,
   and zero-click + AI answers mean informational top-funnel search returns less traffic
   than it did. Back it where the buyer searches; don't build the architecture around it.
+  Informational content still works when it is better than the one-line AI answer:
+  deeper, more specific, built on original examples or data. Content people share also
+  earns the links and citations search and AI answers reward, so the two plays help
+  each other.
 - **AEO / GEO (AI answer engines).** Visibility inside ChatGPT/Claude/Perplexity answers.
   Increasingly where informational discovery goes. Needs structured, quotable,
   well-attributed content and technical fundamentals (hand to an AEO or website audit). A growing

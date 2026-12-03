@@ -70,7 +70,9 @@ specific reason. Lineage: Reforge / First Round, the Racecar framework.
   spread it (Gainsight-style insight reports shared into other companies).
 - **Company content, company-distributed (CGC-CD)** - the company makes content and
   distributes it itself, usually via SEO; new revenue funds more content (WebMD, the
-  HubSpot blog). The classic content-SEO engine.
+  HubSpot blog). The classic content-SEO engine. AI answers now take some of the
+  informational traffic it ran on, so check that the content beats the one-line answer,
+  and consider pairing it with the user-distributed version above.
 - Precondition: a real reason content gets created at volume and a channel that indexes
   or surfaces it. UGC loops need motivation to contribute; CGC-CD needs durable search
   demand.
