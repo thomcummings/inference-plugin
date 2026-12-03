@@ -111,6 +111,9 @@ cite numbers, sales teams who reuse it for a year.
 **Usual failure.** A survey designed to prove the product is needed. Reporters
 spot it, and so do readers.
 
+**If the data refreshes.** A data story that can be rerun every quarter or year can
+become a named, recurring index. `content-model` treats that as a flagship anchor.
+
 **Example.** Across bookings in Pennant's (invented) clinic base, Monday
 morning no-shows run at twice the weekly average. The angle is "the Monday
 problem", and it's useful to every clinic, customer or not.

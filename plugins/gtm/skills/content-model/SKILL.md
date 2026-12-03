@@ -9,8 +9,9 @@ description: >-
   content strategy, plan, system, engine or roadmap; signature topics, pillars,
   repurposing, founder-led or employee voices, owned media; symptoms like "we publish
   but it doesn't add up"; or who actually reads and shares the content — "who's our
-  content audience", "our posts are fine and nobody shares them" (a wider group than
-  the ICP; who to sell to is icp). Trigger eagerly. Pairs with growth-model; consumes
+  content audience", "our posts are fine and nobody shares them", "why would anyone
+  share this" (a wider group than
+  the ICP; who to sell to is icp). Pairs with growth-model; consumes
   channel-map. NOT point-of-view, finding press or news angles (news-angles), channel prioritisation, messaging-framework, deep
   SEO keyword research (content-strategy), or writing a single piece.
 ---
@@ -74,6 +75,13 @@ proof that would make it un-fakeable, the repackaging left on the table.
 
 ## What good looks like
 
+- **Shareable and searchable, with sharing as the guiding question.** Search still
+  captures real demand, and informational content still works when it is better than
+  the answer a model gives in one line: deeper, more specific, built on examples or data
+  only this brand has. What it can't be is the whole strategy. Obsess over why someone
+  would send a piece to a colleague: what makes it different, specific and only possible
+  from this company. A piece people pass on also tends to be the one that earns links,
+  citations and a place in AI answers.
 - **One narrative, everything ladders to it.** Scattered content with no throughline is
   the default failure. Anchors ladder to signature topics; topics ladder to the
   brand narrative / point of view.
@@ -255,13 +263,15 @@ If a proposed piece can't be placed on this pyramid *and* mapped to a funnel sta
 segment, it doesn't belong in the model yet. That placement test is the gate against
 random acts of marketing.
 
-### Content as a model, not a calendar (the four tests)
+### Content as a model, not a calendar (the five tests)
 For any piece or anchor, a model (not a calendar) can answer:
 - **Purpose** — which signature topic / storyline / OKR does it advance?
 - **Position** — which funnel stage, which segment, which channel/medium?
 - **Provenance** — who voices it, and what un-fakeable core (POV / proof / personality)
   does it carry that a model couldn't generate?
 - **Propagation** — what does it repackage into, and which anchor does it collate up to?
+- **Pass-on** — who would forward it, to whom, and what does sending it say about them?
+  Hygiene and search-capture pieces can pass without it; anchors and flagships can't.
 
 ### The floor: funnel × segment × medium
 A piece is defined by *where*, *for whom* and *on what surface* as much as by *what*.
@@ -287,7 +297,8 @@ When a model can generate infinite competent content, the scarce inputs are the 
 real product: **point of view, proof/receipts (lived experience, data, named
 examples), personality, and taste.** The gate: for each anchor and flagship piece,
 which of these does it carry? If none, a model could have written it and it won't earn
-attention — upgrade it (inject POV/proof/personality) or cut it. This is the AI-age
+attention — upgrade it (inject POV/proof/personality) or cut it. Then ask the second
+question: would anyone share it? Un-fakeable is necessary, not enough. This is the AI-age
 version of "no content from the armchair."
 
 ### The overlay 3: distribution-first and the mesh
@@ -296,7 +307,8 @@ through people, and inside AI answer engines — as well as via search. So decid
 surface before creating, and treat search / AEO-GEO / native social / creator reach as
 *parallel* plays, each with a role — not either/or, and not one gutting the others. The
 SEO pillar page still captures demand where buyers search; it is simply no longer the
-sole organising logic. Detail in `references/distribution-and-repackaging.md`.
+sole organising logic. Informational content earns its place in search when it beats
+the AI answer (depth, specifics, original examples or data), not when it restates it. Detail in `references/distribution-and-repackaging.md`.
 
 ### The one-narrative rule
 Aim for ~90% of non-hygiene content to ladder to a signature topic this year, and
@@ -307,7 +319,7 @@ voices have drifted.
 ## The content roadmap (Phase 4 template)
 
 The roadmap is the model's backlog. Each row is one planned piece; the fields make the
-four tests concrete. Group into blocks (full field guide, value examples and
+five tests concrete. Group into blocks (full field guide, value examples and
 prioritisation logic in `references/operating-system.md`):
 
 **Brief** — Content type · Signature topic + anchor it feeds · Primary segment /
@@ -395,8 +407,8 @@ own brand.
   inventing it, the honesty rules, and how drafting and angle work use it.
 - `references/voice-and-moat.md` — the voice/creator architecture (roster, lanes,
   registers, coherence mechanism, key-person risk); the un-fakeable-core moat gate (POV
-  / proof / personality / taste) with upgrade patterns; the media-brand test; the
-  authenticity caveat.
+  / proof / personality / taste) with upgrade patterns; the shareability test; the
+  media-brand test; the authenticity caveat.
 - `references/distribution-and-repackaging.md` — distribution-first; the channel mesh
   vs hub-and-spoke; search / AEO-GEO / social / creator as parallel plays (the softened
   SEO stance); the repackaging / atomisation graph with native-adaptation rules; the

@@ -13,8 +13,9 @@ the "random acts of marketing" failure.
 4. Key-person risk and how to manage it
 5. The un-fakeable core: the moat gate
 6. Upgrading a generic piece
-7. The media-brand test
-8. The authenticity caveat
+7. The shareability test
+8. The media-brand test
+9. The authenticity caveat
 
 ---
 
@@ -53,6 +54,11 @@ Typical roster shapes:
   spotlight.
 
 Most real answers are hybrids. State the shape explicitly and the reason for it.
+
+If the model has an owned-data franchise (see `foundation.md`), give it a **data
+presenter**: an in-house analyst, economist or researcher who fronts each release.
+Presenting data is a craft of its own: one chart, one finding, one line on what it
+means, and a consistent byline so the audience learns whose numbers these are.
 
 ## 3. The coherence mechanism
 
@@ -111,9 +117,27 @@ When a planned piece fails the gate, upgrade it by injecting the missing core:
 - *Generic:* "AI is changing marketing." → **+ personality + receipts:** "I rebuilt my
   whole content operation around agents this quarter. Here's what broke."
 
+- *Generic:* "How to reduce no-shows." → **+ data:** "Monday no-shows run at twice the
+  weekly average in our (invented) booking data. Here's the chart, and what the clinics
+  that beat it do differently."
+
 The pattern: replace the general claim with a specific, owned, un-Googleable one.
 
-## 7. The media-brand test
+## 7. The shareability test
+
+Un-fakeable is necessary, not enough: a piece can carry real proof and still give no one
+a reason to pass it on. For every anchor and flagship, name who would forward it, to
+whom, and why. The reasons people share are few:
+- **Identity** — sending it makes the sender look informed, early or right.
+- **Utility** — their team needs this number, template or answer.
+- **Argument** — it settles a debate, or starts one worth having.
+- **Novelty** — nobody has seen this before.
+
+Draw the answer from the audience profile's "what they'd share and why"
+(`audience-profile.md`) rather than guessing. If no reason holds, the piece is hygiene
+or search capture at best. That is a fine job for some pieces, but not for a flagship.
+
+## 8. The media-brand test
 
 Is an anchor an owned media property with an audience relationship, or a one-off asset?
 Signs you're running a media brand rather than a content library:
@@ -127,7 +151,7 @@ Signs you're running a media brand rather than a content library:
 Not every anchor must be a media property, but the flagship ones should be. This is the
 difference between "we publish content" and "we run a title people follow."
 
-## 8. The authenticity caveat
+## 9. The authenticity caveat
 
 "Authenticity" is curdling into a performed commodity — vulnerability as a growth hack,
 manufactured "raw" takes. Don't chase the aesthetic of authenticity; supply the

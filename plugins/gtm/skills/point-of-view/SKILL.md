@@ -204,9 +204,9 @@ Aim for two to four per storyline. More suggests the storyline is doing too much
 
 **Starter angles.** Under each proof area, sketch a handful of content angles across formats:
 written, video, audio, events, talks, original data, teardowns. The aim is range, not a finished
-calendar. For each angle, take a quick read on four things: how uniquely *you* can say it, how much
-buyers care, how directly it backs the storyline, and what it costs to make well. Favour the
-unique, wanted and on-point. Don't chase search volume here; that's the content team's job, and
+calendar. For each angle, take a quick read on five things: how uniquely *you* can say it, how much
+buyers care, whether anyone would forward it, how directly it backs the storyline, and what it costs
+to make well. Favour the unique, wanted, shareable and on-point. Don't chase search volume here; that's the content team's job, and
 chasing it here dilutes the throughline.
 
 **The handoff.** Say plainly where this skill stops:

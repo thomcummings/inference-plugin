@@ -125,8 +125,9 @@ call and documenting it, not blocking.
 Measure what the model is *for*, not just what's easy to count.
 
 - **Leading vs lagging.** Leading: saves, shares, replies, watch-through, subscriber
-  growth, "sends" to colleagues. Lagging: inbound, pipeline influenced, branded search,
-  share of voice on the signature topics.
+  growth, "sends" to colleagues, and citations (press, newsletters, AI answers);
+  qualified search traffic for pieces whose job is capture. Lagging: inbound, pipeline
+  influenced, branded search, share of voice on the signature topics.
 - **Audience-relationship metrics, not just traffic.** A media brand is measured by a
   *returning* audience — subscribers, repeat viewers, a growing owned list — more than by
   sessions from search. Track the relationship, not only the reach.

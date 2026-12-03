@@ -72,7 +72,7 @@ because search was the obvious way to build a hub. Decouple them. The hierarchy 
 authority is real; the SEO expression of it is optional.
 
 An anchor can be:
-- a **report / index** (an annual state-of, a benchmark study)
+- an **owned-data franchise** (a recurring index, benchmark or state-of report — see below)
 - a **recurring show** (a podcast, a video series)
 - a **tool** (a calculator, a template, an interactive diagnostic)
 - a **course / guide** (a definitive multi-part resource)
@@ -86,6 +86,17 @@ search-capturing pillar is worth building alongside the brand-led hub. An anchor
 its cost by the size of the spider-web it can seed and the credibility it concentrates —
 not by search volume alone.
 
+**The owned-data franchise.** Often the strongest flagship, because it is the hardest
+anchor to copy and the easiest to share. It is built from data only this company has
+(product usage, transactions, a panel or survey it runs on a cadence), carries a name
+and a release rhythm, publishes its method, and is presented by a named person the way
+a data journalist would: one finding per release, charted, with a take on what it
+means. Ramp's AI Index (business adoption of AI, read from Ramp's own spend data and
+published monthly by its in-house economics lab) is the shape. No proprietary data? An index assembled from
+public data nobody has put together, or a recurring survey of the audience, can still
+be original and repeatable. The usual failure is a survey designed to prove the product
+is needed; readers spot it. Have the analysis checked (`analyst`) before it ships.
+
 Rule of thumb: 1–2 anchors per signature topic. More and the topic has no centre of
 gravity.
 
@@ -95,7 +106,9 @@ Regular pieces are the evergreen web around each anchor. They do three jobs: **f
 anchor (drive attention to it), **collate up** to it (the anchor links out to and is
 built from them — the way Intercom's Jobs-to-be-Done books collate a body of posts), and
 **span the funnel** (each piece aimed at a stage and segment). They are where breadth and
-discoverability live. Most should be evergreen; a minority can be timely if they still
+discoverability live, including search. Each should carry one thing worth passing on (a
+finding, a stance, a worked example, a teardown); an informational piece that only
+restates what a model would answer earns neither search nor shares. Most should be evergreen; a minority can be timely if they still
 advance a topic and survive a week-from-now test.
 
 ## 5. Fragments and the production-order inversion
@@ -121,7 +134,7 @@ surface** (medium), not just its topic. Map deliberately. Defaults to adapt:
 | Funnel stage | Job | Typical formats | Typical media |
 |---|---|---|---|
 | Awareness | earn attention, plant the POV | POV essay, podcast, social-native, talk, fragment | social feeds, YouTube, podcasts, events |
-| Consideration | teach, differentiate | how-to, framework, comparison, webinar | search, newsletter, LinkedIn, site |
+| Consideration | teach, differentiate | how-to with original examples, framework, teardown, comparison with real data, webinar | search, newsletter, LinkedIn, site |
 | User / Activation | help them succeed | product-discovery content, docs-as-content, tutorials | site, in-product, email, YouTube |
 | Buyer / Decision | de-risk the purchase | case study, ROI content, sales enablement | sales, site, email, direct |
 
