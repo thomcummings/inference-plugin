@@ -13,7 +13,7 @@ asks only for what's missing, and leaves you a working document you can act on.
 | Plugin | For | Skills |
 |---|---|---|
 | [`gtm`](./plugins/gtm) | Marketing and go-to-market strategy | 37 |
-| [`thinking-tools`](./plugins/thinking-tools) | Thinking a hard call through before you commit | 3 |
+| [`thinking-tools`](./plugins/thinking-tools) | Thinking big, then thinking a hard call through before you commit | 4 |
 | [`agentops`](./plugins/agentops) | Designing the skills, agents, routines and workflows in your own setup | 8 |
 | [`relay-loop`](./plugins/relay-loop) | Shipping software through a human-gated agent loop | 11 |
 
@@ -24,6 +24,8 @@ Not sure where to begin? Ask `/gtm:route` and it will point you to one skill and
 - **You need your story straight.** Run `/gtm:positioning`, then `/gtm:messaging-framework`.
   Positioning settles who it's for, what it beats and why it wins. Messaging turns that
   into words a team can use.
+- **You're stuck tinkering and want bigger options.** Run `/thinking-tools:think-big`,
+  then `/thinking-tools:pressure-test` on the bet you'd test first.
 - **You have a plan and want it tested.** Run `/thinking-tools:sharpen-strategy` on the
   whole plan, then `/thinking-tools:pressure-test` on the biggest bet inside it.
 - **You want agents doing real work, safely.** Run `/agentops:wiring-check` to see what
@@ -70,6 +72,7 @@ tradeoffs, and leaves the strategic judgement to you.
 
 | Skill | What it does |
 |---|---|
+| `think-big` | Generates bold 10x or 100x options from independent lenses, each with what it kills and a cheap 30-day test with a kill rule |
 | `debate-room` | Convenes independent expert personas, maps where they clash and synthesises a sharper answer |
 | `sharpen-strategy` | Questions a plan in short rounds until you and the agent mean the same thing by it |
 | `pressure-test` | The go/no-go gate on one bet: kill, shrink, prove it cheaply first, or not yet |

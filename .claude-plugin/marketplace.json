@@ -17,7 +17,7 @@
     {
       "name": "thinking-tools",
       "source": "./plugins/thinking-tools",
-      "description": "Skills for thinking a hard call through before you commit: debate-room convenes independent expert personas, sharpen-strategy grills a plan to shared understanding, and pressure-test runs the go/no-go gate on one bet."
+      "description": "Skills for thinking big and thinking a hard call through before you commit: think-big generates bold 10x options with cheap tests, debate-room convenes independent expert personas, sharpen-strategy grills a plan to shared understanding, and pressure-test runs the go/no-go gate on one bet."
     },
     {
       "name": "agentops",
