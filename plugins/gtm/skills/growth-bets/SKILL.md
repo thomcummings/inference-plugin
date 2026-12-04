@@ -122,8 +122,15 @@ Generate candidates across these roles, then cut hard:
 | Lubricant bet | Improves efficiency: activation, conversion, retention, pricing, onboarding, sales process or proof. |
 | Boost bet | Creates a useful spike at an inflection point, clearly labelled as non-compounding unless proven otherwise. |
 | Learning bet | Resolves a strategic uncertainty cheaply. |
+| Long-horizon bet | A bigger, creative or long-term move (new market, new surface, brand or category work) that can't be traced to this period's revenue. Needs a signal agreed in advance for the next re-plan and a budget cap, not an in-period revenue target. |
 
 Do not force one of each. The portfolio should reflect the actual model.
+
+Long-horizon bets sit in the plan's Bets lane (see marketing-plan), a fixed share of
+capacity and budget set by leadership. Keep them few (one to three) and never score them
+on in-period revenue; score them on the size of the prize, the quality of the early
+signal and the cost of being wrong. A long-horizon bet that has no signal it can show by
+the re-plan is a hope, not a bet: narrow it until it has one.
 
 Three reference libraries deepen the roles when you need the menu and the grounding.
 Pull the relevant one rather than re-deriving from memory:
@@ -243,7 +250,7 @@ Adapt, but keep the order.
 ## Ranked portfolio
 | Rank | Bet | Role | Verdict | Why |
 |---|---|---|---|---|
-| 1 | ... | Engine / Fuel / Lubricant / Boost / Learning | Run first | ... |
+| 1 | ... | Engine / Fuel / Lubricant / Boost / Learning / Long-horizon | Run first | ... |
 | 2 | ... | ... | Run next | ... |
 | 3 | ... | ... | Narrow and test | ... |
 
@@ -260,6 +267,7 @@ Adapt, but keep the order.
 - Adapt if: ...
 - Stop if: ...
 - Handoff: ...
+- (Long-horizon bets add) Signal by re-plan: ... · Budget cap: ...
 
 ### 2. [Bet name] - [verdict]
 - ...

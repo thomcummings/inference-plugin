@@ -1,8 +1,8 @@
 # Marketing plan — document template
 
 Adapt freely; keep the header facts, the affordability check, the allocation table, the
-arc/sprint asymmetry, workstream cards with owner + one metric, the refusals register, and
-the re-plan section intact.
+arc/sprint asymmetry, the three lanes, workstream cards with owner + one metric, the budget
+versions, the refusals register, and the re-plan section intact.
 
 ---
 
@@ -11,7 +11,8 @@ the re-plan section intact.
 > Prepared by [author] · [Month Year] · for [reader].
 >
 > **The goal this plan serves:** [business goal + number + date].
-> **Envelope:** [£X/mo + one-off pots + committed spend under review] · **Capacity:**
+> **Horizon:** [12 months / half-year / quarter] · **Envelope:** [finance's range + one-off pots +
+> committed spend under review] · **Capacity:**
 > [named people × time, incl. founder hours and external pen].
 >
 > Confidence register: built on [audit / growth model / channel map / priors]; [evidence
@@ -24,7 +25,17 @@ the re-plan section intact.
 the channel map's Call, which growth-bets made the cut. Any deviation from an upstream call,
 stated with its reason.]
 
+## Looking back
+
+| Planned last period | Status | What it produced | Carries over? |
+|---|---|---|---|
+| [item] | Done / partial / stalled / dropped | [result, labelled] | [yes, as …] |
+
 ## Can this envelope buy this goal?
+
+[The revenue tree (references/revenue-tree.md), by motion, each node labelled measured /
+estimated / assumed. Summary table below.]
+
 
 [The reverse arithmetic, shown honestly:]
 
@@ -41,7 +52,31 @@ stated with its reason.]
 [If thesis: name it, its owning workstream, its early signal. If not buyable: the trade-off
 options presented, and which one the team chose — this plan is written to that choice.]
 
-## The 12-month arc
+## The three lanes
+
+| Lane | Share of capacity | Share of budget | Judged by |
+|---|---|---|---|
+| Numbers | [x%] | [£] | One measure per workstream, from the tree |
+| Commitments | [x%] | [£] | Delivered on the date |
+| Bets | [x%, fixed] | [£, capped] | Signal agreed in advance, by the re-plan |
+
+### Commitments
+
+| Commitment | Team it serves | Date | Marketing owner | Done looks like |
+|---|---|---|---|---|
+| [launch / narrative / event] | [team] | [date] | [name] | [definition] |
+
+### Bets
+
+| Bet | Belief | First test | Signal by re-plan | Stop / double down | Cap |
+|---|---|---|---|---|---|
+| [bet] | [...] | [...] | [...] | [...] | £ |
+
+## The arc
+
+[12 months: three or four horizons. Half-year: two quarters with a re-plan between.
+Quarter: skip the arc, the sprint is the plan.]
+
 
 | Horizon | For | Gate to next |
 |---|---|---|
@@ -50,6 +85,28 @@ options presented, and which one the team chose — this plan is written to that
 | H3 (months 7–12) | [amplify…] | — |
 
 One paragraph per horizon. Detail lives in the sprint; H2+ are re-planned at the gates.
+
+## Budget proposal
+
+| Spend line | Numbers | Commitments | Bets | Total | Last period actual |
+|---|---|---|---|---|---|
+| Paid media (by channel) | | | | | |
+| Events and sponsorships | | | | | |
+| Content and production | | | | | |
+| Agencies and freelancers | | | | | |
+| Tools and data | | | | | |
+| Buffer (5–10%) | | | | | |
+| **Total** | | | | | |
+
+People cost (hires) shown separately: [roles, start dates, cost], unless it sits in this budget.
+
+| Version | Total | What changes |
+|---|---|---|
+| What the plan needs | £ | — |
+| Middle of finance's range | £ | [cuts, and which tree node or commitment they hit] |
+| Bottom of finance's range | £ | [cuts] |
+
+**Version chosen:** [version, by whom, date]. The allocation below is written to it.
 
 ## Budget allocation
 
