@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CALLS PAGE TITLE</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* relay-decide calls page template. Fill the three marked places: the header, one
+   <template data-show="ID"> per call that has a picture, sound or mock, and the
+   JSON in #calls. Leave the CSS and script alone so every calls page looks and
+   behaves the same. Swap the colours below for the project's own if it has them. */
+:root{color-scheme:light dark;
+  --bg:light-dark(#f4f6f5,#0f1514);--panel:light-dark(#fff,#172120);--ink:light-dark(#15211f,#e3ebe9);
+  --muted:light-dark(#5a6866,#97a6a3);--line:light-dark(#d5dcda,#2b3836);
+  --acc:light-dark(#0f5c5a,#5fc0b8);--acc-soft:light-dark(#e1eeec,#16312f);--on-acc:light-dark(#fff,#0f1514);
+  --warn:light-dark(#8a5a12,#e0b265);--warn-soft:light-dark(#f6ecd9,#33281a);
+  --sans:"IBM Plex Sans",system-ui,-apple-system,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);overflow-x:clip}
+img,video,svg{max-width:100%;height:auto}
+audio{width:100%}
+.wrap{max-width:780px;margin:0 auto;padding:32px max(16px,4vw) 0;display:grid;gap:24px}
+h1{font-size:clamp(28px,5vw,38px);line-height:1.1;letter-spacing:-.02em;margin:0;font-weight:600;text-wrap:balance}
+h2{font-size:20px;line-height:1.25;margin:0;font-weight:600;text-wrap:balance}
+p{margin:0;max-width:66ch}
+.lede{display:grid;gap:10px}
+.muted{color:var(--muted)}
+.sum{background:var(--acc-soft);border-radius:12px;padding:14px 16px;display:grid;gap:4px}
+.toc{display:flex;flex-wrap:wrap;gap:8px}
+.toc a{font-size:14px;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:8px;padding:6px 10px;background:var(--panel)}
+.toc a.changed{border-color:var(--warn);background:var(--warn-soft)}
+.call{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px;display:grid;gap:14px;scroll-margin-top:16px}
+.call .k{font-size:14px;color:var(--muted)}
+.call dl{margin:0;display:grid;gap:10px}
+.call dt{font-size:14px;font-weight:600;color:var(--acc)}
+.call dd{margin:0}
+.show{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:12px}
+.show figure{margin:0;display:grid;gap:6px;border:1px solid var(--line);border-radius:10px;padding:10px;background:var(--bg)}
+.show figcaption{font-size:14px;color:var(--muted)}
+.opts{display:grid;gap:8px;border:0;margin:0;padding:0}
+.opt{display:grid;grid-template-columns:24px 1fr;gap:10px;align-items:start;border:1px solid var(--line);border-radius:10px;padding:12px;cursor:pointer}
+.opt:hover{border-color:var(--acc)}
+.opt:has(input:checked){border-color:var(--acc);background:var(--acc-soft)}
+.opt input{width:18px;height:18px;margin:3px 0 0;accent-color:var(--acc)}
+.opt b{font-weight:600}
+.opt .rec{font-size:13px;font-weight:600;color:var(--acc);margin-left:6px;white-space:nowrap}
+.opt .cost{display:block;font-size:14px;color:var(--muted);margin-top:2px}
+.why{font-size:15px}
+.why b{color:var(--acc)}
+.note summary{cursor:pointer;font-size:14px;color:var(--muted);padding:6px 0}
+textarea{width:100%;min-height:72px;font:16px/1.45 var(--sans);background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:10px}
+.bar{position:sticky;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:12px max(16px,4vw) calc(12px + env(safe-area-inset-bottom,0px));display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:center}
+button{font:600 15px var(--sans);min-height:44px;background:var(--acc);color:var(--on-acc);border:0;border-radius:8px;padding:10px 18px;cursor:pointer}
+button.ghost{background:transparent;color:var(--acc);border:1px solid var(--acc)}
+button[disabled]{opacity:.5;cursor:default}
+button:focus-visible,.opt:focus-within,textarea:focus-visible,summary:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+#status{font-size:14px;color:var(--muted);flex-basis:100%;text-align:center}
+#status:empty{display:none}
+.done{display:none;background:var(--acc-soft);border-radius:12px;padding:14px 16px}
+.answered .done{display:block}
+footer{height:24px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <!-- ===== 1. HEADER: fill in. One sentence on what this is, then the ask. ===== -->
+  <header class="lede">
+    <h1>CALLS PAGE TITLE</h1>
+    <p>ONE OR TWO SENTENCES: what these calls are about, in plain words, and where it lives in the app.</p>
+    <p class="muted">Every call is already set to my recommendation. Change any you disagree with, add a note if you like, then press <b>Send to Claude</b>. Work carries on with the recommendations meanwhile.</p>
+  </header>
+  <div class="done" role="status">Answered. The thread has your picks; this page is kept as the record.</div>
+  <div class="sum" id="sum"></div>
+  <nav class="toc" id="toc" aria-label="Calls"></nav>
+  <main id="calls-out" style="display:grid;gap:20px"></main>
+  <footer></footer>
+</div>
+
+<!-- ===== 2. PICTURES, SOUND, MOCKS: one <template data-show="ID"> per call that needs one.
+     Use <figure> per state ("Now", "Option A", ...), each with a <figcaption>.
+     Images as data: URIs or inline SVG, sound as <audio controls src="data:audio/...">.
+     Remote URLs don't load. Delete this example. ===== -->
+<template data-show="1">
+  <figure><svg viewBox="0 0 320 120" role="img" aria-label="Example mock"><rect width="320" height="120" rx="10" fill="var(--acc-soft)"/><text x="20" y="66" fill="var(--ink)" font-size="16">Now</text></svg><figcaption>Now</figcaption></figure>
+  <figure><svg viewBox="0 0 320 120" role="img" aria-label="Example mock"><rect width="320" height="120" rx="10" fill="var(--warn-soft)"/><text x="20" y="66" fill="var(--ink)" font-size="16">Option A</text></svg><figcaption>Option A</figcaption></figure>
+</template>
+
+<!-- ===== 3. THE CALLS: fill in. Plain words, no codes, no ticket or PR numbers.
+     id: a short stable name. what: what and where. why: why now.
+     options: 2 to 4, each {label (1-3 words), effect (what the owner sees or hears), cost (S/M/L and risk)}.
+     rec: index of the recommended option. reason: one line.
+     Write every "<" inside this JSON as <. ===== -->
+<script type="application/json" id="calls">
+{
+  "page": "CALLS PAGE TITLE",
+  "thread": "THREAD TITLE",
+  "calls": [
+    {
+      "id": "1",
+      "title": "Example call title in plain words",
+      "what": "What the thing is and where it lives in the app.",
+      "why": "What changed or broke, so this comes up now.",
+      "options": [
+        {"label": "Option A", "effect": "What you'd see or hear.", "cost": "S. No risk."},
+        {"label": "Option B", "effect": "What you'd see or hear.", "cost": "M. Some risk."}
+      ],
+      "rec": 0,
+      "reason": "Why A, in one line."
+    }
+  ]
+}
+</script>
+
+<div class="bar">
+  <button id="send" type="button" hidden>Send to Claude</button>
+  <button id="copy" type="button" class="ghost">Copy my answers</button>
+  <span id="status" role="status"></span>
+</div>
+
+<script>
+{
+const DATA = JSON.parse(document.getElementById('calls').textContent);
+const out = document.getElementById('calls-out');
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const KEY = 'calls:' + DATA.page;
+let saved = {};
+try { saved = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) {}
+
+out.innerHTML = DATA.calls.map((c, n) => `
+  <section class="call" id="call-${esc(c.id)}" aria-labelledby="h-${esc(c.id)}">
+    <span class="k">Call ${n + 1} of ${DATA.calls.length}</span>
+    <h2 id="h-${esc(c.id)}">${esc(c.title)}</h2>
+    <dl><div><dt>What and where</dt><dd>${esc(c.what)}</dd></div>
+        <div><dt>Why now</dt><dd>${esc(c.why)}</dd></div></dl>
+    <div class="show" data-for="${esc(c.id)}"></div>
+    <fieldset class="opts"><legend class="k">Options</legend>
+    ${c.options.map((o, i) => `
+      <label class="opt"><input type="radio" name="c-${esc(c.id)}" value="${i}" id="c-${esc(c.id)}-${i}">
+        <span><b>${esc(o.label)}</b>${i === c.rec ? '<span class="rec">Recommended</span>' : ''}<br>${esc(o.effect)}<span class="cost">${esc(o.cost)}</span></span>
+      </label>`).join('')}
+    </fieldset>
+    <p class="why"><b>Why I recommend ${esc(c.options[c.rec].label)}:</b> ${esc(c.reason)}</p>
+    <details class="note"><summary>Add a note or a different answer</summary>
+      <textarea id="n-${esc(c.id)}" aria-label="Note for ${esc(c.title)}"></textarea></details>
+  </section>`).join('');
+
+for (const t of document.querySelectorAll('template[data-show]')) {
+  const box = out.querySelector(`.show[data-for="${CSS.escape(t.dataset.show)}"]`);
+  if (box) box.append(t.content.cloneNode(true));
+}
+for (const box of out.querySelectorAll('.show:empty')) box.remove();
+
+const pick = c => { const el = out.querySelector(`input[name="c-${CSS.escape(c.id)}"]:checked`); return el ? +el.value : c.rec; };
+const note = c => (document.getElementById('n-' + c.id)?.value || '').trim();
+
+for (const c of DATA.calls) {
+  const s = saved[c.id] || {};
+  const i = Number.isInteger(s.pick) ? s.pick : c.rec;
+  const r = document.getElementById(`c-${c.id}-${i}`); if (r) r.checked = true;
+  if (s.note) { const t = document.getElementById('n-' + c.id); t.value = s.note; t.closest('details').open = true; }
+}
+
+const status = document.getElementById('status');
+function refresh() {
+  const st = {};
+  let changed = 0, notes = 0;
+  const toc = DATA.calls.map((c, n) => {
+    const p = pick(c), nt = note(c);
+    st[c.id] = {pick: p, note: nt};
+    if (p !== c.rec) changed++;
+    if (nt) notes++;
+    return `<a href="#call-${esc(c.id)}" class="${p !== c.rec || nt ? 'changed' : ''}">${n + 1}. ${esc(c.options[p].label)}</a>`;
+  });
+  document.getElementById('toc').innerHTML = toc.join('');
+  document.getElementById('sum').innerHTML = `<b>${DATA.calls.length} calls.</b> <span>${changed ? `${changed} changed from my recommendation` : 'All set to my recommendation'}${notes ? `, ${notes} with a note` : ''}.</span>`;
+  try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {}
+}
+out.addEventListener('change', refresh);
+out.addEventListener('input', refresh);
+refresh();
+
+function answers() {
+  const lines = [`Answers: ${DATA.page}`, `Thread: ${DATA.thread}`, ''];
+  DATA.calls.forEach((c, n) => {
+    const p = pick(c), nt = note(c);
+    lines.push(`${n + 1}. ${c.title}: ${c.options[p].label}${p === c.rec ? ' (as recommended)' : ' (CHANGED from ' + c.options[c.rec].label + ')'}`);
+    if (nt) lines.push(`   Note: ${nt.replace(/\s+/g, ' ')}`);
+  });
+  let text = lines.join('\n');
+  const enc = new TextEncoder();
+  if (enc.encode(text).length > 3900) {
+    while (enc.encode(text).length > 3850) text = text.slice(0, -50);
+    text += '\n[cut short: use Copy for the full answers]';
+  }
+  return text;
+}
+
+document.getElementById('copy').addEventListener('click', async () => {
+  try { await navigator.clipboard.writeText(answers()); status.textContent = 'Copied. Paste it into the thread.'; }
+  catch (e) { status.textContent = 'Copy was blocked here. Select the summary and copy it by hand.'; }
+});
+
+const send = document.getElementById('send');
+let comments = null;
+(async () => {
+  try {
+    comments = await window.claude?.use?.('comments');
+    if (!comments || !comments.sendToClaude) return;
+    const can = await comments.canSendToClaude();
+    if (can === 'available') send.hidden = false;
+  } catch (e) {}
+})();
+
+send.addEventListener('click', async () => {
+  send.disabled = true;
+  status.textContent = 'Sending…';
+  try {
+    const anchor = await comments.anchorFor(document.querySelector('h1'));
+    await comments.sendToClaude({anchor, text: answers()});
+    status.textContent = 'Sent. Claude picks it up in the thread and replies in the comment.';
+    document.body.classList.add('answered');
+  } catch (e) {
+    const code = e && e.code;
+    status.textContent = code === 'consent_required'
+      ? 'Allow this page to comment for you, then press Send again. Or use Copy.'
+      : 'Could not send (' + (code || 'error') + '). Use Copy and paste it into the thread.';
+  } finally { send.disabled = false; }
+});
+}
+</script>
+</body>
+</html>
