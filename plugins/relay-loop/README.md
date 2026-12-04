@@ -48,9 +48,13 @@ Six skills, each one pass, each runnable on its own:
 
 ### Around the loop
 
-- **`relay-decide`** — puts one decision in front of a busy owner so it can be
+- **`relay-decide`** — puts decisions in front of a busy owner so they can be
   answered cold: what and where, why now, a picture of each option, and a
-  recommendation. Keeps every open call in one needs-you list.
+  recommendation. Picks the format by a fixed rule (a card for up to five quick
+  calls, a calls page for more or for anything to see or hear, a plain question
+  only for open answers) and ships the calls page template, whose answers go
+  straight back to the agent where the host allows. Keeps every open call in
+  one needs-you list.
 - **`relay-design`** — gets app UI right before and after it's built: frames the
   problem, explores genuinely different options at real sizes and states, runs
   them past an independent critic and automatic layout checks, converges on a
