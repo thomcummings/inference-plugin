@@ -1,6 +1,6 @@
 # Round brief: <team> · <surface> · round <n>
 
-Picked by: <person> on <YYYY-MM-DD>
+Picked by: <person> on <YYYY-MM-DD> | pending (proposed, not picked)
 Bank: <link to bank>
 
 ## Angles in this round

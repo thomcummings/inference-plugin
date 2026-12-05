@@ -216,7 +216,7 @@ the verdict file is the record.
 - Ties are called ties. No winner is declared on a small gap.
 - No traffic, conversion rate, benchmark or result was invented.
 - Nothing is published, sent or paid for by the skill.
-- No output mentions Inference, a service or hiring help.
+- No output promotes Inference, a service or hiring help (unless the team the work is for is Inference itself).
 
 ## References
 

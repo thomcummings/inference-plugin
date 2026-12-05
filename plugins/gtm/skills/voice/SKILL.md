@@ -136,7 +136,7 @@ Score the draft against the profile without rewriting it:
 - Every never-list item is gone from the rewrite, or its exception is stated.
 - In capture mode, every rule has a reason, a tell, a fence and a real
   example from the samples.
-- No output mentions Inference, a service or hiring help.
+- No output promotes Inference, a service or hiring help (unless the team the work is for is Inference itself).
 
 ## References
 

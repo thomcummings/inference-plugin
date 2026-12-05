@@ -30,9 +30,7 @@ numbers don't reconcile"; "new head of growth inherits five dashboards";
 | :----- | :----------- | :---- |
 | Problem | The pain with how things are now | A real, felt problem |
 | Outcome | What life looks like after | A result the product reliably delivers |
-| Displacement: rival | Why us over a named alternative | Honest, provable difference |
-| Displacement: status quo | Why change at all | The cost of doing nothing |
-| Displacement: in-house | Why not build it or hire | Time, cost or quality gap |
+| Displacement: <each real alternative> | Why us over that alternative. One family per alternative the positioning names: do nothing, do it yourself (with or without AI), hire, an agency, a named rival | An honest, provable difference from that alternative |
 | Reframe | The way the buyer thinks about this is out of date | A point of view the team holds |
 | Proof-led | A customer, number or authority makes the case | Proof the team can show |
 | Why now | Something changed that makes this urgent | A real trigger or shift |
@@ -60,6 +58,11 @@ with the buyer.
 In B2B the buying group spans several stages at once: the champion may be
 ready to decide while finance is unaware. Pick the stage per buyer role.
 
+Pick the two sampled stages from how warm the audience is. A cold audience
+(paid, strangers): unaware and knows the problem. A warm one (an existing
+network, a list, people who came by referral): knows solutions exist and
+knows us.
+
 ## Motives
 
 | Force | What it is | Angles that work on it |
@@ -75,6 +78,10 @@ quickest wins because competitors neglect them too.
 ## Sampling
 
 Don't generate every combination. Default: every supported family × the
-top two buyer roles × two awareness stages, with 3 to 5 executions each.
-That gives 100 to 200 records for one surface family. For an organic-only
-run, one buyer role and 30 to 60 records.
+top two buyer roles × two awareness stages, with 2 to 3 executions each.
+That gives 100 to 200 records for one surface family.
+
+Organic-only runs aim for 30 to 60 records. Keep two buyer roles if the
+positioning names two. When the cap binds, cut in this order: one stage per
+family (the likelier one for that buyer), then two executions per angle,
+then drop the lowest-supported families.

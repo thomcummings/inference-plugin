@@ -13,18 +13,24 @@ this file is for choosing executions and sizing the round.
 | X, Reddit | Cheap reach, blunt reactions | Copy, static | 3 to 4 | Click rate, comments |
 | Website | Whether the angle survives detail | Headline and section changes | One change at a time, sequential unless traffic allows a split | Conversion on the page's main action |
 | Lifecycle email | Which message moves people already known | Subject and body | 2 to 3 | Reply or click to the next step |
+| Newsletter | Which angle earns the open and the read | Subject line or issue opening | One angle per issue | Open rate, then click rate |
 | Outbound | Which angle gets replies from named buyers | First line and ask | 2 to 3 | Positive reply rate |
 | Organic posts | Cheap, early read through people already posting | Post copy, static | 3 angles per round, each posted at least twice | Engagement rate |
 
 ## Organic
 
-- Three angles per round. Post each at least twice, at similar times and
-  formats, so one lucky or unlucky post doesn't decide it.
+- Three angles per round. Post each at least twice, alternating angles
+  across slots, so one lucky or unlucky post doesn't decide it.
+- Hold the rest constant: format, body length, posting days and times, no
+  tagging or asking colleagues to boost.
 - Decide on engagement rate (reactions, comments and shares divided by
-  impressions). Compare rates across posts of similar reach; a post that
-  reached ten times the usual audience isn't comparable.
+  impressions). Before the round, take the account's median impressions
+  over its last ten posts as the baseline. Only compare posts that landed
+  between half and double that baseline.
 - Organic results grade as a hunch or a signal, never as a decision on
   their own. A winner earns a paid or site test when budget allows.
+- Don't mix a newsletter into a LinkedIn round: its metric is different.
+  Run it as its own round.
 
 ## Creative scope
 

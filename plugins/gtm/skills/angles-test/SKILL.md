@@ -4,8 +4,8 @@ description: >-
   Turn settled positioning into a wide, varied bank of message angles and
   executions, then rank the whole bank into a test-first order with a reason
   for every rank. Crosses angle families from the positioning and proof with
-  buyer, buying situation, awareness stage and motive, checks the bank is
-  genuinely varied, flags (never hides) angles that are off positioning,
+  buyer, buying situation, awareness stage and motive, rewrites every line
+  in the team's voice, checks the bank is genuinely varied, flags (never hides) angles that are off positioning,
   unprovable or sound like a competitor, scores with defined ICE, and briefs
   the first round for hypothesis-test.
   After results, refreshes the bank, retires losing angles and records how
@@ -47,93 +47,133 @@ A first run usually goes map → rank → brief in one pass.
 
 ## Intake
 
-Read before asking. Look for, in the team's context store or files:
-positioning (alternatives, differentiators, value, who cares most),
-messaging house, ICP and buyer roles, proof index, competitor notes, customer
-language (calls, reviews, win/loss), past test results or findings.
+Read before asking.
 
-Ask only for what's missing, in one go:
+1. **The team's setup.** Agent instructions (CLAUDE.md, AGENTS.md, project
+   instructions), the context store, and the tools connected to this run
+   (Notion, Google Drive or Sheets, a repo, an artifact or canvas surface).
+   These decide where the bank goes (see Output).
+2. **The ground.** Positioning (alternatives, differentiators, value, who
+   cares most), messaging house, ICP and buyer roles, proof index,
+   competitor notes, customer language (calls, reviews, win/loss), past
+   test results or findings, and the voice profile for each account that
+   will post.
 
-1. Which surface or surfaces? (LinkedIn, Google Search, Meta, YouTube, X or
-   Reddit, website, email, outbound, organic posts)
-2. Budget or posting capacity for the next round.
-3. Any angles already tested, and how they did.
+Then ask only for what's missing, in one message, as choices where you can:
 
-**Stop rule.** If positioning is unsettled (the homepage, sales and the
-founder describe the product differently, or there's no answer to "instead
-of what?"), stop and hand to `positioning`. A wide bank on unsettled
-positioning adds noise, not learning. Say so plainly.
+- Which surfaces? (LinkedIn, Google Search, Meta, YouTube, X or Reddit,
+  website, email or newsletter, outbound, organic posts)
+- Budget or posting capacity for the next round.
+- Whose account and voice each surface carries (a person's own LinkedIn,
+  the company page, a newsletter), and any framing rules (for example,
+  "speak as the company, not one person").
+- How warm each audience is: mostly strangers, or mostly people who already
+  know the team.
+- Where the bank should go. Offer the destinations found in step 1,
+  recommend one, and keep a CSV as the fallback.
+- Any angles already tested, and how they did.
 
-Mark what's guessed. If buyer motives come from interviews, they're heard;
-otherwise they're guessed, and the bank says so.
+**Stop rule.** Go ahead when there is an approved positioning source and
+the team can answer "instead of what?" for its buyers. If not, stop and
+hand to `positioning`: a wide bank on unsettled positioning adds noise, not
+learning. If the approved source and the live site disagree, work from the
+approved source and note the gap in one line.
+
+Mark what's guessed. Motives from interviews are heard; anything else is
+guessed, and the bank says so in its header.
 
 ## Method (map, rank, brief)
 
 ### 1. Choose the buying situations
 
 List the moments that bring a buyer into the category: who, what happened,
-when, where, why, with whom. Keep 3 to 5 the team can credibly own: credible
-for this product, not already crowded by competitors, and common enough to
-matter. Every angle ties to one of these. This is what keeps a wide bank from
+when, where, why, with whom. Keep 3 to 5 the team can credibly own:
+credible for this product, not already crowded by competitors, common
+enough to matter. Every angle ties to one. This keeps a wide bank from
 fragmenting the message. See `references/grid.md`.
 
 ### 2. Open the angle families
 
-Turn positioning into families: problem, outcome, displacement (a named
-rival, the status quo, doing it in-house), reframe, proof-led, why now, risk
-and ease, economics, identity and peers. Drop any family the positioning or
-proof can't support, and write down why.
+Turn positioning into families: problem, outcome, one displacement family
+per real alternative the positioning names (for example do nothing, do it
+yourself with AI, hire, an agency, a named rival), reframe, proof-led, why
+now, risk and ease, economics, identity and peers. Drop any family the
+positioning or proof can't support, with a one-line reason.
 
 ### 3. Fill the grid
 
 Cross each family with buyer role, awareness stage and motive (what pushes
 them, what pulls them, what makes them anxious, what keeps them where they
-are). Sample, don't enumerate: every supported family × the top two buyers ×
-two awareness stages, 3 to 5 executions each. Write in the buyer's words,
-to the surface's format. Default bank size: 100 to 200 records for one
-surface family; 30 to 60 for an organic-only run. Record each as a row in
-`templates/bank.md`.
+are). Sample, don't enumerate (`references/grid.md` gives the defaults and
+what to cut when the cap binds). Write 2 to 3 executions per angle to the
+surface's format, in the buyer's words.
 
-### 4. Check the variety
+### 4. Apply the voice
+
+Rewrite every execution through `voice` apply mode, using the profile for
+the account that will post it. Do this before any checking or scoring: the
+bank is judged on copy someone would actually publish. Keep the substance;
+if the voice would change a claim, flag it instead. If there's no profile,
+say so in the header, apply the AI-tells list from `voice` at minimum, and
+offer `voice` capture as a next step.
+
+### 5. Check the variety
 
 Count concepts, not rows. The same angle in a new format, or with a new
-hook, is one concept. Merge near-duplicates. Flag any empty family or
-motive. Most banks lean on outcome and pull; if there is no anxiety or habit
-angle, add some.
+hook, is one concept. Merge near-duplicates and keep the merge visible.
+Note any empty family or motive. Most banks lean on outcome and pull; if
+there is no anxiety or habit angle, add some.
 
-### 5. Flag (never hide)
+### 6. Flag (never hide)
 
 Run the checks in `references/ranking.md`: off positioning, claim without
-proof (`proof-and-claims`), off voice (`voice`), breaks surface limits,
-a competitor could sign it. A flagged record stays in the bank with its flag
-and the reason, and ranks lower.
+proof (`proof-and-claims`), off voice, breaks surface limits, a competitor
+could sign it. A flagged record stays in the bank with its flag and a
+one-line reason.
 
-### 6. Rank with defined ICE
+### 7. Rank with defined ICE
 
-Score every record on Impact, Confidence and Ease, each defined by checkable
-criteria rather than gut feel (`references/ranking.md`). Use blind, clean-
-context scoring for the message rubric. Optionally put the top of the bank in
-front of `customer-panel` and attach its objections as notes. Output the
-whole bank in test-first order, each with **why here** and **what we'd
-learn**. Synthetic scores rank; they are never evidence.
+Score every record with the exact rules in `references/ranking.md`. Score
+the message rubric blind, by a separate clean-context pass where the run
+can start one (procedure in the reference); if it can't, say so in the
+header and treat Impact as provisional. Optionally put the top of the bank
+in front of `customer-panel`. Order the ranked view by concept: each
+concept's best execution in score order, its other executions nested under
+it. Synthetic scores rank; they are never evidence.
 
-### 7. Brief the round
+### 8. Brief the round
 
-People pick. Then write `templates/round-brief.md` and hand it to
-`hypothesis-test`. Size the round to what the surface can feed
-(`references/surfaces.md`): 3 to 4 concepts on LinkedIn or Google Search,
-about 10 on Meta at a budget that can feed it, 3 angles per round on
-organic, each posted at least twice. Include at least one anxiety or habit
-angle in a first round. Say in the brief what a response test can't show:
-it measures response from people in market now, not memory or brand effect.
+People pick. If nobody can pick in this run, write the brief as
+*proposed*, leave "Picked by" pending and set no record to *in round*. Size
+the round to the surface (`references/surfaces.md`), include at least one
+anxiety or habit angle in a first round, and say what a response test
+can't show: response from people in market now, not memory or brand
+effect.
+
+## Output
+
+Lean by default. The reader is busy and scans.
+
+- **Top of the bank:** five lines at most: surface, situations, counts
+  (concepts, records, flagged), what's guessed, and the proposed round.
+- **Then the tables** from `templates/bank.md`: angles (one row per
+  concept) and executions (one row per line). Reasons are one line each.
+- **Then the round brief.** Nothing else.
+- Notes about the skill itself, long scoring commentary and working are not
+  part of the output. If something about the method was unclear, put it in
+  a separate run note only when asked.
+- Write the bank where the team chose at intake: an artifact or canvas
+  table when running on its own in Claude, a Notion database or Google
+  Sheet when those are connected, or a CSV (columns in
+  `templates/bank.md`) anywhere. Markdown is the fallback, not the default.
 
 ## Refresh
 
 After a round is read by `hypothesis-test`:
 
 1. Record each tested record's rank before the round and its result in the
-   calibration log (`templates/bank.md`, calibration section). `evals`
-   reads this to judge how far to trust the ranking.
+   calibration log. `evals` reads this to judge how far to trust the
+   ranking.
 2. Mark angles: `won`, `lost`, `fatigued` (won, then decayed) or `retired`
    (lost on two surfaces, or two rounds running). Fatigued is not lost:
    write new executions for it.
@@ -143,25 +183,28 @@ After a round is read by `hypothesis-test`:
 
 ## Self-check before handing over
 
+- [ ] Destination offered from what's connected; voice profile and audience warmth asked or found.
 - [ ] Positioning was settled, or the run stopped and handed on.
 - [ ] 3 to 5 buying situations named; every record ties to one.
 - [ ] Every supported family has records; dropped families have a reason.
+- [ ] Every execution went through `voice` before scoring, or the header says why not.
 - [ ] Concepts counted, near-duplicates merged, anxiety or habit angles present.
 - [ ] Every record is visible; flags carry reasons.
 - [ ] Every rank has "why here" and "what we'd learn".
 - [ ] No claim without proof unflagged; guessed motives marked.
 - [ ] Round size matches the surface and budget, not the bank.
+- [ ] Output is lean: short header, two tables, the brief; no run commentary.
 - [ ] Nothing published, sent or spent: a person launches every test.
 
 ## References
 
 - `references/grid.md`: buying situations, families, buyer roles,
-  awareness stages and motives, with examples.
+  awareness stages, motives and sampling, with examples.
 - `references/ranking.md`: the checks and the defined ICE scoring.
 - `references/surfaces.md`: round size, format and decision metric per
   surface, including organic.
-- `templates/bank.md`: the angle record, the ranked view and the
-  calibration log.
+- `templates/bank.md`: the header, the angle and execution tables, CSV
+  columns and the calibration log.
 - `templates/round-brief.md`: the handoff to hypothesis-test.
 
 ## Handoffs
@@ -170,7 +213,8 @@ After a round is read by `hypothesis-test`:
 - **messaging-framework**, **language-market-fit:** the messaging house or
   the buyer's own words are missing.
 - **hypothesis-test:** to design, run and read each round.
-- **proof-and-claims**, **voice:** checks in step 5.
+- **voice:** rewrite every execution in step 4; capture a profile if none exists.
+- **proof-and-claims:** claim checks in step 6.
 - **customer-panel:** objections as ranking notes.
 - **learning-loop:** to keep what a round proved, tagged with the angle id.
 - **evals:** to judge how well the ranking predicted winners.
