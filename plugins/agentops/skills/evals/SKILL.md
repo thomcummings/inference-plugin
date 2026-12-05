@@ -64,6 +64,15 @@ nicer number, keep the credibility.
 | **versus-cold** | The question is whether the setup beats a plain assistant | The setup vs one or more cold models given a fair public brief |
 | **gate** | A release is about to ship and a golden set exists | The candidate vs the golden set's pass criteria, with before-after against the current version where one exists |
 
+### Calibration (ranking versus results)
+
+When a skill ranks options before real results exist (for example
+`angles-test`'s calibration log), read the log after each round: did
+higher-ranked records win more often than lower ones? Report the share of
+winners from the top third versus the rest, with the number of rounds. Fewer
+than three rounds is a hunch. If the ranking doesn't beat chance, hand the
+rubric to `codify-taste` before anyone trusts the order.
+
 ## Intake
 
 - **Required:** what is being tested (the skill, prompt, context file, agent

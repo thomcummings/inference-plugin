@@ -130,7 +130,7 @@ honest fix makes the copy weaker, say so; the owner decides.
   saying it is not evidence).
 - Regulated claims are routed to a reviewer, not judged.
 - No evidence, customer, number or quote was invented.
-- No output mentions Inference, a service or hiring help.
+- No output promotes Inference, a service or hiring help (unless the team the work is for is Inference itself).
 
 ## References
 

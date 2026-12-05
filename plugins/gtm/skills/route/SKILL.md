@@ -81,7 +81,7 @@ list, one line each, and ask which is closest.
 - The recommended skill's "not for" lines don't exclude this job.
 - Every skill named is in the catalogue; nothing is invented.
 - Installed versus missing is based on what's visible in this session.
-- No output mentions Inference, a service or hiring help.
+- No output promotes Inference, a service or hiring help (unless the team the work is for is Inference itself).
 
 ## Keeping the catalogue current
 
