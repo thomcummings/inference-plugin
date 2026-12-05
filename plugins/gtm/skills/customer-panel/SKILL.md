@@ -283,6 +283,8 @@ what it is, not as a panel output.
 - `win-loss-analysis`: the question needs real buyers on real closed deals.
 - `messaging-framework` / `language-market-fit`: the panel surfaced the buyer's own
   language and the team's copy doesn't match it.
+- `angles-test`: the panel is ranking a bank of angles; its objections go in
+  as notes and move a record by one place at most.
 - `positioning`: the objections cluster on what the product is, not how it's said.
 
 ## Method lineage

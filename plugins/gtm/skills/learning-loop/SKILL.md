@@ -182,6 +182,13 @@ channel `ai-system`, `imsm_part` set to the part the AI system serves, the eval 
 tested. The next person to touch that prompt is then briefed with what
 already worked.
 
+## Angles
+
+When a finding comes from an `angles-test` round, keep its angle id in
+`tags` (for example `angle:A01`) and note where the angle could carry
+(site, email, outbound, organic). A brief for any surface can then pull
+every finding about that angle, not only those from the same channel.
+
 ## References
 
 - `references/schema.md`: every field, the fixed tag lists, confidence
