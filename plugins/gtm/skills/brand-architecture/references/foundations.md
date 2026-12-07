@@ -329,7 +329,7 @@ This document should be:
 
 **Too many pillars:** If you have 7 pillars, you have zero pillars. Nobody can remember or operationalise more than 5. Aim for 3.
 
-**Aspirational personality for an unknown brand:** Arielle Jackson's insight applies here — you need roughly 15% awareness before aspirational messaging lands. Unknown brands should lead with clear, functional personality traits before earning the right to be abstract.
+**Aspirational personality for an unknown brand:** Arielle Jackson's point applies here: aspirational messaging only lands once enough of the market already knows who you are. Unknown brands should lead with clear, functional personality traits before earning the right to be abstract.
 
 **Developing foundations in isolation from positioning:** If the company hasn't done positioning work, the foundations will lack the specificity they need. Purpose, pillars, and personality should be informed by a clear understanding of differentiated value and best-fit customers.
 

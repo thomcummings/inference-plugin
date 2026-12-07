@@ -1,20 +1,18 @@
 ---
 name: codify-taste
 description: >-
-  Turn someone's taste and judgement into written rules an AI can follow and
-  an answer key it can be tested against. Harvests real misses and approvals,
-  writes each one as a rule with its reason, the tell that shows a miss and the
-  fences where it stops applying, sorts the rules into laws, rules of thumb,
-  pushback triggers and hard limits, builds a golden set of scenarios with
-  reference answers and pass criteria, and derives a scoring rubric. Also runs
-  the release step: batch rule changes, check them against the golden set, log
-  and version them. Use on "write down how I judge this", "turn my feedback
-  into rules", "the AI keeps getting this wrong",
-  "build a golden set", "write a rubric for our output", "release the new rules", even when the word
-  taste is not used. Not for running the eval itself (evals), logging what a
-  market experiment proved (learning-loop), capturing a writing voice and
-  rewriting drafts in it (voice), a brand voice guide for people
-  (messaging or brand skills), or building a whole new skill (skill-design).
+  Turn someone's taste and judgement into written rules an AI can follow and an
+  answer key it can be tested against. Harvests real misses and approvals, writes
+  each as a rule with its reason, the tell that shows a miss and the fences where
+  it stops applying, sorts the rules into laws, rules of thumb, pushback triggers
+  and hard limits, builds a golden set of scenarios with reference answers and
+  pass criteria, and derives a scoring rubric. Also runs the release step: batch
+  rule changes, check them against the golden set, log and version them. Use on
+  "write down how I judge this", "turn my feedback into rules", "the AI keeps
+  getting this wrong", "build a golden set", "write a rubric for our output", even
+  when the word taste is not used. Not for running the eval (evals), logging what
+  a market experiment proved (learning-loop), capturing a writing voice (voice), a
+  brand voice guide for people, or building a whole new skill (skill-design).
 ---
 
 # Codify taste

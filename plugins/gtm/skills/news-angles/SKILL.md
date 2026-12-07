@@ -1,22 +1,18 @@
 ---
 name: news-angles
 description: >-
-  Find the stories a company could get covered for. Works through a team's own
+  Find the stories a company could get covered for. Works through the team's own
   context (proof, metrics, customers, roadmap, partners, people, founder story,
-  beliefs) plus what the market is talking about, matches what it finds against
-  a library of story types (vision piece, launch, partnership, data story,
-  milestone, customer impact, founder story, contrarian take, newsjacking,
-  trend, people, behind the scenes), grades each angle as news, feature,
-  announcement or not yet, and ends with a shortlist: the hook, why now, the
-  proof, who it is for and what is missing. Use whenever someone asks "what's
-  our story", "do we have anything newsworthy", "what could we pitch", "give us
-  PR angles", "is this a story or just an announcement", "what should we be
-  saying to press this quarter", or wants to learn the different ways to tell a
-  company's story, even when they don't say PR. Not for pitching, media lists,
-  press releases or crisis comms (public-relations), planning a launch
-  (release-gtm), setting the company's beliefs and storylines (point-of-view),
-  designing the content system (content-model), or writing the piece itself
-  (copywriting, or a writing skill).
+  beliefs) plus what the market is talking about, matches it against a library of
+  story types (launch, partnership, data story, milestone, customer impact,
+  founder story, contrarian take, newsjacking, trend and more), grades each angle
+  as news, feature, announcement or not yet, and ends with a shortlist: the hook,
+  why now, the proof, who it is for and what is missing. Use on "what's our
+  story", "do we have anything newsworthy", "give us PR angles", "is this a story
+  or just an announcement", even when they don't say PR. Not for pitching, media
+  lists, press releases or crisis comms (public-relations), planning a launch
+  (release-gtm), setting beliefs and storylines (point-of-view), the content
+  system (content-model), or writing the piece (copywriting).
 ---
 
 # News angles

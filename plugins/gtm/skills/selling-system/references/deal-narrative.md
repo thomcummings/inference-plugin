@@ -15,8 +15,8 @@ honest when thin.
 - Degrading honestly when context is thin
 
 ## Stakeholder map
-Name the buying group (Gartner: ~5.4 people on average, and it's the consensus that
-kills deals, not the pitch). For each:
+Name the buying group (B2B purchases usually involve several people, and it's the
+consensus that kills deals, not the pitch). For each:
 ```
 Player | Role in decision | What they personally stand to gain / lose | What they need to hear | Their likely objection
 ```

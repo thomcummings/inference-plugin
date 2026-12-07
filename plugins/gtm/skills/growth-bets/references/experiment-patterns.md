@@ -83,16 +83,18 @@ Any failed stage saves you the cost of the next one. You rarely run just one.
 - **Measure behaviour, not opinion.** Clicks, signups, payments and signatures, not
   "would you use this".
 
-## Signal benchmarks (set thresholds, then read against them)
+## Setting thresholds (before the test, then read against them)
 
-- **Landing-page / smoke conversion:** 2-5% cold traffic is typical for a compelling
-  promise; below 1% is weak messaging or wrong audience; above 5% is a strong signal.
-- **Fake door click-through:** below ~1% is no real demand (kill); 5-15% is solid (move
-  to the next test); above 15% is strong (prioritise).
-- **Waitlist to pre-order:** 10-15% is strong demand; below 5% means the interest was
-  superficial.
+- **Landing-page / smoke conversion:** set a kill line and a build line from your own
+  past pages and channels, not from a published average, which rarely matches your
+  traffic.
+- **Fake door click-through:** write three bands before launch: no real demand (kill),
+  enough to run the next test, and strong enough to prioritise.
+- **Waitlist to pre-order:** decide what share of the waitlist must pay or commit before
+  you call the demand real.
 
-Treat these as priors, not laws. The threshold you wrote down before the test beats any
+If you borrow a benchmark, note its source, date and sample next to it, and treat it as a
+prior, not a law. The threshold you wrote down before the test beats any
 benchmark after it.
 
 ## Prioritising which experiment to run

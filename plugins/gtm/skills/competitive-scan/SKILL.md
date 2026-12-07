@@ -3,18 +3,16 @@ name: competitive-scan
 description: >-
   Run a deep, multi-competitor competitive scan and turn it into a decision-ready
   synthesis. Use whenever the user wants a set of competitors analysed across
-  positioning, digital presence, earned visibility, and content, structured into
-  strengths, weaknesses, inconsistencies, and opportunities/threats for a subject
-  company. Trigger eagerly on "competitive scan", "competitor analysis",
-  "competitive landscape", "size up our competitors", "deep-dive on [rivals]",
-  "how is X positioned against us", "refresh the competitive analysis", or when
-  someone drops competitor URLs and wants more than a single profile. Gathers and
-  structures evidence so the human makes the strategic calls; produces a
-  two-register deliverable (internal evidence layer + shareable version). Works
-  for any company, and follows the folder's conventions when run inside a project
-  folder that already holds context.
-  Distinct from single-competitor profiling and from building vs/alternative pages
-  — this is the full fan-out, synthesis, and deliverable workflow.
+  positioning, digital presence, earned visibility and content, structured into
+  strengths, weaknesses, inconsistencies, and opportunities and threats for a
+  subject company. Trigger on "competitive scan", "competitor analysis",
+  "competitive landscape", "size up our competitors", "how is X positioned against
+  us", "refresh the competitive analysis", or when someone drops competitor URLs
+  and wants more than a single profile. Gathers and structures evidence so the
+  human makes the strategic calls; produces an internal evidence layer and a
+  shareable version. Works for any company, and follows the folder's conventions
+  inside a project folder that already holds context. Not single-competitor
+  profiling or building vs/alternative pages.
 ---
 
 # Competitive Scan

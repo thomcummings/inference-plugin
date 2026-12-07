@@ -1,19 +1,19 @@
 ---
 name: release-gtm
 description: >-
-  Plan a product or feature release from framing to a v1 launch plan. Use when the user
-  is shipping something and asks how big a deal it is, whether it deserves a
-  launch, how to launch it, or wants a launch plan, message house, or tier. Scores the
-  release against a rubric and recommends a tier (the score picks
-  the tier, the user doesn't declare it), ranks it against the roadmap, then builds a
-  launch plan to that tier: message house, channel mix grounded in what's working, asset
-  checklist with agent-draftable flags, countdown, enablement, and a post-launch squeeze.
-  Anti-inflation is the job — it argues releases down a tier and forces the roadmap
-  trade-off. Trigger on "how should we launch X", "does this deserve a launch", "what
-  tier is this", "are we over-launching this". Not for positioning/messaging from scratch
-  (positioning, messaging-framework), channel strategy (channel-map), growth experiments
-  (growth-bets), finding press angles across the company (news-angles), pricing, final copy (copywriting), or sustained campaigns (campaign-brief
-  release-gtm is upstream).
+  Plan a product or feature release from framing to a v1 launch plan. Use when the
+  user is shipping something and asks how big a deal it is, whether it deserves a
+  launch, how to launch it, or wants a launch plan, message house or tier. Scores
+  the release against a rubric (the score picks the tier, the user doesn't declare
+  it), ranks it against the roadmap, then builds a launch plan to that tier:
+  message house, channel mix grounded in what's working, asset checklist with
+  agent-draftable flags, countdown, enablement and a post-launch squeeze.
+  Anti-inflation is the job: it argues releases down a tier and forces the roadmap
+  trade-off. Trigger on "how should we launch X", "does this deserve a launch",
+  "what tier is this". Not for positioning or messaging from scratch (positioning,
+  messaging-framework), channel strategy (channel-map), growth experiments
+  (growth-bets), press angles (news-angles), pricing, final copy (copywriting), or
+  sustained campaigns (campaign-brief).
 ---
 
 # Release / GTM
