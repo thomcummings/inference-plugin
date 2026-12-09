@@ -40,6 +40,17 @@ p{margin:0;max-width:66ch}
 .show{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:12px}
 .show figure{margin:0;display:grid;gap:6px;border:1px solid var(--line);border-radius:10px;padding:10px;background:var(--bg)}
 .show figcaption{font-size:14px;color:var(--muted)}
+.show figure.wide{grid-column:1/-1}
+.show figure>img,.show figure>svg{cursor:zoom-in;border-radius:6px}
+.zoomhint{font-size:13px;color:var(--muted)}
+#zoom{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:rgba(0,0,0,.92);color:#fff}
+#zoom::backdrop{background:rgba(0,0,0,.92)}
+#zoom .zbox{position:absolute;inset:0 0 64px;overflow:auto;touch-action:pan-x pan-y;display:flex;overscroll-behavior:contain}
+body:has(#zoom[open]){overflow:hidden}
+#zoom .zbox>*{max-width:none;flex:none;margin:auto;background:var(--bg)}
+#zoom .zbar{position:absolute;left:0;right:0;bottom:0;height:64px;display:flex;gap:8px;align-items:center;justify-content:center;padding:0 12px calc(env(safe-area-inset-bottom,0px));flex-wrap:wrap}
+#zoom .zbar button{min-width:44px;padding:10px 14px}
+#zoom .zbar button.ghost{color:#fff;border-color:rgba(255,255,255,.6)}
 .opts{display:grid;gap:8px;border:0;margin:0;padding:0}
 .opt{display:grid;grid-template-columns:24px 1fr;gap:10px;align-items:start;border:1px solid var(--line);border-radius:10px;padding:12px;cursor:pointer}
 .opt:hover{border-color:var(--acc)}
@@ -82,10 +93,13 @@ footer{height:24px}
 <!-- ===== 2. PICTURES, SOUND, MOCKS: one <template data-show="ID"> per call that needs one.
      Use <figure> per state ("Now", "Option A", ...), each with a <figcaption>.
      Images as data: URIs or inline SVG, sound as <audio controls src="data:audio/...">.
-     Remote URLs don't load. Delete this example. ===== -->
+     Remote URLs don't load. Every image opens full size with zoom when tapped.
+     A full-board shot goes in a <figure class="wide"> AFTER close-ups cropped to the
+     area the call is about (shoot the crop at 2x so it stays sharp). Delete this example. ===== -->
 <template data-show="1">
   <figure><svg viewBox="0 0 320 120" role="img" aria-label="Example mock"><rect width="320" height="120" rx="10" fill="var(--acc-soft)"/><text x="20" y="66" fill="var(--ink)" font-size="16">Now</text></svg><figcaption>Now</figcaption></figure>
   <figure><svg viewBox="0 0 320 120" role="img" aria-label="Example mock"><rect width="320" height="120" rx="10" fill="var(--warn-soft)"/><text x="20" y="66" fill="var(--ink)" font-size="16">Option A</text></svg><figcaption>Option A</figcaption></figure>
+  <figure class="wide"><svg viewBox="0 0 640 200" role="img" aria-label="Example full board"><rect width="640" height="200" rx="10" fill="var(--bg)" stroke="var(--line)"/><text x="20" y="106" fill="var(--ink)" font-size="16">Full board, for context</text></svg><figcaption>Full board (now), for context</figcaption></figure>
 </template>
 
 <!-- ===== 3. THE CALLS: fill in. Plain words, no codes, no ticket or PR numbers.
@@ -113,6 +127,16 @@ footer{height:24px}
   ]
 }
 </script>
+
+<dialog id="zoom" aria-label="Picture, full size">
+  <div class="zbox"></div>
+  <div class="zbar">
+    <button type="button" class="ghost" data-z="out" aria-label="Zoom out">−</button>
+    <button type="button" class="ghost" data-z="fit">Fit</button>
+    <button type="button" class="ghost" data-z="in" aria-label="Zoom in">+</button>
+    <button type="button" data-z="close">Close</button>
+  </div>
+</dialog>
 
 <div class="bar">
   <button id="send" type="button" hidden>Send to Claude</button>
@@ -152,6 +176,65 @@ for (const t of document.querySelectorAll('template[data-show]')) {
   if (box) box.append(t.content.cloneNode(true));
 }
 for (const box of out.querySelectorAll('.show:empty')) box.remove();
+for (const box of out.querySelectorAll('.show')) if (box.querySelector('figure>img,figure>svg'))
+  box.insertAdjacentHTML('afterend', '<p class="zoomhint">Tap a picture to open it full size and zoom.</p>');
+
+// Full-size view: tap a picture, then pinch, trackpad pinch (ctrl+scroll), +/- or double-tap to zoom; drag or scroll to pan.
+const zd = document.getElementById('zoom'), zbox = zd.querySelector('.zbox');
+let zPinch = null;
+let zEl = null, zSrc = null, zBase = 0, zRatio = 1, zScale = 1, zG = 1;
+const zSize = s => { zEl.style.width = (zBase * s) + 'px'; zEl.style.height = (zBase * s * zRatio) + 'px'; };
+const zSet = (s, cx, cy) => {
+  if (!zEl) return;
+  s = Math.min(8, Math.max(1, s));
+  const br = zbox.getBoundingClientRect(), er = zEl.getBoundingClientRect();
+  const fx = cx ?? br.left + br.width / 2, fy = cy ?? br.top + br.height / 2;
+  const ux = (fx - er.left) / er.width, uy = (fy - er.top) / er.height;
+  zScale = s; zSize(s);
+  const er2 = zEl.getBoundingClientRect();
+  zbox.scrollLeft += er2.left + ux * er2.width - fx;
+  zbox.scrollTop += er2.top + uy * er2.height - fy;
+};
+const zFit = () => {
+  const r = zbox.getBoundingClientRect(), m = zSrc;
+  const w = m.naturalWidth || m.viewBox?.baseVal?.width || m.getBoundingClientRect().width;
+  const h = m.naturalHeight || m.viewBox?.baseVal?.height || m.getBoundingClientRect().height;
+  zRatio = h / w;
+  zBase = Math.min(r.width, r.height / zRatio);
+  zScale = 1; zSize(1);
+};
+out.addEventListener('click', e => {
+  const m = e.target.closest('.show figure>img, .show figure>svg');
+  if (!m) return;
+  zSrc = m; zEl = m.cloneNode(true);
+  zEl.removeAttribute('style');
+  zbox.replaceChildren(zEl);
+  zd.showModal();
+  zFit();
+});
+addEventListener('resize', () => { if (zd.open) zFit(); });
+zd.addEventListener('close', () => { zEl = zSrc = null; zbox.replaceChildren(); });
+zd.addEventListener('gesturestart', e => { e.preventDefault(); zG = zScale; });
+zd.addEventListener('gesturechange', e => { e.preventDefault(); if (!zPinch) zSet(zG * e.scale, e.clientX, e.clientY); });
+zd.addEventListener('click', e => {
+  const z = e.target.closest('[data-z]')?.dataset.z;
+  if (z === 'close') zd.close();
+  else if (z === 'in') zSet(zScale * 1.6);
+  else if (z === 'out') zSet(zScale / 1.6);
+  else if (z === 'fit') zSet(1);
+  else if (e.target === zbox) zd.close();
+});
+zbox.addEventListener('dblclick', e => zSet(zScale > 1 ? 1 : 2.5, e.clientX, e.clientY));
+zbox.addEventListener('wheel', e => { if (!e.ctrlKey) return; e.preventDefault(); zSet(zScale * Math.exp(-e.deltaY / 200), e.clientX, e.clientY); }, {passive: false});
+const zDist = t => Math.hypot(t[0].clientX - t[1].clientX, t[0].clientY - t[1].clientY);
+zbox.addEventListener('touchstart', e => { if (e.touches.length === 2) zPinch = {d: zDist(e.touches), s: zScale}; }, {passive: true});
+zbox.addEventListener('touchmove', e => {
+  if (e.touches.length !== 2 || !zPinch) return;
+  e.preventDefault();
+  const t = e.touches;
+  zSet(zPinch.s * zDist(t) / zPinch.d, (t[0].clientX + t[1].clientX) / 2, (t[0].clientY + t[1].clientY) / 2);
+}, {passive: false});
+zbox.addEventListener('touchend', e => { if (e.touches.length < 2) zPinch = null; });
 
 const pick = c => { const el = out.querySelector(`input[name="c-${CSS.escape(c.id)}"]:checked`); return el ? +el.value : c.rec; };
 const note = c => (document.getElementById('n-' + c.id)?.value || '').trim();
