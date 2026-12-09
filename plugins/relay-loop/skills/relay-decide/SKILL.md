@@ -29,7 +29,10 @@ In this order, short:
    No internal names, codes, ticket or PR numbers.
 2. **Why now:** what changed or what broke.
 3. **Show it:** a screenshot or mockup of now, and of each visual option. A sound
-   call gets clips. Pictures go inline, not as links to open.
+   call gets clips. Pictures go inline, not as links to open. Crop each shot to
+   the area the call is about (shoot the crop at 2x so it stays sharp); a
+   full-screen shot, if it helps, comes after the close-ups, for context only.
+   Mock one theme and one screen size unless the call is about themes or sizes.
 4. **Options (2 to 4):** for each, a label of one to three words, what the owner
    would see or hear, and what it costs (S/M/L) or risks.
 5. **Recommendation:** which, and why, in one line.
@@ -54,7 +57,7 @@ the format.
   question or the first option's consequence, the reason in the card's reason.
   If a call can't be made plain in a card's space, it goes on a page.
 - Several threads with calls on the same day: each thread uses its own format;
-  the coordinator lists them on the needs-you list (§5) with one line each and
+  the coordinator lists them on the needs-you list (§6) with one line each and
   the link, never re-asks them.
 
 ## 4. The calls page
@@ -72,6 +75,9 @@ the project's own palette.
    `options[{label, effect, cost}]`, `rec`, `reason`). Write each `<` in the
    JSON as `<`. Images as data: URIs or inline SVG, sound as
    `<audio controls src="data:audio/...">` (MP3 or WAV); remote URLs don't load.
+   Put close-ups first and a full-screen shot in a `<figure class="wide">` after
+   them. Every picture opens full size on a tap, with pinch and +/- zoom, so
+   don't shrink or downsample shots to fit.
 2. **What the page does:** every call is preset to the recommendation, so
    "all as recommended" is one press. A summary and a row of chips show which
    calls the owner changed. Each call has a note field for a different answer.
@@ -88,7 +94,7 @@ the project's own palette.
    platforms with cards, a card is fine instead, but only one, never one per
    call.
 5. **Keep working** on the recommended options while waiting, unless a step
-   can't be undone (§5).
+   can't be undone (§6).
 
 ### When the answers come back
 
@@ -98,7 +104,7 @@ the project's own palette.
   in the thread as usual. The answers are the owner's own words: they count as
   the owner's answer for every call on the page.
 - **Pasted into the thread:** the same text arrives as the owner's message.
-- Either way, record each answer where later agents read it (§5), and if the
+- Either way, record each answer where later agents read it (§6), and if the
   page will be read again, republish it with the `answered` class on `<body>`
   so it shows as the record.
 - A note that asks for something different is an answer too: do what it says,
@@ -129,7 +135,20 @@ the harness has, in this order:
 Never wait on a send path the harness doesn't have; say in the chat line how to
 answer.
 
-## 5. One queue
+## 5. Spend little
+
+Calls cost the owner's tokens as well as their attention.
+
+- A card, not a page, whenever the calls can be judged from words (§3).
+- One theme and one size per mock unless the call is about themes or sizes.
+- Assemble the page (shots, crops, filling the template) on a cheaper model
+  (on Claude: Sonnet). Keep the strongest model for the design judgement.
+- An exploration gets one round, then waits for the owner's reaction before
+  another.
+- Wide or multi-agent bake-offs (several designers in parallel plus a judge)
+  only when the owner asks for one in so many words.
+
+## 6. One queue
 
 - Calls go on the owner's single needs-you list (the daily overview, or the
   release's list under relay-release), not only in the thread that raised them.
