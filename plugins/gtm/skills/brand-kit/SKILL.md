@@ -62,6 +62,14 @@ brand-kit/
 └── CHANGELOG.md       # what changed, why, who approved it
 ```
 
+When the team has a shared context store (see `context-layer`), the kit
+gets one row there, `core/foundations/brand-kit`: a pointer to the folder
+with owner, version and last reviewed, so agents find it from the store's
+start page. The values stay in the kit, never copied into the store. Rule
+status maps across: `proposed` reads as the store's `working`, `ratified` as
+`canonical`, and only the kit owner promotes either. The store's foundations
+freshness (365 days) is the kit's review date.
+
 `brand-kit.json` is the only place a value lives. The CSS and token files
 are generated from it by `scripts/build_kit.py`, so the human page, the CSS
 and the agents can't disagree.
@@ -101,9 +109,21 @@ and the agents can't disagree.
 3. **Decide what can be checked.** Anything with a number goes into
    `brand-kit.json` under `checks` and onto the colour or type entry it
    limits: contrast minimums, maximum accent coverage, allowed fonts,
-   minimum text size, palette tolerance. Anything that needs taste (fit,
-   hierarchy, whether a layout feels like the brand) stays a written rule,
-   with a person as the check. Say which is which in `guidelines.md`.
+   minimum text size, palette tolerance. Three fields carry the rules a flat
+   palette can't:
+   - `only_in`: CSS selectors for the places a colour or face is allowed
+     (a hero field's gradient stops, a product's own palette, mono only in
+     code). Used anywhere else, it's flagged.
+   - `quota_exempt`: the components a quota permits (the primary button,
+     the highlighted word), left out when coverage is measured, so the
+     quota catches misuse rather than the brand's own button.
+   - `max_coverage_narrow`: a different quota for phone widths, where one
+     full-width button is a large share of the screen.
+   Use the selectors the brand's own pages actually use, and check them on
+   the first run: a scope that names the wrong class flags every correct
+   use. Anything that needs taste (fit, hierarchy, whether a layout feels
+   like the brand) stays a written rule, with a person as the check. Say
+   which is which in `guidelines.md`.
 4. **Add the copy rules.** If the team has a voice profile, point to it
    rather than copying it. Put only the never list and the preferred terms
    into `brand-kit.json` under `copy`, so `check_copy.py` can scan for them.
@@ -120,14 +140,20 @@ and the agents can't disagree.
    examples in `assets/`. Then run
    `python3 scripts/build_kit.py <kit-folder>` to validate the JSON and write
    `tokens.css`, `tokens.json` and `manifest.json`.
-7. **Trial it on real briefs.** Take three briefs from the intake's list
+7. **Run the checks on the brand's own best page first.** Every flag on a
+   page the owner already approves is either a rule the kit hasn't written
+   down (a sanctioned colour, a component the quota should leave out) or a
+   real inconsistency for the owner to settle. Fix the kit, or put the call
+   to the owner as two or three options, and rerun until only real calls
+   remain.
+8. **Trial it on real briefs.** Take three briefs from the intake's list
    (for example an ad, a one-pager and a social card). Make each twice: once
    with only the brand name, once with the kit. Run both checks on all six,
    then show the owner the pairs without saying which is which. The kit
    passes when the owner picks the kit version every time and the checks
    flag nothing the owner would let ship. Every miss becomes a proposed rule
    or a tighter check limit.
-8. **Hand over.** Name the owner and the version in `AGENTS.md`. Add one line
+9. **Hand over.** Name the owner and the version in `AGENTS.md`. Add one line
    to every agent's standing instructions that points at the kit (see the
    template). Say how changes are made: through update mode, never by
    editing values in place.
@@ -140,8 +166,9 @@ and the agents can't disagree.
      `python3 checks/check_copy.py --kit brand-kit.json <file>`
    - HTML file or URL:
      `python3 checks/check_visual.py --kit brand-kit.json <file-or-url>`
-     (needs Playwright for Python; checks colours in use, contrast, fonts,
-     text size and accent coverage at desktop and phone widths)
+     (needs Playwright for Python; checks colours in use and where, contrast,
+     fonts and their roles, text size and quota coverage at desktop and
+     phone widths)
    - Image (PNG, JPG, WebP):
      `python3 checks/check_visual.py --kit brand-kit.json <image>`
      (needs Pillow; checks palette and accent coverage only)
@@ -202,8 +229,8 @@ and the agents can't disagree.
 - **codify-taste:** when the rules needed are judgement beyond the visual
   system, or to build an answer key from the owner's corrections.
 - **evals:** to test blind whether a kit change made assets better.
-- **context-layer:** to give the kit a home beside positioning and voice,
-  with an owner and a status.
+- **context-layer:** to give the kit a home beside positioning and voice:
+  one pointer row at `core/foundations/brand-kit`, with an owner and a status.
 - **brand-architecture, brand-archetype:** when the brand itself is unsettled.
 
 ## Method lineage

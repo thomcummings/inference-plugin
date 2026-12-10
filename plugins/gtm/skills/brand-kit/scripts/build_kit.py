@@ -45,8 +45,11 @@ def validate(kit: dict) -> list[str]:
             problems.append(f"color.{name} has no role (name colours by their job)")
         if not c.get("use"):
             problems.append(f"color.{name} has no use rule")
-        if not c.get("neutral") and "max_coverage" not in c:
-            problems.append(f"color.{name} is not neutral and has no max_coverage quota")
+        if not c.get("neutral") and "max_coverage" not in c and not c.get("only_in"):
+            problems.append(f"color.{name} is not neutral and has neither a max_coverage quota nor an only_in scope")
+        for key in ("only_in", "quota_exempt"):
+            if key in c and not (isinstance(c[key], list) and all(isinstance(x, str) for x in c[key])):
+                problems.append(f"color.{name}.{key} must be a list of CSS selectors")
         cov = c.get("max_coverage")
         if cov is not None and not (0 < float(cov) <= 1):
             problems.append(f"color.{name}.max_coverage must be between 0 and 1")
@@ -55,6 +58,8 @@ def validate(kit: dict) -> list[str]:
             problems.append(f"type.{name} has no family")
         if not t.get("role"):
             problems.append(f"type.{name} has no role")
+        if "only_in" in t and not (isinstance(t["only_in"], list) and all(isinstance(x, str) for x in t["only_in"])):
+            problems.append(f"type.{name}.only_in must be a list of CSS selectors")
     return problems
 
 

@@ -49,7 +49,21 @@
       "use": "Primary buttons, link hover sweep, one word-mark per headline",
       "never": "Fills, section backgrounds, text colour",
       "max_coverage": 0.06,
-      "status": "ratified"
+      "status": "ratified",
+      "quota_exempt": [
+        ".btn-primary",
+        ".word-mark"
+      ],
+      "max_coverage_narrow": 0.1
+    },
+    "hero-warm": {
+      "value": "#FDA34D",
+      "role": "Hero gradient stop",
+      "use": "Inside the hero field only",
+      "only_in": [
+        ".hero"
+      ],
+      "status": "proposed"
     }
   },
   "type": {
@@ -75,7 +89,12 @@
       "fallback": "ui-monospace, monospace",
       "role": "Code and commands only",
       "never": "Labels, buttons, headings",
-      "status": "ratified"
+      "status": "ratified",
+      "only_in": [
+        "code",
+        "pre",
+        "kbd"
+      ]
     }
   },
   "size": {
@@ -122,7 +141,22 @@
     "min_contrast_large": 3.0,
     "min_text_px": 14,
     "palette_tolerance": 18,
-    "ignore_fonts": ["system-ui", "-apple-system", "sans-serif", "serif", "monospace", "ui-monospace", "Georgia", "Segoe UI", "Menlo", "SFMono-Regular", "Apple Color Emoji"],
-    "widths": [1440, 390]
+    "ignore_fonts": [
+      "system-ui",
+      "-apple-system",
+      "sans-serif",
+      "serif",
+      "monospace",
+      "ui-monospace",
+      "Georgia",
+      "Segoe UI",
+      "Menlo",
+      "SFMono-Regular",
+      "Apple Color Emoji"
+    ],
+    "widths": [
+      1440,
+      390
+    ]
   }
 }

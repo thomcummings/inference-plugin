@@ -92,6 +92,7 @@ Typical priority single documents:
 - `core/audience/primary-icp` (including target-account criteria)
 - `core/messaging/company-house`
 - `core/messaging/voice-content`
+- `core/foundations/brand-kit` (points to the visual brand kit folder; values stay in the kit)
 - `core/messaging/product-houses/[product]` (one per product, if needed)
 - `core/competitive/landscape-map`
 - `core/operations/funnel-stages`

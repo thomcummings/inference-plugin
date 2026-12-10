@@ -69,6 +69,7 @@ Classify each fragment, then route it to a row. Do not write yet.
 | audience | ICP, target customer, segment, buyer, JTBD | `core/audience/primary-icp`, `core/audience/personas/[role]` |
 | messaging | value prop, pitch, tagline, pillars | `core/messaging/company-house` |
 | voice | tone of voice, style guide, do and don't | `core/messaging/voice-content` |
+| visual brand | brand guidelines PDF, design system, logo files, colours, fonts, design tokens | `core/foundations/brand-kit`: a pointer row to the kit folder. Build the kit with `brand-kit`; never copy colour or font values into the store |
 | competitive | competitor names, "vs", alternatives, landscape, battlecard | `core/competitive/landscape-map`, `core/competitive/battlecards/[competitor]` |
 | objection | "they always ask", pushback, concerns | `core/competitive/objections/[objection]` |
 | proof | case study, testimonial, result, ROI, customer + metric | `core/proof/[type]/[name]` |

@@ -44,6 +44,19 @@ Give each one a quota, and a number where possible so it can be checked:
 Put the number in `brand-kit.json` as `max_coverage` on the colour, or in
 `checks`. Keep the counted ones ("once per screen") as written rules.
 
+A quota measures pixels, so it can't tell the brand's own primary button
+from a misused yellow card. List the components a quota permits under
+`quota_exempt`, and set `max_coverage_narrow` where a phone screen makes
+the permitted uses a bigger share.
+
+## Scopes
+
+Some colours and faces are right in one place and wrong everywhere else:
+the extra stops in a hero gradient, a sub-brand or product palette, a mono
+face for code. Give them `only_in` with the selectors of those places, so
+the check allows them there and flags them anywhere else. A flat palette
+can only say "in the kit" or "not in the kit"; scopes say where.
+
 ## Areas
 
 Work through each area. Skip one only when the brand genuinely has no rule
@@ -86,18 +99,30 @@ tilted word-mark behind one word in a headline.
 Why: yellow is the brand's light. As a fill it looks cheap and fights the blue.
 Tell: a yellow card, section background or text colour.
 Fence: none.
-Checked by: check_visual.py (max_coverage 0.06) + a person.
+Checked by: check_visual.py (max_coverage 0.06, `quota_exempt` the primary button and the word-mark) + a person.
 
 ### Pink is a light, not a paint  (proposed)
 Use `signal` for motion, live markers, chart series and gradient bridges.
 Never for fills, body text, word highlights or the mark.
 Tell: pink text or a pink block.
 
+### Product colours stay on their product  (ratified)
+Each product's two colours appear only on that product's plate, icon and
+markers. `only_in: ["[class*='fam']", "[data-product]"]`
+Why: the colours tell products apart; on general pages they'd read as a new brand colour.
+Tell: a product's teal on a section, button or chart on a general page.
+
 ### Display face for headings only  (ratified)
 Set every heading in the display face; never body copy, labels or buttons.
 Why: the face is heavy and characterful; in running text it shouts.
 Tell: display face below 20px, or on a button.
 Checked by: check_visual.py (fonts allowed per role) + a person.
+
+### Mono for code and commands only  (ratified)
+`only_in: ["code", "pre", "kbd", ".cmd"]`
+Tell: mono numbering, eyebrows or labels. (The first check of this kit
+caught mono step numbers on its own homepage, which the rule hadn't
+anticipated: the owner decides whether the rule or the page changes.)
 
 ### The mark appears once per screen  (ratified)
 The orb is the logo's full stop. Use it once per screen, in the lockup or as

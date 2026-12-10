@@ -167,6 +167,7 @@ This skill never builds, schedules or switches on an agent itself.
 | A new agent, skill or routine designed | `agent-design`, `skill-design`, `routine-design` |
 | A research wiki built from reading | an LLM-wiki skill, if one is installed |
 | One context file for one person | `product-marketing` |
+| Visual brand guidelines agents can build with (colours, type, logo, usage rules, checks) | `brand-kit` |
 
 Outputs from those skills come back into the store at `working`.
 
