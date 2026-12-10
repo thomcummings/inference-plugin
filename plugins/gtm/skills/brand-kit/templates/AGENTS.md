@@ -10,11 +10,14 @@ cards, decks, one-pagers, proposals, pages, product UI.
 
 1. `guidelines.md`: the usage rules. Each has a reason; use the reason to
    handle cases the rule doesn't name.
-2. `brand-kit.json`: the values and their limits. Use `tokens.css` or
-   `tokens.json` in code and design tools; never type a value by hand.
+2. `brand-kit.json`: the values and their limits. Use `tokens.css` (it also
+   loads the fonts) or `tokens.json` in code and design tools; never type a
+   value by hand. For pages, link `tokens.css` and then `components.css`, and
+   use its classes for buttons, links and highlights.
 3. `assets/`: logos and do/don't examples. Look at the examples for the kind
    of asset you're making.
-4. [Voice profile: path or link]: how the brand writes.
+4. [Voice profile: path or link]: how the brand writes. If you can't reach
+   it, follow the Copy section of `guidelines.md` and say so.
 
 ## Never
 

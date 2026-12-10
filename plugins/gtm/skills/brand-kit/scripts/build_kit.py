@@ -60,7 +60,46 @@ def validate(kit: dict) -> list[str]:
             problems.append(f"type.{name} has no role")
         if "only_in" in t and not (isinstance(t["only_in"], list) and all(isinstance(x, str) for x in t["only_in"])):
             problems.append(f"type.{name}.only_in must be a list of CSS selectors")
+        if "aliases" in t and not (isinstance(t["aliases"], list) and all(isinstance(x, str) for x in t["aliases"])):
+            problems.append(f"type.{name}.aliases must be a list of family names")
+        for f in t.get("files", []):
+            if not (isinstance(f, dict) and f.get("src")):
+                problems.append(f"type.{name}.files entries need a src (a path in the kit or a URL)")
     return problems
+
+
+def font_faces(kit: dict) -> list[str]:
+    """@font-face rules, so a page that uses tokens.css renders the real faces."""
+    out = []
+    for t in kit.get("type", {}).values():
+        for f in t.get("files", []):
+            fmt = {"woff2": "woff2", "woff": "woff", "otf": "opentype", "ttf": "truetype"}.get(f["src"].rsplit(".", 1)[-1].lower(), "woff2")
+            rule = f"@font-face {{ font-family: '{t['family']}'; src: url('{f['src']}') format('{fmt}');"
+            if f.get("weight"):
+                rule += f" font-weight: {f['weight']};"
+            if f.get("style"):
+                rule += f" font-style: {f['style']};"
+            out.append(rule + " font-display: swap; }")
+    return out
+
+
+def warnings(kit: dict, folder: Path) -> list[str]:
+    """Things that don't stop a build but mislead the agents reading the kit."""
+    out = []
+    version = kit["kit"]["version"]
+    for name in ("AGENTS.md", "guidelines.md"):
+        p = folder / name
+        if p.exists():
+            m = re.search(r"[Kk]it version (\d+\.\d+\.\d+)", p.read_text())
+            if m and m.group(1) != version:
+                out.append(f"{name} says kit version {m.group(1)}; brand-kit.json says {version}")
+    if not any(t.get("files") for t in kit.get("type", {}).values()):
+        out.append("no type has files: agents can name the faces but pages won't render them (add files, or say where the fonts load from)")
+    ex = folder / "assets" / "examples"
+    agents = (folder / "AGENTS.md").read_text() if (folder / "AGENTS.md").exists() else ""
+    if "example" in agents.lower() and ex.exists() and not any(p.is_file() for p in ex.rglob("*")):
+        out.append("AGENTS.md points to examples but assets/examples is empty")
+    return out
 
 
 def css(kit: dict) -> str:
@@ -68,8 +107,9 @@ def css(kit: dict) -> str:
     out = [
         f"/* {meta['brand']} brand kit {meta['version']}. Generated from brand-kit.json by build_kit.py.",
         "   Do not edit by hand: change brand-kit.json and rebuild. */",
-        ":root {",
     ]
+    out += font_faces(kit)
+    out.append(":root {")
     for name, c in kit.get("color", {}).items():
         out.append(f"  --color-{slug(name)}: {c['value']}; /* {c.get('role', '')}. Use: {c.get('use', '')} */")
     for name, t in kit.get("type", {}).items():
@@ -124,6 +164,8 @@ def main() -> int:
     (folder / "tokens.css").write_text(css(kit))
     (folder / "tokens.json").write_text(json.dumps(dtcg(kit), indent=2) + "\n")
 
+    for w in warnings(kit, folder):
+        print(f"warning: {w}")
     version = kit["kit"]["version"]
     hashes = file_hashes(folder)
     old_path = folder / "manifest.json"

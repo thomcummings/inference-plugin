@@ -74,7 +74,12 @@
       "use": "Every heading, 20px and up",
       "never": "Body, buttons, labels",
       "min_px": 20,
-      "status": "ratified"
+      "status": "ratified",
+      "files": [
+        {
+          "src": "assets/fonts/ExampleDisplay-Heavy.woff2"
+        }
+      ]
     },
     "body": {
       "family": "Example Sans",
@@ -82,7 +87,20 @@
       "role": "Body and interface",
       "use": "Paragraphs, buttons, labels, navigation",
       "min_px": 14,
-      "status": "ratified"
+      "status": "ratified",
+      "files": [
+        {
+          "src": "assets/fonts/ExampleSans-Regular.woff2",
+          "weight": "400"
+        },
+        {
+          "src": "assets/fonts/ExampleSans-Semibold.woff2",
+          "weight": "600"
+        }
+      ],
+      "aliases": [
+        "Example Sans Text"
+      ]
     },
     "mono": {
       "family": "Example Mono",

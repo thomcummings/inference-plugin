@@ -56,8 +56,9 @@ brand-kit/
 ├── brand-kit.json     # the one structured source: values, usage, check limits
 ├── tokens.css         # generated from brand-kit.json
 ├── tokens.json        # generated (design-tokens format, for design tools)
+├── components.css     # the signature components (buttons, links, highlights, fields), copied from the brand's own CSS
 ├── checks/            # check_copy.py, check_visual.py, copied in so the kit stands alone
-├── assets/            # logos, font notes, examples/do, examples/dont
+├── assets/            # logos (metadata stripped), fonts/, examples/do, examples/dont
 ├── manifest.json      # generated: every file, its hash, the kit version
 └── CHANGELOG.md       # what changed, why, who approved it
 ```
@@ -98,7 +99,11 @@ and the agents can't disagree.
    radius and spacing of the headline, body, buttons, cards and links), then
    the PDF. Name every colour by its job (`accent`, `ink`, `surface`,
    `highlight`), never by its hue. Where sources disagree, list both and ask
-   the owner.
+   the owner. Record where each face loads from (`files` on its type entry:
+   font files in `assets/fonts/` if the licence allows, or the URL the site
+   uses) and any other name it goes by in CSS (`aliases`). Without files,
+   agents name the face and every render falls back to a system font, so
+   neither people nor checks can judge the result.
 2. **Write the usage rules.** This is the work. Go through
    `references/rule-anatomy.md` area by area and write each pattern you find
    as a rule: the instruction, why it matters for this brand, the tell that
@@ -127,33 +132,50 @@ and the agents can't disagree.
 4. **Add the copy rules.** If the team has a voice profile, point to it
    rather than copying it. Put only the never list and the preferred terms
    into `brand-kit.json` under `copy`, so `check_copy.py` can scan for them.
-   Claims and numbers belong to proof-and-claims.
-5. **Show the owner, one area at a time.** Present the rules for colour,
+   Claims and numbers belong to proof-and-claims. Say in `AGENTS.md` what
+   an agent does when it can't reach the voice profile.
+5. **Copy the signature components, don't describe them.** The highlighted
+   word, the buttons, the link treatment, form fields: take their CSS from
+   the brand's own stylesheet into `components.css`, rewritten to use the
+   tokens, with one line of markup each. Agents given only a description
+   guess the angle, the padding and the radius, and the guesses drift. Use
+   the same class names the `quota_exempt` scopes name.
+6. **Write the formats the team makes.** For each asset type from the
+   intake (share card, ad, slide, event page), the size, the margins, the
+   type sizes that work at that size, and what the first screen holds. Web
+   tokens such as fluid heading sizes mean nothing on a fixed 1200×630 card.
+7. **Show the owner, one area at a time.** Present the rules for colour,
    then type, then the rest, in plain language. Where a rule is unclear,
    show two small variants and ask which is right; the reason they give is
    the rule. Mark each rule `ratified` or `proposed`. Agents treat proposed
    rules as defaults and say when they relied on one.
-6. **Assemble the kit.** Fill `templates/AGENTS.md`,
-   `templates/guidelines.md`, `templates/brand-kit.json` and
-   `templates/CHANGELOG.md`. Copy `scripts/check_copy.py` and
-   `scripts/check_visual.py` into `checks/`. Put logo files and do/don't
-   examples in `assets/`. Then run
+8. **Assemble the kit.** Fill `templates/AGENTS.md`,
+   `templates/guidelines.md`, `templates/brand-kit.json`,
+   `templates/components.css` and `templates/CHANGELOG.md`. Copy `scripts/check_copy.py` and
+   `scripts/check_visual.py` into `checks/`. Put logo files (with editor
+   metadata stripped) and do/don't examples in `assets/`: at least one real
+   example per asset type, such as a screenshot of the brand's best page.
+   An empty examples folder that `AGENTS.md` points to costs more trust than
+   no folder. Then run
    `python3 scripts/build_kit.py <kit-folder>` to validate the JSON and write
    `tokens.css`, `tokens.json` and `manifest.json`.
-7. **Run the checks on the brand's own best page first.** Every flag on a
+9. **Run the checks on the brand's own best page first.** Every flag on a
    page the owner already approves is either a rule the kit hasn't written
    down (a sanctioned colour, a component the quota should leave out) or a
    real inconsistency for the owner to settle. Fix the kit, or put the call
    to the owner as two or three options, and rerun until only real calls
    remain.
-8. **Trial it on real briefs.** Take three briefs from the intake's list
+10. **Trial it on real briefs.** Take three briefs from the intake's list
    (for example an ad, a one-pager and a social card). Make each twice: once
-   with only the brand name, once with the kit. Run both checks on all six,
-   then show the owner the pairs without saying which is which. The kit
+   with a short brand note (the way most people prompt), once with the kit,
+   and render both with the real fonts so the comparison is fair. Run both
+   checks on all six (`--size` for fixed-size assets), then show the owner
+   the pairs without saying which is which. Ask the kit makers what was
+   unclear, missing or in their way: that list is the next version. The kit
    passes when the owner picks the kit version every time and the checks
    flag nothing the owner would let ship. Every miss becomes a proposed rule
    or a tighter check limit.
-9. **Hand over.** Name the owner and the version in `AGENTS.md`. Add one line
+11. **Hand over.** Name the owner and the version in `AGENTS.md`. Add one line
    to every agent's standing instructions that points at the kit (see the
    template). Say how changes are made: through update mode, never by
    editing values in place.
@@ -168,7 +190,8 @@ and the agents can't disagree.
      `python3 checks/check_visual.py --kit brand-kit.json <file-or-url>`
      (needs Playwright for Python; checks colours in use and where, contrast,
      fonts and their roles, text size and quota coverage at desktop and
-     phone widths)
+     phone widths; add `--size 1200x630` for a fixed-size asset such as a
+     share card or ad)
    - Image (PNG, JPG, WebP):
      `python3 checks/check_visual.py --kit brand-kit.json <image>`
      (needs Pillow; checks palette and accent coverage only)
@@ -215,7 +238,8 @@ and the agents can't disagree.
   each, and how to write a usage rule, with worked examples. Read during
   build step 2 and when writing a new rule in update.
 - `templates/AGENTS.md`, `templates/guidelines.md`,
-  `templates/brand-kit.json`, `templates/CHANGELOG.md`: the kit's shapes.
+  `templates/brand-kit.json`, `templates/components.css`,
+  `templates/CHANGELOG.md`: the kit's shapes.
   Read during build step 6.
 - `scripts/build_kit.py`: validates `brand-kit.json`, writes the tokens and
   the manifest. Run in build and update.

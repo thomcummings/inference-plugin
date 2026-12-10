@@ -2,13 +2,14 @@
 """Check a rendered asset against a brand kit's visual limits.
 
 Usage:
-  check_visual.py --kit brand-kit.json TARGET [--out report.md] [--shots DIR]
+  check_visual.py --kit brand-kit.json TARGET [--out report.md] [--shots DIR] [--size 1200x630]
 
 TARGET is an HTML file, a URL, or an image (.png .jpg .jpeg .webp).
 
 HTML and URLs (needs Playwright for Python: pip install playwright, then
-playwright install chromium) are rendered at each width in checks.widths and
-checked for:
+playwright install chromium) are rendered at each width in checks.widths (or
+once at --size for fixed-size assets such as share cards and ads) and checked
+for:
   - colours in use that are not in the kit (text, backgrounds, borders)
   - scoped colours (only_in) used outside the places they're allowed
   - text contrast below checks.min_contrast (or min_contrast_large)
@@ -171,11 +172,14 @@ class Kit:
         self.color_exempt = {n: self._idx(c["quota_exempt"]) for n, c in colors.items() if c.get("quota_exempt")}
         self.faces = {}
         for name, t in data.get("type", {}).items():
-            self.faces[t["family"].lower()] = {
+            face = {
                 "role": name, "min_px": t.get("min_px"),
                 "only": self._idx(t["only_in"]) if t.get("only_in") else None,
                 "only_txt": ", ".join(t.get("only_in", [])),
             }
+            # aliases: other names the same face goes by in CSS (e.g. "PP Mori" for "PP Mori Book").
+            for fam in [t["family"], *t.get("aliases", [])]:
+                self.faces[fam.lower()] = face
 
     def _idx(self, sels) -> set:
         out = set()
@@ -270,7 +274,7 @@ def coverage(img, kit: Kit, rep: Report, label: str, narrow: bool = False, exemp
 
 # ---------- HTML / URL ----------
 
-def check_page(target: str, kit: Kit, rep: Report, shots: Path | None):
+def check_page(target: str, kit: Kit, rep: Report, shots: Path | None, size: tuple | None = None):
     try:
         from playwright.sync_api import sync_playwright
     except ImportError:
@@ -286,8 +290,8 @@ def check_page(target: str, kit: Kit, rep: Report, shots: Path | None):
     with sync_playwright() as p:
         exe = os.environ.get("CHROMIUM_PATH")
         browser = p.chromium.launch(executable_path=exe) if exe else p.chromium.launch()
-        for w in kit.widths:
-            vh = 900 if w > NARROW else 844
+        frames = [size] if size else [(w, 900 if w > NARROW else 844) for w in kit.widths]
+        for w, vh in frames:
             page = browser.new_page(viewport={"width": int(w), "height": vh})
             page.goto(url, wait_until="load")
             page.wait_for_timeout(800)
@@ -382,13 +386,15 @@ def main() -> int:
     ap.add_argument("target")
     ap.add_argument("--out", help="write the report to this file as well")
     ap.add_argument("--shots", help="save full-page screenshots here (HTML/URL only)")
+    ap.add_argument("--size", help="fixed-size asset (share card, ad, slide): render once at WIDTHxHEIGHT, e.g. 1200x630, instead of checks.widths")
     a = ap.parse_args()
     kit = Kit(json.loads(Path(a.kit).read_text()))
     rep = Report()
     if a.target.lower().endswith(IMAGE_EXT):
         check_image(a.target, kit, rep)
     else:
-        check_page(a.target, kit, rep, Path(a.shots) if a.shots else None)
+        size = tuple(int(n) for n in a.size.lower().split("x")) if a.size else None
+        check_page(a.target, kit, rep, Path(a.shots) if a.shots else None, size)
     text = rep.render(f"{a.target} (kit {kit.version})")
     print(text)
     if a.out:

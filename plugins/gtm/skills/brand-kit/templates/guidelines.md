@@ -39,11 +39,18 @@ Checked by: [check_visual.py (limit) / a person / both].
 
 ## Components
 
-[Buttons, links, cards, labels: rules.]
+[Buttons, links, cards, labels: rules. Point to the classes in
+`components.css`; don't describe what the CSS already holds.]
 
 ## Mark and logo
 
 [Lockups, clear space, minimum size, backgrounds: rules.]
+
+## Formats
+
+[One entry per asset type the team makes: size, margins, type sizes at that
+size, what the first screen holds, how to check it (e.g.
+`check_visual.py --size 1200x630`).]
 
 ## Imagery, data and motion
 
