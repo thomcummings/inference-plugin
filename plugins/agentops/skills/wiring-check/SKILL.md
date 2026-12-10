@@ -1,25 +1,18 @@
 ---
 name: wiring-check
 description: >-
-  Find what is missing from how a person or a team already works with AI:
-  the skill, rule, context note, routine, workflow or script that would stop
-  the same work being done by hand. Reads chat and session history, saved
-  prompts and the installed skill library (individual mode), or shared tools
-  such as Slack, Notion, Claude projects, drives and trackers (team mode),
-  infers repeated intent however it is worded, and spots repeated
-  procedures, corrections, re-explained context, broken rules, lost track
-  and library drift. Returns a ranked wiring report where every finding has
-  its evidence and one proposed home. Use whenever someone shares or points
-  to their chat history or a ChatGPT or claude.ai export (conversations.json)
-  and asks what the patterns are, and on "what should I turn into skills",
-  "what do I keep doing by hand", "look at my chats and tell me what to
-  automate", "which of my skills never get used", "what's missing from my
-  setup", "where is the team repeating itself", "audit how we use Claude",
-  even when the word skill is not used. Not for building what it finds
-  (skill-design, workflow-design, routine-design, agent-design), researching
-  a discipline (skill-research), mapping where AI could change a team's
-  marketing work (agentic-opportunity), auditing a team's shared knowledge
-  (context-layer), or reviewing one skill (skill-design review mode). Never
+  Find what is missing from how a person or a team already works with AI: the
+  skill, rule, context note, routine, workflow or script that would stop the same
+  work being done by hand. Reads chat history, saved prompts and installed skills
+  (individual mode), or shared tools such as Slack, Notion, drives and trackers
+  (team mode), and spots repeated procedures, corrections, re-explained context,
+  broken rules and library drift. Returns a ranked wiring report, each finding
+  with its evidence and one proposed home. Use when someone shares a chat export
+  (conversations.json) and asks what the patterns are, and on "what should I turn
+  into skills", "what do I keep doing by hand", "where is the team repeating
+  itself", even when the word skill is not used. Not for building what it finds
+  (skill-design, workflow-design, routine-design, agent-design), researching a
+  discipline (skill-research), or auditing shared knowledge (context-layer). Never
   for assessing individual people's performance.
 ---
 

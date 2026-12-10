@@ -37,8 +37,8 @@ already showed up, not buying new ones.
   14 and 30 retention for each. The action whose retention curves spread widest, and
   that at least ~30% of users reach, is your aha moment.
 - **Shorten time-to-value.** Median time from signup to aha is the most predictive
-  activation metric. Under ~10 minutes is great, under an hour is workable, over 24
-  hours and most users never return.
+  activation metric. Measure it per cohort and
+  push it down; the longer it runs, the fewer users come back.
 - **Triage onboarding friction.** Sort every step into essential (needed for the
   product to work), deferrable (real but can wait until after value, e.g. billing,
   profile, team setup), and removable. Move deferrable steps after the aha moment,

@@ -1,21 +1,18 @@
 ---
 name: org-design
 description: >-
-  Decide what marketing capability a company actually needs next — a person, an agent, a
-  workflow, a specialist, a tool, codified context, an operating cadence, or something to
-  stop doing. Use when the user asks "should we hire a [Head of Marketing / demand gen /
-  content lead / paid specialist]?", "this work keeps falling between people — what should
-  own it?", "review this job description", "how should we structure marketing for the next
-  stage?", or "should this be a hire, an agency, a freelancer, a workflow, a tool, or an
-  agent?". Treats a hiring question as a symptom of a capability gap. Produces a
-  capability decision memo, role scorecard, JD review, human-agent operating model,
-  team design map, or, once a hire is agreed, a hiring plan (structured interview loop,
-  work-sample task, debrief rubric, 30/60/90 onboarding with the human-agent split).
-  Also use on "we're hiring a [role], plan the process", "what should the take-home
-  be", "write the interview questions for this role", "plan their first 90 days".
-  Founder-led to teams of ~5-10, plus fractional. NOT for named
-  candidates, compensation, employment law, redundancy, performance or HR disputes — those
-  go to a human. Hand growth-motion questions to growth-model, agent economics to
+  Decide what marketing capability a company actually needs next: a person, an
+  agent, a workflow, a specialist, a tool, codified context, an operating cadence,
+  or something to stop doing. Use on "should we hire a [Head of Marketing / demand
+  gen / content lead]?", "this work keeps falling between people, what should own
+  it?", "review this job description", "how should we structure marketing for the
+  next stage?", or "hire, agency, freelancer, workflow, tool or agent?". Treats a
+  hiring question as a symptom of a capability gap. Produces a capability memo,
+  role scorecard, JD review, human-agent operating model or team map, or, once a
+  hire is agreed, a hiring plan (interview loop, work-sample task, debrief rubric,
+  30/60/90 onboarding). Founder-led to teams of about 5-10, plus fractional. NOT
+  for named candidates, compensation, employment law, redundancy, performance or
+  HR disputes. Hand growth-motion questions to growth-model, agent economics to
   agentic-opportunity, buyer clarity to icp/positioning.
 ---
 

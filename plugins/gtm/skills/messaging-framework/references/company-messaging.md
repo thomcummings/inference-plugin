@@ -259,7 +259,7 @@ The messaging house needs a named owner (typically the Head of Marketing, Head o
 
 **Descriptions that sound like value propositions (and vice versa):** Keep these separate. "We build X" is a description. "You get Y" is a value proposition. Teams that confuse them end up with messaging that's neither clear about what the company does nor compelling about why it matters.
 
-**Metrics without context:** "200k participants" means nothing to someone outside your industry. Add context: "200k+ active, verified participants" or frame relative to competitors.
+**Metrics without context:** A bare count ("10,000 users") means little to someone outside your industry. Add context (who they are, how active, compared with what) or frame it relative to the alternatives.
 
 **Brand copy used as sales messaging:** Purpose and vision statements are inspiring but not persuasive in a sales context. They're too abstract to drive action. Sales needs functional messaging backed by proof.
 

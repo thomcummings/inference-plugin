@@ -19,11 +19,11 @@ How to adapt core messaging for different buyer personas and build competitive d
 Company messaging and product messaging speak to "the customer" as a monolith. In reality, B2B buying involves multiple stakeholders with different concerns:
 
 - The **economic buyer** (VP/C-level) cares about business outcomes, ROI, risk
-- The **technical evaluator** (engineer, researcher) cares about capabilities, integration, reliability
+- The **technical evaluator** (engineer, analyst) cares about capabilities, integration, reliability
 - The **end user** cares about ease of use, daily workflow impact, learning curve
 - The **champion** (internal advocate) needs ammunition to sell internally
 
-The same product, described with the same value proposition, needs different emphasis, language, and proof for each persona. A data quality message lands differently with a VP of Engineering ("reduce costly model retraining cycles") than with a researcher ("ensure your results are reproducible").
+The same product, described with the same value proposition, needs different emphasis, language, and proof for each persona. A reliability message lands differently with a VP of Engineering ("fewer incidents and less time spent firefighting") than with an end user ("the report is ready when you open it").
 
 ### When Persona Messaging Is Worth the Investment
 
@@ -31,7 +31,7 @@ The same product, described with the same value proposition, needs different emp
 - Different personas evaluate different criteria
 - Sales teams report needing "different versions" of the pitch
 - Website conversion varies dramatically by role
-- The company sells to multiple distinct segments (e.g., researchers AND AI developers)
+- The company sells to multiple distinct segments (e.g., finance teams AND engineering teams)
 
 ---
 
@@ -185,7 +185,7 @@ Include:
 - Adjacent competitors (different category, overlapping function)
 - The status quo (spreadsheets, manual processes, in-house tools, doing nothing)
 
-Remember: 40% of B2B deals are lost to "no decision." The status quo is almost always the most dangerous competitor.
+Remember: many B2B deals are lost to "no decision", not to a rival. The status quo is often the most dangerous competitor, so check your own lost-deal reasons before assuming otherwise.
 
 **Step 2: Map your differentiation.**
 
@@ -228,7 +228,7 @@ Key proof point:
 
 **Acknowledge trade-offs.** Saying "they're great for X, but we're built for Y" is more credible than claiming superiority across the board. Positioning is about owning a specific place, not claiming every place.
 
-**Lead with differentiated value, not feature checklists.** Feature comparison tables are a race to the bottom. Value differentiation is defensible. "We're the only platform that verifies every single participant" is stronger than "we have 40+ quality checks."
+**Lead with differentiated value, not feature checklists.** Feature comparison tables are a race to the bottom. Value differentiation is defensible. "We're the only platform that checks every record before it reaches your warehouse" is stronger than "we have dozens of quality checks."
 
 **Use the competitive alternative framing from positioning.** If positioning work identified that the real competitive alternative is "hire an intern and use a spreadsheet," the competitive messaging should address that — not just the named competitors.
 
@@ -320,7 +320,7 @@ Every cell should pass the four-point validation (clarity, relevance, value, dif
 
 ## 7. Common Pitfalls
 
-**Personas that are demographics, not psychographics.** "Marketing Manager, 28-35, urban" is a demographic profile. "Marketing Manager frustrated by data quality who's been burned by bad vendors and evaluates carefully" is a messaging-relevant persona. The messaging-relevant details are the concerns, fears, and evaluation criteria — not age and location.
+**Personas that are demographics, not psychographics.** "Marketing Manager, 28-35, urban" is a demographic profile. "Marketing Manager frustrated by unreliable reporting who's been burned by bad vendors and evaluates carefully" is a messaging-relevant persona. The messaging-relevant details are the concerns, fears, and evaluation criteria — not age and location.
 
 **Too many personas.** If you have 8 personas, you have zero actionable personas. Start with the 2-3 roles most involved in the buying decision. Expand only when there's clear evidence that additional personas need distinct messaging.
 

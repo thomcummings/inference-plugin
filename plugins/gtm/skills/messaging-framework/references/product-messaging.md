@@ -347,7 +347,7 @@ Related Assets
 
 **Writing product messaging in isolation from company messaging:** Product messaging should reinforce and extend company-level claims. If the company value prop is about speed and quality, every product messaging house should connect back to those themes.
 
-**One-size-fits-all benefit messages:** "Better data quality" means different things to a researcher and an AI engineer. If the product serves multiple personas, the benefits may need persona-specific variants (see Mode 3: Persona & Competitive Messaging).
+**One-size-fits-all benefit messages:** "Better reporting" means different things to a finance lead and an engineer. If the product serves multiple personas, the benefits may need persona-specific variants (see Mode 3: Persona & Competitive Messaging).
 
 **Feature dump without hierarchy:** Listing 20 features in no particular order overwhelms the reader. Group into pillars, prioritise by P0-P4, and lead with the most impactful.
 

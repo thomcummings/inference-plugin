@@ -102,7 +102,7 @@ This is not optional. Without length variants, teams will ad-lib their own short
 ### Proof Points Are Non-Negotiable
 
 Every claim in the messaging framework must be supported by evidence. Types of proof:
-- **Metrics:** Numbers that demonstrate value (200k+ participants, 50%+ response rates, <2 hours to dataset)
+- **Metrics:** Numbers that demonstrate value (active customers, time saved per task, uptime, each with its source and date)
 - **Customer evidence:** Testimonials, case studies, logos
 - **Third-party validation:** Awards, analyst recognition, media coverage, academic citations
 - **Product evidence:** Features, certifications, compliance standards

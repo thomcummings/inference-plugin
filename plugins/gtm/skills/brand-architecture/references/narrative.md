@@ -227,7 +227,7 @@ Adapted from Woden's messaging hierarchy framework. Verbal identity defines the 
 
 ### Why It Matters
 
-Research shows consumers instinctively associate specific terms with particular brands, and the connection is singular — any given term has only one brand association for a buyer. Owning terms is critical at the top of the funnel: buyers are more likely to remember these terms than the brand name itself.
+Buyers tend to associate a specific term with one brand in a category, and rarely with two. Owning terms is critical at the top of the funnel: buyers are more likely to remember these terms than the brand name itself.
 
 ### Developing Verbal Identity
 

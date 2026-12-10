@@ -287,8 +287,10 @@ vs. satisficing, and the hidden costs of too many options.
 #### 4.1 Choice Overload
 **Concept**: Beyond a certain threshold, more options lead to worse outcomes: decision paralysis,
 reduced satisfaction with the eventual choice, and increased likelihood of choosing nothing at all.
-The famous "jam study" showed that while more options attracted more browsers, fewer options
-led to 10x more actual purchases.
+The well-known "jam study" (Iyengar and Lepper, 2000) found that a display of 24 jams drew more
+browsers but a display of 6 led to far more purchases. Later meta-analysis (Scheibehenne, Greifeneder
+and Todd, 2010) found the effect is real in some conditions and absent in others, so treat it as a
+hypothesis to test, not a law.
 
 **Marketing applications**:
 - Limit pricing tiers to 3 (max 4). "Good / Better / Best" is optimal.
