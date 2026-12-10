@@ -18,7 +18,7 @@ working document.
 |---|---|
 | Getting started | `route` |
 | Foundations | `positioning`, `point-of-view`, `content-model`, `messaging-framework`, `language-market-fit`, `icp`, `customer-panel`, `competitive-scan`, `context-layer`, `learning-loop` |
-| Brand and voice | `brand-architecture`, `brand-archetype`, `essence-craft`, `naming`, `marketing-psychologist`, `voice` |
+| Brand and voice | `brand-architecture`, `brand-archetype`, `essence-craft`, `naming`, `marketing-psychologist`, `voice`, `brand-kit` |
 | Growth | `growth-model`, `growth-bets`, `channel-map`, `campaign-brief`, `release-gtm`, `dev-mktg`, `pricing-packaging`, `hypothesis-test`, `angles-test` |
 | Plans and decisions | `marketing-plan`, `marketing-board-update`, `analyst`, `org-design`, `agentic-opportunity` |
 | Sales and ABM | `selling-system`, `abm-strategy`, `abm-setup`, `abm-ops` |

@@ -1,0 +1,9 @@
+/* [Brand] signature components. Copied from the brand's own stylesheet and
+   rewritten to use tokens.css. One line of markup above each. Keep the class
+   names the quota_exempt scopes in brand-kit.json use. */
+
+/* Highlighted word: <span class="[highlight-class]">word</span> */
+/* Primary button: <a class="btn btn-primary">Label</a> */
+/* Secondary button: <a class="btn btn-secondary">Label</a> */
+/* Text link: <a class="[link-class]">Label</a> */
+/* Form field: <label class="fld">Label<input></label> */

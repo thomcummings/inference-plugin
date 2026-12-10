@@ -29,6 +29,8 @@ writing, and follow its rules when writing back.
    (`infra/agent-guidelines`) and Conventions (`infra/conventions`) and follow
    them.
 4. Cite every store source as slug, status and last reviewed.
+5. Before making anything visual, read the brand kit's AGENTS.md
+   (`core/foundations/brand-kit` points to it), if the store has one.
 
 ## Self-check
 - Start here was read in this run, or its absence was stated.

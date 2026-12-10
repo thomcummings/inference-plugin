@@ -1,0 +1,180 @@
+{
+  "kit": {
+    "brand": "Example Co",
+    "version": "0.1.0",
+    "owner": "Name, role",
+    "updated": "2026-01-01"
+  },
+  "color": {
+    "ink": {
+      "value": "#0D0D0D",
+      "role": "Headings and primary text",
+      "use": "All headings; body text on light surfaces",
+      "never": "Large filled blocks",
+      "neutral": true,
+      "status": "ratified"
+    },
+    "body": {
+      "value": "#363B47",
+      "role": "Running text",
+      "use": "Paragraphs and ledes",
+      "neutral": true,
+      "status": "ratified"
+    },
+    "surface": {
+      "value": "#FFFFFF",
+      "role": "Cards and page surface",
+      "use": "Backgrounds",
+      "neutral": true,
+      "status": "ratified"
+    },
+    "background": {
+      "value": "#FAFAFA",
+      "role": "Page background",
+      "use": "Behind surfaces",
+      "neutral": true,
+      "status": "ratified"
+    },
+    "accent": {
+      "value": "#1D4ED8",
+      "role": "The one saturated moment",
+      "use": "One hero field, key chart series or callout per screen; links and focus rings at small size",
+      "never": "Two blocks on one screen; body text on dark",
+      "max_coverage": 0.15,
+      "status": "ratified"
+    },
+    "highlight": {
+      "value": "#FACC15",
+      "role": "Highlighter",
+      "use": "Primary buttons, link hover sweep, one word-mark per headline",
+      "never": "Fills, section backgrounds, text colour",
+      "max_coverage": 0.06,
+      "status": "ratified",
+      "quota_exempt": [
+        ".btn-primary",
+        ".word-mark"
+      ],
+      "max_coverage_narrow": 0.1
+    },
+    "hero-warm": {
+      "value": "#FDA34D",
+      "role": "Hero gradient stop",
+      "use": "Inside the hero field only",
+      "only_in": [
+        ".hero"
+      ],
+      "status": "proposed"
+    }
+  },
+  "type": {
+    "display": {
+      "family": "Example Display",
+      "fallback": "Georgia, serif",
+      "role": "Headings",
+      "use": "Every heading, 20px and up",
+      "never": "Body, buttons, labels",
+      "min_px": 20,
+      "status": "ratified",
+      "files": [
+        {
+          "src": "assets/fonts/ExampleDisplay-Heavy.woff2"
+        }
+      ]
+    },
+    "body": {
+      "family": "Example Sans",
+      "fallback": "system-ui, sans-serif",
+      "role": "Body and interface",
+      "use": "Paragraphs, buttons, labels, navigation",
+      "min_px": 14,
+      "status": "ratified",
+      "files": [
+        {
+          "src": "assets/fonts/ExampleSans-Regular.woff2",
+          "weight": "400"
+        },
+        {
+          "src": "assets/fonts/ExampleSans-Semibold.woff2",
+          "weight": "600"
+        }
+      ],
+      "aliases": [
+        "Example Sans Text"
+      ]
+    },
+    "mono": {
+      "family": "Example Mono",
+      "fallback": "ui-monospace, monospace",
+      "role": "Code and commands only",
+      "never": "Labels, buttons, headings",
+      "status": "ratified",
+      "only_in": [
+        "code",
+        "pre",
+        "kbd"
+      ]
+    }
+  },
+  "size": {
+    "h1": "clamp(40px, 5vw, 68px)",
+    "h2": "30px",
+    "h3": "20px",
+    "body": "17px",
+    "small": "14px"
+  },
+  "space": {
+    "1": "4px",
+    "2": "8px",
+    "3": "16px",
+    "4": "24px",
+    "5": "48px",
+    "6": "96px"
+  },
+  "radius": {
+    "card": "8px",
+    "button": "10px",
+    "grid": "0px"
+  },
+  "layout": {
+    "max_width": "1376px",
+    "gutter": "48px",
+    "line_length": "65ch"
+  },
+  "copy": {
+    "voice_profile": "path/to/voice-profile.md",
+    "never": [
+      "unlock",
+      "supercharge",
+      "game-changer",
+      "in today's fast-paced world",
+      "seamless"
+    ],
+    "prefer": {
+      "AI-powered": "say what it does",
+      "solution": "name the product or the outcome"
+    }
+  },
+  "checks": {
+    "min_contrast": 4.5,
+    "min_contrast_large": 3.0,
+    "min_text_px": 14,
+    "palette_tolerance": 18,
+    "ignore_fonts": [
+      "system-ui",
+      "-apple-system",
+      "sans-serif",
+      "serif",
+      "monospace",
+      "ui-monospace",
+      "Georgia",
+      "Segoe UI",
+      "Menlo",
+      "SFMono-Regular",
+      "Apple Color Emoji"
+    ],
+    "widths": [
+      1440,
+      390
+    ]
+  }
+}
