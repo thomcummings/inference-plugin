@@ -34,7 +34,7 @@ Two things worth knowing before writing queries:
 
 Aim for 20: 8–10 that should trigger, 8–10 that should not.
 
-**Realistic, not abstract.** Write what the principal would actually type —
+**Realistic, not abstract.** Write what the owner would actually type —
 file paths, client names, a bit of backstory, lowercase, abbreviations, the
 occasional typo. Vary the length.
 
@@ -45,7 +45,7 @@ occasional typo. Vary the length.
 
 **Positives: cover the phrasings, not the vocabulary.** Include formal and
 casual versions of the same intent; cases where the skill is named and cases
-where it is described; at least two where the principal does not use the
+where it is described; at least two where the owner does not use the
 skill's own words at all; and one uncommon-but-legitimate use.
 
 **Negatives: near misses only.** This is where the value is. A good negative
@@ -75,7 +75,7 @@ python3 scripts/trigger_eval.py \
   --skill ops:skill-design \
   --eval-set path/to/queries.json \
   --runs 3 \
-  --model <the model the principal actually runs> \
+  --model <the model the owner actually runs> \
   --out results.json
 ```
 

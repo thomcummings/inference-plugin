@@ -1,7 +1,7 @@
 # Agent Card template
 
 Canonical artifact for a persistent agent. Copy the block, fill it, and keep it
-in the roster path resolved by the skill (default `system/agents/`). Everything
+in the roster path resolved by the skill (default `agents/`). Everything
 else (instructions, platform profile, prompt) derives from this card.
 
 Keep each box to roughly five lines. If a box needs more, the scope is wrong.

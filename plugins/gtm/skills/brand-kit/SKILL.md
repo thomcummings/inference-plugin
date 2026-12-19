@@ -259,7 +259,8 @@ and the agents can't disagree.
 
 ## Method lineage
 
-Prompted by a public post by Orçun Seviğ (December 2026) describing a design
+Prompted by a public LinkedIn post by Orçun Seviğ, "From PDFs to AGENTS.md"
+(December 2026), describing a design
 studio's handover with AGENTS.md, guidelines, tokens, a manifest and a copy
 check, and by the replies pointing out that tokens carry values without
 usage rules and that nothing checked the visual side. The usage-rule

@@ -387,7 +387,7 @@ Cialdini (reciprocity through free value) → Carnegie (genuine interest in thei
 
 ## Quick-Reference: Cognitive Biases Cheat Sheet
 
-These biases appear across multiple frameworks and are particularly useful in day-to-day marketing work:
+These biases are general behavioural-science background, not drawn from the four books above. Main sources: Daniel Kahneman and Amos Tversky (anchoring, loss aversion, framing, availability; see Kahneman, *Thinking, Fast and Slow*, 2011), Richard Thaler (endowment effect, sunk cost; *Misbehaving*, 2015), William Samuelson and Richard Zeckhauser (status quo bias, 1988), Edward Thorndike (halo effect, 1920), Joel Huber, John Payne and Christopher Puto (decoy effect, 1982), Michael Norton, Daniel Mochon and Dan Ariely (IKEA effect, 2012), Kahneman and colleagues (peak-end rule, 1993), and George Ainslie and David Laibson (hyperbolic discounting). The bandwagon effect sits close to Cialdini's social proof above. They are particularly useful in day-to-day marketing work:
 
 | Bias | Description | Marketing Application |
 |------|-------------|----------------------|

@@ -204,7 +204,7 @@ def main() -> int:
                         help="Runs per query; triggering is stochastic (default 3)")
     parser.add_argument("--workers", type=int, default=4)
     parser.add_argument("--model", default=None,
-                        help="Model ID; use the one the principal actually runs")
+                        help="Model ID; use the one the owner actually runs")
     parser.add_argument("--timeout", type=int, default=120)
     parser.add_argument("--patience", type=int, default=3,
                         help="Assistant turns to wait before calling it a no-trigger")

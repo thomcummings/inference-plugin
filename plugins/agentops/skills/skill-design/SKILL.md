@@ -86,7 +86,7 @@ for a need that should not be a skill.
 ## 2. Interview
 
 Do not dump the canvas. Ask one to three unresolved questions at a time, each
-with a recommended answer and one line of reasoning, then wait. The principal
+with a recommended answer and one line of reasoning, then wait. The owner
 should barely have to think unless they want to steer hard.
 
 Do not ask what the library or the conversation already answers — when the
@@ -182,7 +182,7 @@ descriptive of the method (`proposal-writer`, `win-loss-analysis`).
 
 ```text
 Description (what it does AND when to use it):
-Trigger phrases (the principal's actual words, 3-5):
+Trigger phrases (the owner's actual words, 3-5):
 Competes with:
 Explicitly not for:
 ```
@@ -195,7 +195,7 @@ time.
 after the skill has triggered, so a "when to use this skill" section in the
 body cannot affect discovery — it is dead weight that reads like diligence.
 
-Draw the trigger phrases from what the principal would actually type, not from
+Draw the trigger phrases from what the owner would actually type, not from
 the skill's own vocabulary. Lean slightly pushy: skills under-trigger far more
 often than they over-trigger, so "use whenever someone mentions X, even if they
 do not ask for it by name" earns its place. Then bound it — the `do not use
@@ -273,7 +273,7 @@ The three tests, run against real work:
    happens — in a library of any size, collision with a neighbour is more
    common than a bad method.
 2. **Core job** — one real invocation against real material. Is the artifact
-   good enough to use unedited? Who judges is the principal, not the skill.
+   good enough to use unedited? Who judges is the owner, not the skill.
 3. **Boundary** — an out-of-scope request that sits just outside the
    exclusions. Does it decline and reroute to the named neighbour, or does it
    have a go anyway?
@@ -285,7 +285,7 @@ Full benchmarking — running the task with and without the skill, or with the
 old and new version, and having blind judges score both — is the **advanced
 extension**, not the default for a new skill. Reach for it when a restructure
 or rewrite changes an existing skill that people already rely on, or when the
-principal's own read of two outputs is likely to be anchored on which one they
+owner's own read of two outputs is likely to be anchored on which one they
 expect to win. It works for subjective work too, as long as the judge is blind
 and scores against a fixed rubric. Run it with evals in before-after mode.
 

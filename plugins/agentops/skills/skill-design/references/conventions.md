@@ -63,7 +63,7 @@ phases. Each numbered item names the step and points at its file. Step files
 are therefore:
 
 - **Unnumbered filenames** — `interview.md`, not `02-interview.md`.
-- **Topic-only headings** — `# Interview the principal`, not `# Step 2 —
+- **Topic-only headings** — `# Interview the owner`, not `# Step 2 —
   Interview`.
 - **Position-agnostic content** — no "in the previous step", no "before moving
   to step 4", no "you should already have". Cross-reference another step by

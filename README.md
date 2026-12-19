@@ -48,7 +48,8 @@ Five house rules run through every skill.
 4. **Working documents, not chat.** The output is something you can share, edit and come
    back to: a canvas, a plan, a decision log, a spec.
 5. **Credit where it's due.** Where a skill builds on someone else's published method, it
-   names the source in a method lineage section.
+   names the source, usually in a method lineage section. Skills that borrow nothing have
+   no such section.
 
 Opinionated by design. Each skill makes a recommendation, informs you about the
 tradeoffs, and leaves the strategic judgement to you.
@@ -157,7 +158,7 @@ kind.
 ## Licence
 
 MIT. See [LICENSE](./LICENSE). Where a skill builds on someone else's published method,
-it credits them in its method lineage section.
+it credits them, usually in its method lineage section.
 
 ## About Inference
 

@@ -17,10 +17,9 @@ pricing bit. Can we make this a thing I can just run?"
 
 ### 0. Substrate
 
-Installed library read: 40-odd skills across four plugins. Plugin source repo
-located. Nearest neighbours by description: `gtm:competitive-scan` (landscape
-across a market), `gtm:positioning` (a client's own position),
-`marketing-skills:competitor-profiling` (firmographic profile of one company).
+Installed library read. Plugin source repo located. Nearest neighbours by
+description: `gtm:competitive-scan` (landscape across a market) and
+`gtm:positioning` (a client's own position).
 
 ### 3. Gate
 
@@ -72,7 +71,7 @@ Description: Tear down one named competitor for a client — positioning,
 Trigger phrases: "teardown of <company>", "how do we beat <company>",
   "what's <company>'s pitch", "build me a battlecard for <company>",
   "client keeps losing to <company>"
-Competes with: gtm:competitive-scan, marketing-skills:competitor-profiling
+Competes with: gtm:competitive-scan
 Explicitly not for: markets, own positioning, deal post-mortems
 ```
 
