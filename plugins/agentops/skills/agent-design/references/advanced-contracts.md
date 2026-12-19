@@ -22,7 +22,7 @@ tests is sufficient. Say so explicitly rather than quietly adding ceremony.
 ## How to escalate — expand the boxes, don't start a parallel ontology
 
 Keep the same Agent Card. Add fields; do not write six unrelated documents
-unless the principal asks for them. Mapping:
+unless the owner asks for them. Mapping:
 
 | Canvas box | Add |
 | :--------- | :-- |

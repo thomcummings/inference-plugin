@@ -43,10 +43,10 @@ chain inside a single task, or any bounded deliverable with no standing worker.
 
 Resolve where the canon lives before doing anything else.
 
-1. A path the principal just named.
-2. `system/agents/` at the vault or workspace root (the default).
+1. A path the owner just named.
+2. `agents/` at the workspace root (the default).
 3. Otherwise ask: "Where should the agent roster live?" Offer to create
-   `system/agents/` if they want the default.
+   `agents/` if they want the default.
 
 If that folder is missing, ask — do not create it unprompted, and do not invent
 a roster. If it exists, read it. That is the overlap audit.
@@ -356,7 +356,7 @@ deployment disabled, apparent authority gone.
 9. **Building the org chart.** Reach for a human, skill, routine, or mode
    before a new persistent agent — every agent adds context, cost, and drift
    surface.
-10. **Inventing the roster.** If `system/agents/` is missing, ask. A hallucinated
+10. **Inventing the roster.** If `agents/` is missing, ask. A hallucinated
     overlap audit is worse than none.
 11. **Treating a human job as an agent.** Accountability and relationships are
     not a canvas you fill in to make the asker happy.
@@ -376,7 +376,7 @@ rejects a digest, and a gate that rejects a human job — is in
 ## Verification checklist
 
 - [ ] Substrate was resolved (roster path, registry or its absence) and the
-      principal was asked if it was missing
+      owner was asked if it was missing
 - [ ] Mode was named (design / reject / port / review / retire)
 - [ ] The gate was applied, including the human outcome
 - [ ] A lighter primitive was recommended wherever the need failed the gate

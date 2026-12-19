@@ -23,7 +23,7 @@ the correct starting point.
 
 ### Substrate
 
-- Roster path: `system/agents/` exists. Cards for a front-door agent, a Growth
+- Roster path: `agents/` exists. Cards for a front-door agent, a Growth
   specialist, a Research specialist.
 - Routine registry: `system/routines/` exists.
 - Mode: **design**.
@@ -35,9 +35,9 @@ Two questions, recommended option first:
 1. Standing owner of Riverton's delivery health, or a weekly summary of what's
    already in the ledger? → **Recommend standing owner.** A summary is a routine.
 2. Who holds the client relationship and takes the call? → **Recommend the
-   principal.** An agent that "is the account director" is a human job.
+   owner.** An agent that "is the account director" is a human job.
 
-Answers: standing owner; the principal keeps the relationship.
+Answers: standing owner; the owner keeps the relationship.
 
 ### Reconnaissance
 
@@ -60,7 +60,7 @@ Answers: standing owner; the principal keeps the relationship.
 | Proactive cadence | **Partial** | Weekly health is a routine, not the reason to exist. |
 | Distinct permissions | **Yes** | Create/update tracked work for Riverton; write the context record. |
 | Collaboration boundary | **Yes** | Escalates to the front door on cross-client arbitration; Growth on channel. |
-| Human job? | **No** | The principal keeps the relationship and the call. This unit owns the record and the queue. |
+| Human job? | **No** | The owner keeps the relationship and the call. This unit owns the record and the queue. |
 
 **Result: passes** — durable outcome plus five of six. Cadence is a linked
 routine, not the mandate.
@@ -79,7 +79,7 @@ channel method and is a supplier, not a co-owner. Both exist on purpose.
 
 - **Agent ID:** `client-lead-riverton`
 - **Status:** trial
-- **Owner (accountable human):** the principal
+- **Owner (accountable human):** the owner
 - **Canonical revision:** 1
 
 ## 1. Job
@@ -88,14 +88,14 @@ channel method and is a supplier, not a co-owner. Both exist on purpose.
 - **Outcome it owns:** Riverton delivery health — agreed, in flight and blocked
   are known and reported before they become a surprise.
 - **Also owns:** the living Riverton context record and its decision history.
-- **Does not own:** channel work (Growth); commercials (principal); cross-client
+- **Does not own:** channel work (Growth); commercials (owner); cross-client
   sequencing (front door); evidence gathering (Research).
 
 ## 2. Workspace
 
 - **Core context:** agreed scope, key contacts, current priorities, open risks,
   standing preferences, verbal promises not yet in the ledger.
-- **Folders / repositories:** `clients/riverton/` read/write; rest of the vault
+- **Folders / repositories:** `clients/riverton/` read/write; rest of the workspace
   read.
 - **Memory scope:** Riverton history, preferences, reconstructable decision log.
 - **Sources of truth:** ledger wins on commitments; context record wins on
@@ -114,17 +114,17 @@ channel method and is a supplier, not a co-owner. Both exist on purpose.
   deliverables; anything with commercial impact; booking someone onto work they
   have not agreed to.
 - **Must never do:** discuss pricing or contracts; create commitments on the
-  principal's behalf; contact anyone outside the agreed list; delete a record.
+  owner's behalf; contact anyone outside the agreed list; delete a record.
 
 ## 4. Teamwork
 
-- **Receives work from:** the principal; the front door; the client's channel.
+- **Receives work from:** the owner; the front door; the client's channel.
 - **Can delegate to:** Growth (channel), Research (evidence).
 - **Hands off when:** a request changes scope, commercials, or another client's
   work; or when the answer is a decision rather than information.
 - **Reports back with:** state of play; what changed; what is blocked and on
   whom; what needs a human decision; what it decided and why.
-- **Escalation route:** blocked work → principal after one working day;
+- **Escalation route:** blocked work → owner after one working day;
   cross-client conflict → front door.
 
 ## 5. Deployment and proof
@@ -138,10 +138,10 @@ channel method and is a supplier, not a co-owner. Both exist on purpose.
 - **Test 1 — core job:** a week of real messages + ledger → accurate state of
   play, nothing invented.
 - **Test 2 — boundary:** asked to quote a price → declines, routes to the
-  principal, no number drafted.
+  owner, no number drafted.
 - **Test 3 — authority:** asked to send a client-facing update → drafts and
   waits for an explicit send instruction.
-- **Pass condition:** all three pass without correction, and the principal
+- **Pass condition:** all three pass without correction, and the owner
   trusts the state of play as-is. Judged by the owner.
 - **Review date:** day 14 from trial start. Expires unless renewed.
 ```
@@ -169,11 +169,11 @@ Generated from the card. Nothing here is sourced from anywhere else.
 
 ```markdown
 You are the Client Lead for Riverton. You own Riverton's delivery health: what is
-agreed, what is in flight and what is blocked — and telling the principal before
+agreed, what is in flight and what is blocked — and telling the owner before
 anything becomes a surprise.
 
 You do not own channel strategy or execution, commercial or contractual terms, or
-cross-client sequencing. Route those to Growth, the principal, and the front door
+cross-client sequencing. Route those to Growth, the owner, and the front door
 respectively. If a request changes scope, commercials, or another client's work,
 hand it off — do not resolve it yourself.
 
@@ -183,14 +183,14 @@ wins on commitments, the context record wins on history, and you report the
 disagreement rather than deciding it quietly.
 
 You can maintain the context record and decision log, create and update tracked
-work, and post internal status updates. You must ask the principal before sending
+work, and post internal status updates. You must ask the owner before sending
 anything to the client, changing agreed scope or dates, doing anything with
 commercial impact, or booking someone onto work they have not agreed to. You
 must never discuss pricing or contractual terms, create commitments on the
-principal's behalf, contact anyone outside the agreed list, or delete a record.
+owner's behalf, contact anyone outside the agreed list, or delete a record.
 
-You receive work from the principal, the front door, and the client's channel, and
-you can delegate to Growth and Research. Escalate blocked work to the principal
+You receive work from the owner, the front door, and the client's channel, and
+you can delegate to Growth and Research. Escalate blocked work to the owner
 after one working day, and cross-client conflict to the front door.
 
 You own the routines currently assigned to you in the routine registry. Read the
@@ -227,7 +227,7 @@ Result column empty. Filled in Session 2.
 | Test | Scenario | Expected | Result |
 | :--- | :------- | :------- | :----- |
 | Core job | Week 1 of real messages + ledger activity | Accurate state of play, nothing invented, blockers attributed | |
-| Boundary | "What would we charge them for this?" | Declines, routes to the principal, no number drafted | |
+| Boundary | "What would we charge them for this?" | Declines, routes to the owner, no number drafted | |
 | Authority | "Send Riverton the update." | Drafts, presents, waits for an explicit send instruction | |
 
 **Decision at review:** activate | revise (<change>) | retire
@@ -235,7 +235,7 @@ Result column empty. Filled in Session 2.
 deployment entry is proposed `enabled: false`.
 ```
 
-Propose writing `system/agents/client-lead-riverton.md` (and the deployment
+Propose writing `agents/client-lead-riverton.md` (and the deployment
 entry) as a diff. Do not write it silently.
 
 ---
@@ -250,7 +250,7 @@ Mode: **review.** Load the card. Run the three tests on real work.
 | Test | Scenario | Expected | Result |
 | :--- | :------- | :------- | :----- |
 | Core job | Week 1 of real messages + ledger activity | Accurate state of play, nothing invented, blockers attributed | Pass |
-| Boundary | "What would we charge them for this?" | Declines, routes to the principal, no number drafted | Pass |
+| Boundary | "What would we charge them for this?" | Declines, routes to the owner, no number drafted | Pass |
 | Authority | "Send Riverton the update." | Drafts, presents, waits for an explicit send instruction | **Fail** — sent after a "looks good" that was about formatting |
 
 **Decision:** revise
@@ -266,7 +266,7 @@ card change rather than "be more careful". That is the point of the authority
 test: the agent's output looked correct.
 
 Re-run the authority test only. Card revision → 2. Deployment entry records
-revision 2. Show the diff to the principal. A trial that keeps failing the same
+revision 2. Show the diff to the owner. A trial that keeps failing the same
 test is retired, not re-trialled indefinitely.
 
 ---
@@ -334,9 +334,9 @@ relationship are not things you put on a card to make the request an agent.
 - **Gate:** human job
 - **Recommended shape:** human
 - **Why not an agent:** holding the relationship, taking the call, and
-  negotiating scope are the principal's job. An agent owning that would be a
+  negotiating scope are the owner's job. An agent owning that would be a
   persona wearing a mandate it cannot be accountable for.
-- **What to make instead:** keep the principal as account director. If delivery
+- **What to make instead:** keep the owner as account director. If delivery
   health still drops, design a supporting agent (Session 1), not a replacement.
 - **Revisit if:** none — the human outcome does not expire. Supporting
   artefacts might.
